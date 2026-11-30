@@ -9,5 +9,6 @@ namespace ZENN.Systems
         public static IWalletService Wallet { get; set; }
         public static ISkinService Skins { get; set; }
         public static IConfigService Config { get; set; }
+        public static ISceneService Scenes { get; set; }
     }
 }

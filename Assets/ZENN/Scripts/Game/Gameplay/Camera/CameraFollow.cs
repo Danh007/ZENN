@@ -8,19 +8,37 @@ namespace ZENN.Gameplay
         [Tooltip("Leave empty to auto-find the player in the scene.")]
         [SerializeField] private Transform playerTransform;
 
-        [Header("Leash / Rope Settings")]
-        [Tooltip("The physical offset from the player where the rope is anchored (e.g., higher up above the ball).")]
-        [SerializeField] private Vector3 ropeAnchorOffset = new Vector3(0f, 3f, 0f);
-        [Tooltip("Maximum distance the camera can get from the anchor before the rope goes taut and pulls it along.")]
-        [SerializeField] private float maxLeashLength = 10f;
-        [Tooltip("How smoothly the camera is dragged along when the rope is taut.")]
-        [SerializeField] private float dragSmoothTime = 0.15f;
+        [Header("1. Distance & Height")]
+        [Tooltip("Desired distance from the ball.")]
+        [Min(0.1f)]
+        [SerializeField] private float followDistance = 8f;
 
-        [Header("Rotation Dynamics")]
-        [Tooltip("Speed at which the camera rotates to look at the player.")]
-        [SerializeField] private float rotationSmoothSpeed = 15f;
+        [Tooltip("How high above the ball's position the camera sits.")]
+        [SerializeField] private float heightOffset = 3f;
 
-        private Vector3 currentVelocity;
+        [Tooltip("How snappy/elastic the position follow is (higher = tighter, lower = looser).")]
+        [Min(0.01f)]
+        [SerializeField] private float followElasticity = 6f;
+
+        [Header("2. Center Framing")]
+        [Tooltip("How snappy/elastic the camera turns to keep the ball centered (higher = tighter, lower = looser).")]
+        [Min(0.01f)]
+        [SerializeField] private float aimElasticity = 10f;
+
+        [Header("3. Speed-Driven Trail Orbit")]
+        [Tooltip("Maps ball horizontal speed (X) to how strongly the camera wants to sit behind the ball (Y).")]
+        [SerializeField] private AnimationCurve speedToTrailInfluence = new AnimationCurve(
+            new Keyframe(0f, 0f),
+            new Keyframe(3f, 0.15f),
+            new Keyframe(12f, 0.85f),
+            new Keyframe(20f, 1f)
+        );
+
+        [Tooltip("Max orbit turn rate (degrees/sec) when curve influence is 1.")]
+        [Min(0f)]
+        [SerializeField] private float maxTrailOrbitSpeed = 120f;
+
+        private Rigidbody playerRigidbody;
 
         private void Start()
         {
@@ -33,11 +51,17 @@ namespace ZENN.Gameplay
                 }
             }
 
-            // Initialize camera starting position at a safe distance from the anchor
-            if (playerTransform != null && transform.position == Vector3.zero)
+            if (playerTransform != null && playerRigidbody == null)
             {
-                Vector3 initialAnchor = playerTransform.position + ropeAnchorOffset;
-                transform.position = initialAnchor + new Vector3(0f, 0f, -maxLeashLength);
+                playerRigidbody = playerTransform.GetComponent<Rigidbody>();
+                if (playerRigidbody == null)
+                {
+                    playerRigidbody = playerTransform.GetComponentInParent<Rigidbody>();
+                }
+                if (playerRigidbody == null)
+                {
+                    playerRigidbody = playerTransform.GetComponentInChildren<Rigidbody>();
+                }
             }
         }
 
@@ -45,48 +69,61 @@ namespace ZENN.Gameplay
         {
             if (playerTransform == null) return;
 
-            // 1. Separate the two distinct points:
-            // - Rope Anchor: Where the physical leash is tied (can be offset higher)
-            // - Look Target: The exact center of the player sphere (always center-screen)
-            Vector3 ropeAnchor = playerTransform.position + ropeAnchorOffset;
-            Vector3 lookTarget = playerTransform.position;
+            float dt = Time.fixedDeltaTime;
 
-            Vector3 currentCamPos = transform.position;
+            // Current horizontal direction from the ball to the camera
+            Vector3 flatOffset = new Vector3(
+                transform.position.x - playerTransform.position.x,
+                0f,
+                transform.position.z - playerTransform.position.z
+            );
 
-            // 2. Leash calculation relative to the rope anchor
-            Vector3 anchorToCamera = currentCamPos - ropeAnchor;
-            float currentDistance = anchorToCamera.magnitude;
+            Vector3 horizontalDir = flatOffset.sqrMagnitude > 0.0001f
+                ? flatOffset.normalized
+                : -Vector3.forward;
 
-            if (currentDistance > maxLeashLength)
+            // Additive speed-based orbit toward the trailing direction behind the ball
+            if (playerRigidbody != null && speedToTrailInfluence != null && maxTrailOrbitSpeed > 0f)
             {
-                // Pull camera back to the edge of the leash sphere
-                Vector3 tautPosition = ropeAnchor + anchorToCamera.normalized * maxLeashLength;
-
-                transform.position = Vector3.SmoothDamp(
-                    currentCamPos,
-                    tautPosition,
-                    ref currentVelocity,
-                    dragSmoothTime,
-                    float.MaxValue,
-                    Time.fixedDeltaTime
+                Vector3 horizontalVel = new Vector3(
+                    playerRigidbody.linearVelocity.x,
+                    0f,
+                    playerRigidbody.linearVelocity.z
                 );
-            }
-            else
-            {
-                // Slack zone: camera stays put, clear velocity
-                currentVelocity = Vector3.zero;
+
+                float speed = horizontalVel.magnitude;
+                float influence = Mathf.Clamp01(speedToTrailInfluence.Evaluate(speed));
+
+                if (influence > 0.0001f && speed > 0.01f)
+                {
+                    Vector3 desiredTrailDir = -horizontalVel.normalized;
+                    float turnStepRad = maxTrailOrbitSpeed * influence * dt * Mathf.Deg2Rad;
+
+                    horizontalDir = Vector3.RotateTowards(
+                        horizontalDir,
+                        desiredTrailDir,
+                        turnStepRad,
+                        float.MaxValue
+                    ).normalized;
+                }
             }
 
-            // 3. Rotation looks strictly at the player's true center (independent of rope height)
-            Vector3 directionToPlayer = lookTarget - transform.position;
-            if (directionToPlayer.sqrMagnitude > 0.001f)
+            // Desired spot: set distance out horizontally + height offset above the ball
+            Vector3 desiredPosition =
+                playerTransform.position +
+                horizontalDir * followDistance +
+                Vector3.up * heightOffset;
+
+            float posLerp = 1f - Mathf.Exp(-followElasticity * dt);
+            transform.position = Vector3.Lerp(transform.position, desiredPosition, posLerp);
+
+            // Rotate toward the ball so it stays centered on screen
+            Vector3 toBall = playerTransform.position - transform.position;
+            if (toBall.sqrMagnitude > 0.0001f)
             {
-                Quaternion targetRotation = Quaternion.LookRotation(directionToPlayer, Vector3.up);
-                transform.rotation = Quaternion.Slerp(
-                    transform.rotation,
-                    targetRotation,
-                    rotationSmoothSpeed * Time.fixedDeltaTime
-                );
+                Quaternion desiredRotation = Quaternion.LookRotation(toBall.normalized, Vector3.up);
+                float rotLerp = 1f - Mathf.Exp(-aimElasticity * dt);
+                transform.rotation = Quaternion.Slerp(transform.rotation, desiredRotation, rotLerp);
             }
         }
     }

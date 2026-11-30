@@ -3,7 +3,7 @@ using ZENN.Core;
 
 namespace ZENN.Systems
 {
-    public class SettingsService : ISettingsService
+    public class SettingsService : ISettingsService, ILoadable
     {
         private const string SettingsKey = "settings.data";
 

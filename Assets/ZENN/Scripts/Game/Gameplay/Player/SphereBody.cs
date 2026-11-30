@@ -5,8 +5,23 @@ namespace ZENN.Gameplay
     [RequireComponent(typeof(Rigidbody))]
     public class SphereBody : MonoBehaviour
     {
-        [Header("Movement Configuration")]
-        [SerializeField] private float moveSpeed = 15f;
+        [Header("Movement & Speed")]
+        [Tooltip("Base acceleration applied when pushing the ball.")]
+        [Min(0f)]
+        [SerializeField] private float acceleration = 25f;
+        [SerializeField] private float aiAccelerationMultiplier = 0.25f;
+
+        [Tooltip("Target horizontal top speed (units/sec) where acceleration drops to zero.")]
+        [Min(0.01f)]
+        [SerializeField] private float topSpeed = 14f;
+
+        [Tooltip("X = normalized speed (0 = stopped, 1 = topSpeed). Y = acceleration multiplier (tapers to 0 at 1).")]
+        [SerializeField] private AnimationCurve accelerationBySpeedRatio = new AnimationCurve(
+            new Keyframe(0f, 1f),
+            new Keyframe(0.6f, 0.75f),
+            new Keyframe(0.9f, 0.25f),
+            new Keyframe(1f, 0f)
+        );
 
         [Header("Ground Detection")]
         [SerializeField] private LayerMask groundMask = ~0;
@@ -72,11 +87,45 @@ namespace ZENN.Gameplay
 
             camForward.y = 0f;
             camRight.y = 0f;
+
+            if (camForward.sqrMagnitude <= 0.0001f || camRight.sqrMagnitude <= 0.0001f) return;
+
             camForward.Normalize();
             camRight.Normalize();
 
-            Vector3 moveDirection = camRight * pendingMoveInput.x + camForward * pendingMoveInput.y;
-            rb.AddForce(moveDirection * moveSpeed, ForceMode.Acceleration);
+            Vector2 clampedInput = Vector2.ClampMagnitude(pendingMoveInput, 1f);
+            Vector3 moveDirection = camRight * clampedInput.x + camForward * clampedInput.y;
+
+            if (moveDirection.sqrMagnitude <= 0.0001f) return;
+            moveDirection.Normalize();
+
+            // Measure current speed along the desired movement direction on the horizontal plane
+            Vector3 horizontalVel = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
+            float forwardSpeed = Vector3.Dot(horizontalVel, moveDirection);
+
+            float speedRatio = Mathf.Clamp01(forwardSpeed / Mathf.Max(0.01f, topSpeed));
+            float curveMultiplier = accelerationBySpeedRatio != null
+                ? Mathf.Clamp01(accelerationBySpeedRatio.Evaluate(speedRatio))
+                : 1f;
+
+            // Force zero acceleration once at or above topSpeed along this direction
+            if (forwardSpeed >= topSpeed)
+            {
+                curveMultiplier = 0f;
+            }
+
+            float inputStrength = clampedInput.magnitude;
+            float effectiveAccel = acceleration * curveMultiplier * inputStrength;
+
+            if (effectiveAccel > 0.0001f && IsGrounded)
+            {
+                rb.AddForce(moveDirection * effectiveAccel, ForceMode.Acceleration);
+            }
+            else if (!IsGrounded)
+            {
+                // Apply a small air control force when in the air
+                rb.AddForce(moveDirection * (effectiveAccel * aiAccelerationMultiplier), ForceMode.Acceleration);
+            }
         }
 
         private Vector3 GetGroundCheckOrigin()

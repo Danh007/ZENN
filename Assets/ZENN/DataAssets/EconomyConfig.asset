@@ -18,6 +18,8 @@ MonoBehaviour:
     cost: 0
   - skinId: blue
     cost: 50
+  - skinId: green
+    cost: 70
   coinsPerLevel: 50
   dailyGift: 50
   upgradeBaseCost: 100

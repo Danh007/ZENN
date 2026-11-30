@@ -5,7 +5,7 @@ using ZENN.Core;
 
 namespace ZENN.Systems
 {
-    public class SkinService : ISkinService
+    public class SkinService : ISkinService, ILoadable
     {
         private const string SaveKey = "skin_service_state_v1";
 

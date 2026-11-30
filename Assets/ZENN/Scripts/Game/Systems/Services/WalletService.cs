@@ -3,17 +3,14 @@ using ZENN.Core;
 
 namespace ZENN.Systems
 {
-    public class WalletService : IWalletService
+    public class WalletService : IWalletService, ILoadable
     {
         private const string WalletCoinsKey = "wallet_coins";
         private const string WalletInitializedKey = "wallet_initialized";
-
         private readonly ISaveService saveService;
         private readonly IConfigService configService;
-
         public int Coins { get; private set; }
         public event Action<int> OnCoinsChanged;
-
         public WalletService(ISaveService saveService, IConfigService configService)
         {
             this.saveService = saveService;
