@@ -26,8 +26,7 @@ Who: Yuval
 ## 2026-11-3 — A choice of game type
 ```
 Options: Any card game / Hord Survivel / Balancing act
-Chose: Balancing act was chosen — this due to both curiocity to explore physics based movement, and an undertanding that physicality in video games is an addictive element, even in mobile games...
-AI: Did not consult AI...  
+Chose: Balancing act was chosen — this due to both curiocity to explore physics based movement, and an undertanding that physicality in video games is an addictive element, even in mobile games... 
 Who: Denis Beigel
 ```
 
@@ -35,7 +34,6 @@ Who: Denis Beigel
 ```
 Options: PointTracker / SoundService / SettingService
 Chose: SettingService - A simple toggel would be something relativly easy to implement in addition to the connection it already has to the save service which needs to exist for the setting's state to be remembered... 
-AI: An attempt was made but took longer then simply implementing...
 Who: Denis Beigel
 ```
 
@@ -43,6 +41,12 @@ Who: Denis Beigel
 ```
 Options: Larg values / Small values
 Chose: Small - The choice was more in tune with the feel of the game, a simpler expirace without numbers reaching astronomical numbers, as you need to physicly collect coins in the level... This is just the start tho, the more complete echo sheet will have the speed at which you finish a level acounted for once gameplay is more nailed down (handeling, speeds and the like)
-AI: Not yet...
+Who: Denis Beigel
+```
+
+## 2026-11-26 — Framerate
+```
+Options: 30 / 60
+Chose: 60 (with an option to toggle to 30 for older phone, ideally we should do this automatically based on specs from the phone itself) - a puzzle physics game is meant to be pleasing for the eyes, smooth and responsive 30 FPS would clash with that goal. But support for it should not be neglected! In the future we should find a way to know if a phone can support 60 FPS or not, using external tools like a list online or something a kin to a short benchmark that happens without the player's knowledge!
 Who: Denis Beigel
 ```
