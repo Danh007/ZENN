@@ -25,22 +25,22 @@ Who: Yuval
 ---
 ## 2026-11-3 — A choice of game type
 ```
-Options: Any card game / Hord Survivel / Balancing act
-Chose: Balancing act was chosen — this due to both curiocity to explore physics based movement, and an undertanding that physicality in video games is an addictive element, even in mobile games... 
+Options: Any card game / Hord Survival / Balancing act
+Chose: Balancing act was chosen — this due to both curiosity to explore physics based movement, and an understanding that physicality in video games is an addictive element, even in mobile games... 
 Who: Denis Beigel
 ```
 
 ## 2026-11-19 — Additional service to be added to the game
 ```
 Options: PointTracker / SoundService / SettingService
-Chose: SettingService - A simple toggel would be something relativly easy to implement in addition to the connection it already has to the save service which needs to exist for the setting's state to be remembered... 
+Chose: SettingService - A simple toggle would be something relatively easy to implement in addition to the connection it already has to the save service which needs to exist for the setting's state to be remembered... 
 Who: Denis Beigel
 ```
 
 ## 2026-11-26 — Economy numbers
 ```
-Options: Larg values / Small values
-Chose: Small - The choice was more in tune with the feel of the game, a simpler expirace without numbers reaching astronomical numbers, as you need to physicly collect coins in the level... This is just the start tho, the more complete echo sheet will have the speed at which you finish a level acounted for once gameplay is more nailed down (handeling, speeds and the like)
+Options: Large values / Small values
+Chose: Small - The choice was more in tune with the feel of the game, a simpler experience without numbers reaching astronomical numbers, as you need to physically collect coins in the level... This is just the start tho, the more complete echo sheet will have the speed at which you finish a level accounted for once gameplay is more nailed down (handling, speeds and the like)
 Who: Denis Beigel
 ```
 

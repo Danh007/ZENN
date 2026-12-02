@@ -1,3 +1,13 @@
+/*
+ * SkinShopCard: one skin's card in the shop (icon, name, and a status of Equipped, Equip or its price)
+ * In practice: an unowned skin shows "200 Coins"; after buying it the card reads "Equipped", and the skin that was equipped before now reads "Equip".
+ * Used by: SkinShopView (spawns one card per skin from a prefab)
+ * Depends on: ISkinService, SkinDefinition (Core), TextMeshPro, UI Button and Image
+ * Notes:
+ * - The card reads nothing global: the view passes the skin service into Refresh and receives clicks through the callback.
+ * - The equipped card's button is disabled.
+ * - A skin with price 0 shows "Free".
+ */
 using System;
 using TMPro;
 using UnityEngine;
@@ -34,6 +44,7 @@ namespace ZENN.Systems
 
             if (button != null)
             {
+                // Bind can be called again on a reused card, so clear the old click first
                 button.onClick.RemoveAllListeners();
                 button.onClick.AddListener(HandleClick);
             }
@@ -49,19 +60,18 @@ namespace ZENN.Systems
             if (equipped)
             {
                 statusText.text = "Equipped";
-                if (button != null) button.interactable = false;
             }
             else if (owned)
             {
                 statusText.text = "Equip";
-                if (button != null) button.interactable = true;
             }
             else
             {
-                int cost = skinService.GetSkinCost(boundSkin.id, boundSkin.fallbackCost);
-                statusText.text = cost > 0 ? $"{cost} Coins" : "Free";
-                if (button != null) button.interactable = true;
+                statusText.text = boundSkin.cost > 0 ? $"{boundSkin.cost} Coins" : "Free";
             }
+
+            // The equipped skin has nothing left to click
+            if (button != null) button.interactable = !equipped;
         }
 
         private void HandleClick()

@@ -1,3 +1,14 @@
+/*
+ * SkinService: tracks which skins the player owns and has equipped, and handles buying and equipping them
+ * In practice: the player taps a locked skin in the shop; if the balance covers the price, the coins are spent, the skin becomes owned and equipped, and the choice is still there after restarting the game.
+ * Used by: Bootstrap (creates it, publishes it as Services.Skins, and calls Load once)
+ * Depends on: ISaveService, IWalletService (Core), SkinCatalog
+ * Notes:
+ * - The default skin is always owned, and is equipped when nothing valid is saved.
+ * - A skin's price is the cost on its catalog entry (0 is free).
+ * - Skin ids are matched ignoring case and surrounding spaces.
+ * - Saved as one JSON blob under "skin_service_state_v1". Spending coins and saving ownership are separate writes, so a crash between them could cost coins without granting the skin.
+ */
 using System;
 using System.Collections.Generic;
 using UnityEngine;
@@ -18,14 +29,12 @@ namespace ZENN.Systems
 
         private readonly ISaveService saveService;
         private readonly IWalletService walletService;
-        private readonly IConfigService configService;
         private readonly SkinCatalog catalog;
 
         private readonly HashSet<string> ownedIds = new(StringComparer.OrdinalIgnoreCase);
         private string equippedSkinId = string.Empty;
 
-        public string EquippedSkinId => equippedSkinId;
-        public IReadOnlyCollection<string> OwnedSkinIds => ownedIds;
+        public IReadOnlyList<SkinDefinition> AllSkins => catalog.Skins;
 
         public event Action<string> OnEquippedSkinChanged;
         public event Action OnOwnedSkinsChanged;
@@ -33,13 +42,14 @@ namespace ZENN.Systems
         public SkinService(
             ISaveService saveService,
             IWalletService walletService,
-            IConfigService configService,
             SkinCatalog catalog)
         {
-            this.saveService = saveService;
-            this.walletService = walletService;
-            this.configService = configService;
-            this.catalog = catalog;
+            // Bootstrap always provides all three; fail loudly if that ever changes
+            this.saveService = saveService ?? throw new ArgumentNullException(nameof(saveService));
+            this.walletService = walletService ?? throw new ArgumentNullException(nameof(walletService));
+            this.catalog = catalog != null
+                ? catalog
+                : throw new ArgumentNullException(nameof(catalog), "Assign the Skin Catalog on Bootstrap.");
         }
 
         public bool IsSkinOwned(string skinId)
@@ -56,32 +66,10 @@ namespace ZENN.Systems
             return string.Equals(equippedSkinId, skinId.Trim(), StringComparison.OrdinalIgnoreCase);
         }
 
-        public int GetSkinCost(string skinId, int fallbackCost = 0)
-        {
-            int safeFallback = Mathf.Max(0, fallbackCost);
-
-            if (configService?.Economy != null)
-            {
-                return configService.Economy.GetSkinCost(skinId, safeFallback);
-            }
-
-            return safeFallback;
-        }
-
         public bool TryGetEquippedSkin(out SkinDefinition skin)
         {
-            if (catalog != null && !string.IsNullOrWhiteSpace(equippedSkinId) && catalog.TryGetSkin(equippedSkinId, out skin))
-            {
-                return true;
-            }
-
-            if (catalog != null && catalog.TryGetDefaultSkin(out skin))
-            {
-                return true;
-            }
-
-            skin = default;
-            return false;
+            // Falls back to the default skin if the equipped id isn't in the catalog
+            return catalog.TryGetSkin(equippedSkinId, out skin) || catalog.TryGetDefaultSkin(out skin);
         }
 
         public bool EquipSkin(string skinId)
@@ -96,7 +84,7 @@ namespace ZENN.Systems
                 return false;
             }
 
-            if (catalog != null && catalog.Skins.Count > 0 && !catalog.TryGetSkin(normalizedId, out _))
+            if (!catalog.TryGetSkin(normalizedId, out _))
             {
                 Debug.LogWarning($"[SkinService] Skin '{normalizedId}' not found in catalog.", catalog);
                 return false;
@@ -113,7 +101,7 @@ namespace ZENN.Systems
             return true;
         }
 
-        public bool PurchaseAndEquipSkin(string skinId, int fallbackCost = 0)
+        public bool PurchaseAndEquipSkin(string skinId)
         {
             if (string.IsNullOrWhiteSpace(skinId)) return false;
 
@@ -124,16 +112,17 @@ namespace ZENN.Systems
                 return EquipSkin(normalizedId);
             }
 
-            int cost = GetSkinCost(normalizedId, fallbackCost);
-
-            if (cost > 0)
+            // Never charge for a skin that doesn't exist
+            if (!catalog.TryGetSkin(normalizedId, out SkinDefinition skin))
             {
-                if (walletService == null || walletService.Coins < cost)
-                {
-                    return false;
-                }
+                Debug.LogWarning($"[SkinService] Skin '{normalizedId}' not found in catalog.", catalog);
+                return false;
+            }
 
-                walletService.SetCoins(walletService.Coins - cost);
+            // Free skins skip the wallet; otherwise the purchase fails if the balance can't cover the price
+            if (skin.cost > 0 && !walletService.TrySpendCoins(skin.cost))
+            {
+                return false;
             }
 
             ownedIds.Add(normalizedId);
@@ -150,86 +139,47 @@ namespace ZENN.Systems
             ownedIds.Clear();
             equippedSkinId = string.Empty;
 
-            if (saveService != null)
+            if (saveService.TryLoadObject(SaveKey, out SkinSaveData data))
             {
-                string json = saveService.GetString(SaveKey, string.Empty);
-                if (!string.IsNullOrWhiteSpace(json))
+                foreach (string id in data.ownedSkinIds)
                 {
-                    try
+                    if (!string.IsNullOrWhiteSpace(id))
                     {
-                        var data = JsonUtility.FromJson<SkinSaveData>(json);
-                        if (data != null)
-                        {
-                            if (data.ownedSkinIds != null)
-                            {
-                                for (int i = 0; i < data.ownedSkinIds.Count; i++)
-                                {
-                                    string id = data.ownedSkinIds[i];
-                                    if (!string.IsNullOrWhiteSpace(id))
-                                    {
-                                        ownedIds.Add(id.Trim());
-                                    }
-                                }
-                            }
+                        ownedIds.Add(id.Trim());
+                    }
+                }
 
-                            if (!string.IsNullOrWhiteSpace(data.equippedSkinId))
-                            {
-                                equippedSkinId = data.equippedSkinId.Trim();
-                            }
-                        }
-                    }
-                    catch
-                    {
-                        Debug.LogWarning("[SkinService] Failed to parse saved skin data. Using defaults.");
-                    }
+                if (!string.IsNullOrWhiteSpace(data.equippedSkinId))
+                {
+                    equippedSkinId = data.equippedSkinId.Trim();
                 }
             }
 
             EnsureDefaultSkinState();
         }
 
-        public void Save()
+        private void Save()
         {
-            if (saveService == null) return;
-
-            var data = new SkinSaveData
+            saveService.SaveObject(SaveKey, new SkinSaveData
             {
-                equippedSkinId = equippedSkinId ?? string.Empty,
+                equippedSkinId = equippedSkinId,
                 ownedSkinIds = new List<string>(ownedIds)
-            };
-
-            string json = JsonUtility.ToJson(data);
-            saveService.SetString(SaveKey, json);
+            });
         }
 
         private void EnsureDefaultSkinState()
         {
-            string fallbackId = GetFallbackSkinId();
+            if (!catalog.TryGetDefaultSkin(out SkinDefinition defaultSkin) || string.IsNullOrWhiteSpace(defaultSkin.id))
+                return;
 
-            if (!string.IsNullOrWhiteSpace(fallbackId))
+            string defaultId = defaultSkin.id.Trim();
+            ownedIds.Add(defaultId);
+
+            // Nothing equipped, or the saved skin isn't owned: use the default
+            if (string.IsNullOrWhiteSpace(equippedSkinId) || !IsSkinOwned(equippedSkinId))
             {
-                ownedIds.Add(fallbackId);
-
-                if (string.IsNullOrWhiteSpace(equippedSkinId) || !IsSkinOwned(equippedSkinId))
-                {
-                    equippedSkinId = fallbackId;
-                }
+                equippedSkinId = defaultId;
             }
-        }
-
-        private string GetFallbackSkinId()
-        {
-            if (catalog != null && !string.IsNullOrWhiteSpace(catalog.DefaultSkinId))
-            {
-                return catalog.DefaultSkinId.Trim();
-            }
-
-            if (catalog != null && catalog.Skins != null && catalog.Skins.Count > 0 && !string.IsNullOrWhiteSpace(catalog.Skins[0].id))
-            {
-                return catalog.Skins[0].id.Trim();
-            }
-
-            return "default";
         }
     }
 }

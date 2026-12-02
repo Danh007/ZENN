@@ -1,57 +1,23 @@
-using System;
-using System.Collections.Generic;
+/*
+ * EconomyConfig: the game's economy-wide tuning values, editable in the Inspector
+ * In practice: change Starting Coins from 100 to 500 and a brand-new save starts with 500 coins, with no code change.
+ * Used by: WalletService (StartingCoins)
+ * Depends on: UnityEngine
+ * Notes:
+ * - Fields are private, so code can only read the values; change them in the Inspector.
+ * - Skin prices are not here: each skin's price lives on its entry in the SkinCatalog.
+ * - New economy-wide values (rewards, gifts) belong here.
+ */
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Game/Economy Config")]
-public class EconomyConfig : ScriptableObject
+namespace ZENN.Core
 {
-    [Serializable]
-    public struct SkinCostEntry
+    [CreateAssetMenu(menuName = "Game/Economy Config")]
+    public class EconomyConfig : ScriptableObject
     {
-        [Tooltip("Must match SkinDefinition.id (e.g., 'default', 'blue_shader').")]
-        public string skinId;
+        [Header("First Boot")]
+        [SerializeField] private int startingCoins = 100;
 
-        [Min(0)]
-        public int cost;
-    }
-
-    [Header("First Boot")]
-    public int startingCoins = 100;
-
-    [Tooltip("Optional list for mapping additional skin IDs to centralized prices.")]
-    public List<SkinCostEntry> skinCosts = new();
-
-    [Header("Sources")]
-    public int coinsPerLevel = 50;
-    public int dailyGift = 50;
-
-    [Header("Upgrades")]
-    public int upgradeBaseCost = 100;
-    public float upgradeGrowth = 1.5f;
-    public int upgradeMaxLevel = 10;
-
-    public int UpgradeCost(int level) =>
-        Mathf.RoundToInt(upgradeBaseCost * Mathf.Pow(upgradeGrowth, level));
-
-    public int GetSkinCost(string skinId, int fallbackCost = 0)
-    {
-        int safeFallback = Mathf.Max(0, fallbackCost);
-
-        if (string.IsNullOrWhiteSpace(skinId))
-            return safeFallback;
-
-        string normalizedId = skinId.Trim();
-
-        for (int i = 0; i < skinCosts.Count; i++)
-        {
-            SkinCostEntry entry = skinCosts[i];
-            if (!string.IsNullOrWhiteSpace(entry.skinId) &&
-                string.Equals(entry.skinId.Trim(), normalizedId, StringComparison.OrdinalIgnoreCase))
-            {
-                return Mathf.Max(0, entry.cost);
-            }
-        }
-
-        return safeFallback;
+        public int StartingCoins => startingCoins;
     }
 }

@@ -1,5 +1,14 @@
+/*
+ * SkinShopView: the shop screen; builds one card per skin and keeps the cards up to date
+ * In practice: opening the shop shows a card for every skin; tapping one buys or equips it, and the cards update straight away.
+ * Used by: the shop screen (attached in the Inspector)
+ * Depends on: Services.Skins, a SkinShopCard prefab
+ * Notes:
+ * - Cards are rebuilt every time the view is enabled. The skin list comes from the skin service, so there is no second catalog reference to keep in sync.
+ * - Listens to the skin events only while enabled.
+ * - The coin count is not shown here; put a WalletTextDisplay on the shop's coin label.
+ */
 using System.Collections.Generic;
-using TMPro;
 using UnityEngine;
 using ZENN.Core;
 
@@ -7,10 +16,8 @@ namespace ZENN.Systems
 {
     public class SkinShopView : MonoBehaviour
     {
-        [SerializeField] private SkinCatalog catalog;
         [SerializeField] private RectTransform contentContainer;
         [SerializeField] private SkinShopCard cardPrefab;
-        [SerializeField] private TMP_Text coinsLabel;
 
         private readonly List<SkinShopCard> spawnedCards = new();
 
@@ -37,17 +44,17 @@ namespace ZENN.Systems
 
         public void BuildCards()
         {
-            if (contentContainer == null || cardPrefab == null || catalog == null) return;
+            if (contentContainer == null || cardPrefab == null || Services.Skins == null) return;
 
+            // Clear old cards first so re-enabling the view doesn't duplicate them
             for (int i = contentContainer.childCount - 1; i >= 0; i--)
             {
                 Destroy(contentContainer.GetChild(i).gameObject);
             }
             spawnedCards.Clear();
 
-            for (int i = 0; i < catalog.Skins.Count; i++)
+            foreach (SkinDefinition skin in Services.Skins.AllSkins)
             {
-                SkinDefinition skin = catalog.Skins[i];
                 SkinShopCard card = Instantiate(cardPrefab, contentContainer);
                 card.name = $"SkinCard_{skin.id}";
                 card.Bind(skin, HandleCardClicked);
@@ -57,17 +64,13 @@ namespace ZENN.Systems
 
         public void RefreshStates()
         {
-            if (coinsLabel != null && Services.Wallet != null)
-            {
-                coinsLabel.text = Services.Wallet.Coins.ToString();
-            }
-
             for (int i = 0; i < spawnedCards.Count; i++)
             {
                 spawnedCards[i].Refresh(Services.Skins);
             }
         }
 
+        // The event passes the skin id; refreshing everything doesn't need it
         private void HandleEquippedSkinChanged(string _)
         {
             RefreshStates();
@@ -77,14 +80,10 @@ namespace ZENN.Systems
         {
             if (Services.Skins == null) return;
 
-            bool changed = Services.Skins.PurchaseAndEquipSkin(skin.id, skin.fallbackCost);
-            if (!changed)
+            // Buys the skin if needed, then equips it. A successful change refreshes the cards through the skin events.
+            if (!Services.Skins.PurchaseAndEquipSkin(skin.id))
             {
                 Debug.Log($"[SkinShop] Not enough coins or unable to equip '{skin.id}'.");
-            }
-            else
-            {
-                RefreshStates();
             }
         }
     }

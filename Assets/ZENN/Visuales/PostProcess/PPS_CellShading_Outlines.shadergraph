@@ -814,10 +814,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 251.3333740234375,
-            "y": 1850.666748046875,
-            "width": 301.33331298828125,
-            "height": 192.0
+            "x": 250.0,
+            "y": 1855.0,
+            "width": 300.0,
+            "height": 190.0001220703125
         }
     },
     "m_Slots": [
@@ -835,6 +835,9 @@
         },
         {
             "m_Id": "ad9ded197a54421e8584f873398313fc"
+        },
+        {
+            "m_Id": "94e4c36499714a1e83f53eff6f975d49"
         },
         {
             "m_Id": "30c4049f36324e04a74fb1c131ad9a2b"
@@ -1518,6 +1521,24 @@
 {
     "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
+    "m_ObjectId": "94e4c36499714a1e83f53eff6f975d49",
+    "m_Id": 9,
+    "m_DisplayName": "EdgeSoftness",
+    "m_SlotType": 0,
+    "m_Hidden": false,
+    "m_HideConnector": false,
+    "m_ShaderOutputName": "EdgeSoftness",
+    "m_StageCapability": 3,
+    "m_CustomBinding": "",
+    "m_Value": 0.8999999761581421,
+    "m_DefaultValue": 0.0,
+    "m_Labels": [],
+    "m_LiteralMode": false
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
     "m_ObjectId": "96ce176a0d9444c497f47c4704a520b4",
     "m_Id": 4,
     "m_DisplayName": "A",
@@ -1583,7 +1604,7 @@
     "m_ShaderOutputName": "Thickness",
     "m_StageCapability": 3,
     "m_CustomBinding": "",
-    "m_Value": 1.5,
+    "m_Value": 1.0,
     "m_DefaultValue": 0.0,
     "m_Labels": [],
     "m_LiteralMode": false
@@ -2095,7 +2116,7 @@
     "m_ShaderOutputName": "EdgeThreshold",
     "m_StageCapability": 3,
     "m_CustomBinding": "",
-    "m_Value": 1.0,
+    "m_Value": 0.800000011920929,
     "m_DefaultValue": 0.0,
     "m_Labels": [],
     "m_LiteralMode": false

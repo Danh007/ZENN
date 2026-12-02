@@ -61,7 +61,7 @@ namespace ZENN.Systems
 
             Services.Settings = RegisterService(new SettingsService(Services.Save));
             Services.Wallet = RegisterService(new WalletService(Services.Save, Services.Config));
-            Services.Skins = RegisterService(new SkinService(Services.Save, Services.Wallet, Services.Config, skinCatalog));
+            Services.Skins = RegisterService(new SkinService(Services.Save, Services.Wallet, skinCatalog));
 
             if (sceneService == null)
             {

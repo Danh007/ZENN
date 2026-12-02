@@ -348,7 +348,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0841c6ee61ed071419b386ffaba342fc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Systems::ZENN.Systems.SkinShopView
-  catalog: {fileID: 11400000, guid: b1a133e111b9a284fa9272a134b63ca3, type: 2}
   contentContainer: {fileID: 1968419262}
   cardPrefab: {fileID: 7975028760782005699, guid: 646db7b6900a98844a213d09ae297c68, type: 3}
   coinsLabel: {fileID: 0}
@@ -544,7 +543,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:

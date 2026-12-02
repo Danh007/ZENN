@@ -1,31 +1,42 @@
+/*
+ * DebugWalletHotkey: Editor-only keyboard shortcuts for testing the wallet
+ * In practice: press F10 in Play mode to add 10 coins, or F9 to reset the balance to 0, without playing through a level.
+ * Used by: Bootstrap (adds it at startup, Editor only)
+ * Depends on: Services.Wallet, Unity Input System (Keyboard)
+ * Notes:
+ * - Compiled out of builds (#if UNITY_EDITOR). Bootstrap guards its AddComponent the same way.
+ * - Only touches the wallet. It does not reset skins or level progress.
+ */
 using UnityEngine;
 using UnityEngine.InputSystem;
-using ZENN.Systems;
 
 #if UNITY_EDITOR
-public class DebugWalletHotkey : MonoBehaviour
+namespace ZENN.Systems
 {
-    [SerializeField] private Key resetKey = Key.F9;
-    [SerializeField] private Key addTestCoinsKey = Key.F10;
-    [SerializeField] private int testCoinAmount = 10;
-
-    void Update()
+    public class DebugWalletHotkey : MonoBehaviour
     {
-        if (Services.Wallet == null) return;
+        [SerializeField] private Key resetKey = Key.F9;
+        [SerializeField] private Key addTestCoinsKey = Key.F10;
+        [SerializeField] private int testCoinAmount = 10;
 
-        var keyboard = Keyboard.current;
-        if (keyboard == null) return;
-
-        if (keyboard[resetKey].wasPressedThisFrame)
+        private void Update()
         {
-            Services.Wallet.SetCoins(0);
-            Debug.Log("[Debug] Wallet reset to 0.");
-        }
+            if (Services.Wallet == null) return;
 
-        if (keyboard[addTestCoinsKey].wasPressedThisFrame)
-        {
-            Services.Wallet.AddCoins(testCoinAmount);
-            Debug.Log($"[Debug] Added {testCoinAmount} coins. Total: {Services.Wallet.Coins}");
+            var keyboard = Keyboard.current;
+            if (keyboard == null) return;
+
+            if (keyboard[resetKey].wasPressedThisFrame)
+            {
+                Services.Wallet.SetCoins(0);
+                Debug.Log("[Debug] Wallet reset to 0.");
+            }
+
+            if (keyboard[addTestCoinsKey].wasPressedThisFrame)
+            {
+                Services.Wallet.AddCoins(testCoinAmount);
+                Debug.Log($"[Debug] Added {testCoinAmount} coins. Total: {Services.Wallet.Coins}");
+            }
         }
     }
 }
