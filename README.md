@@ -20,10 +20,6 @@ A game about balancing a sphere, reaching new checkpoints, solving puzzles and l
 
 ## [Sign-in video](https://drive.google.com/file/d/1utM6AoXiDXCoMzAFK74b__POFrJfMU1X/view?usp=sharing)
 
-## [Economy Sheet] (https://drive.google.com/file/d/1IIO-b_gUCidCg61tzxuKZQK8HiZDWh1O/view?usp=drive_link)(https://docs.google.com/spreadsheets/d/1DFOGEY0ifWaOOnA-MT4yX1wulgpNuaUa9n-Al56pKuM/edit?usp=sharing)
-For context, the upgrades are incremental handeling, friction and responsivness of the sphere, that why they are relativly cheap.
-This Economy sheet is the first draft for it, expected to change...
-
 ## Data flow v2
 ### 1. Saving: from a player action to the cloud
 
