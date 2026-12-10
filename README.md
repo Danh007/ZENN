@@ -18,7 +18,7 @@ A game about balancing a sphere, reaching new checkpoints, solving puzzles and l
 | `DECISIONS.md` | Every real decision the team made, and why |
 | `AGENTS.md` | Context for AI coding tools: architecture, rules, conventions |
 
-## [Sign-in video] (https://drive.google.com/file/d/1utM6AoXiDXCoMzAFK74b__POFrJfMU1X/view?usp=sharing)
+## [Sign-in video](https://drive.google.com/file/d/1utM6AoXiDXCoMzAFK74b__POFrJfMU1X/view?usp=sharing)
 
 ## [Economy Sheet] (https://drive.google.com/file/d/1IIO-b_gUCidCg61tzxuKZQK8HiZDWh1O/view?usp=drive_link)(https://docs.google.com/spreadsheets/d/1DFOGEY0ifWaOOnA-MT4yX1wulgpNuaUa9n-Al56pKuM/edit?usp=sharing)
 For context, the upgrades are incremental handeling, friction and responsivness of the sphere, that why they are relativly cheap.
@@ -26,6 +26,8 @@ This Economy sheet is the first draft for it, expected to change...
 
 ## Data flow v2
 ### 1. Saving: from a player action to the cloud
+
+```mermaid
 flowchart TD
     subgraph PHONE["PHONE: always works, online or not"]
         A["1. Player action<br/>buys a skin, picks up a coin"]
@@ -57,8 +59,11 @@ flowchart TD
     classDef store fill:#e3f2fd,stroke:#1e88e5
     class X1,X2,X3,X4 fail
     class D,M store
+```
 
 ### 2. Startup: sign-in, pull, and which save wins
+
+```mermaid
 flowchart TD
     S1["Bootstrap (first scene)"] --> S2["UgsAccountService.StartAsync()<br/>InitializeAsync, environment: development"]
     S2 --> S3{"Network?"}
@@ -77,8 +82,11 @@ flowchart TD
 
     classDef fail fill:#fde8e6,stroke:#d9534f,color:#7a1f1a
     class O1 fail
+```
 
 ### 3. Accounts: getting the same player back on a new phone
+
+```mermaid
 flowchart LR
     G1["Guest player<br/>PlayerId X"] -->|"Save my progress<br/>AddUsernamePasswordAsync"| G2["Same PlayerId X<br/>now with username and password"]
     G2 --> G3["Reinstall, new phone or wipe<br/>the session token is gone"]
@@ -90,3 +98,4 @@ flowchart LR
 
     classDef fail fill:#fde8e6,stroke:#d9534f,color:#7a1f1a
     class G6 fail
+```
