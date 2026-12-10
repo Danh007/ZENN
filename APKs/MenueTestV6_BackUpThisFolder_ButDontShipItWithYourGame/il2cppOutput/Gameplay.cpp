@@ -1,0 +1,7431 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*,const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+template <typename T1>
+struct InterfaceActionInvoker1
+{
+	typedef void (*Action)(void*,T1,const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj,p1,invokeData.method);
+	}
+};
+template <typename R>
+struct InterfaceFuncInvoker0
+{
+	typedef R (*Func)(void*,const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj,invokeData.method);
+	}
+};
+
+struct Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB;
+struct Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505;
+struct IEnumerable_1_t349E66EC5F09B881A8E52EE40A1AB9EC60E08E44;
+struct List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD;
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979;
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354;
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184;
+struct CameraFollow_tFDC3A3A80F939F193FDDB8CC5FCCBCD42E0224C2;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct CoinPickup_tD7EEB62D0C745FB2E4AE6801591B3150E886E608;
+struct Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+struct Delegate_t;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+struct IAccountService_tE8A13C04018ACE99750C4813E619CF4713175ABC;
+struct ICloudSyncService_t6479C030AD75D25A1DAF2389BE5AC4098B5FE7AB;
+struct IConfigService_tF5BA8F4480C58051EAFB71172673D32D032C0019;
+struct IMovementInputProvider_tA0401E40865FAEB5499E007500B324742FA81DC6;
+struct ISaveService_tE12995E010AB46367ECFDA33952BDE7CC0BA59D6;
+struct ISceneService_t76771CEFB8E4B467184D77A50603FA586C1565DF;
+struct ISettingsService_tFF7D993996E7721C79DB6E02AE7E539A4818B528;
+struct ISkinService_t211DA4B915528E6684746D1B3820FC170953CAB5;
+struct IWalletService_t50A2D14FF376441C2CF8F1B5757FCBC6E26C5AD9;
+struct LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C;
+struct LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443;
+struct MethodInfo_t;
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88;
+struct RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5;
+struct Rigidbody_t268697F5A994213ED97393309870968BC1C7393C;
+struct SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70;
+struct StaticVirtualJoystickInput_tB9300F6D32E8985A1BE1C30CE49BD4175002EDC6;
+struct String_t;
+struct StringBuilder_t;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD;
+
+IL2CPP_EXTERN_C Il2CppSequencePoint g_sequencePointsGameplay[];
+IL2CPP_EXTERN_C Il2CppSequencePoint g_sequencePointsSystems[];
+IL2CPP_EXTERN_C Il2CppSequencePoint g_sequencePointsUnityEngine_CoreModule[];
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ICloudSyncService_t6479C030AD75D25A1DAF2389BE5AC4098B5FE7AB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IConfigService_tF5BA8F4480C58051EAFB71172673D32D032C0019_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IMobileDragInputProvider_t1285EB6E486A21819A5BBCB0E75548967998E439_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IWalletService_t50A2D14FF376441C2CF8F1B5757FCBC6E26C5AD9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Services_t38485A6E0F91A872A521008765E690DB897232B0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StringBuilder_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral046C7DA480D793693FA54359D75D326C2D51FFD3;
+IL2CPP_EXTERN_C String_t* _stringLiteral0722D8DE77E5E28C2DD98BD25FDFB261586DFCE7;
+IL2CPP_EXTERN_C String_t* _stringLiteral359C4BCD544A17D080DD73EFC278DBB386D67ED3;
+IL2CPP_EXTERN_C String_t* _stringLiteral36ECB4F27113C8E18BABEB959175C5855A0E73C6;
+IL2CPP_EXTERN_C String_t* _stringLiteral3BA0EF63375017AF4A293787FDF8DF43E19E6995;
+IL2CPP_EXTERN_C String_t* _stringLiteral46CF7FA7060F135EA4C55F2D8CAB78CACEEA0E53;
+IL2CPP_EXTERN_C String_t* _stringLiteral4A651C6E23161751FDACA12E8FD71A92C5108389;
+IL2CPP_EXTERN_C String_t* _stringLiteral5C03637EDA5D89382A763DA152B3BEBB4D48A839;
+IL2CPP_EXTERN_C String_t* _stringLiteral61F4077B75F86F6B6AE77F6F809A2306D890DBF5;
+IL2CPP_EXTERN_C String_t* _stringLiteral758733BDBED83CBFF4F635AC26CA92AAE477F75D;
+IL2CPP_EXTERN_C String_t* _stringLiteral9BAC57AF099C20E157CEEB3F9D3C53E998A38A5C;
+IL2CPP_EXTERN_C String_t* _stringLiteral9EF06926FF5F2D9F6F5A53D62159A562844DE125;
+IL2CPP_EXTERN_C String_t* _stringLiteralB7F2D34C6BA40D33098F3A820E3DFA5C1F4E8742;
+IL2CPP_EXTERN_C String_t* _stringLiteralC04AB4079E9219DFE4A72B0A786A2F150E5C89A5;
+IL2CPP_EXTERN_C String_t* _stringLiteralCAF8804297181FF007CA835529DD4477CFD94A70;
+IL2CPP_EXTERN_C String_t* _stringLiteralD02E110DCBACEDD8041D6B78DD416ABAFC08C28A;
+IL2CPP_EXTERN_C String_t* _stringLiteralDBC2416A244D78A4B5ADC926AE1AC339057E2F76;
+IL2CPP_EXTERN_C String_t* _stringLiteralDC635D8F9E7C30EB8E4CAD1C8FF51A2BE65EF60A;
+IL2CPP_EXTERN_C String_t* _stringLiteralE166C9564FBDE461738077E3B1B506525EB6ACCC;
+IL2CPP_EXTERN_C String_t* _stringLiteralE514D8B405A7E60822AF1ECB453FD255764C02C7;
+IL2CPP_EXTERN_C String_t* _stringLiteralE5FE14B775EBCDF076824AF0D44CED95306CE456;
+IL2CPP_EXTERN_C const RuntimeMethod* CameraFollow_FixedUpdate_mD5EBA87C7C0A50D76976F41178638BF78C1C928D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CameraFollow_Start_m4BF19F03999F965418424522D8316968FCF421E6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CameraFollow__ctor_mA9B6846E14E17336B4FEFBE0B50A0E20FB8D4AD5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CoinPickup_OnTriggerEnter_m776303908E5970C9A98B8286B0363ABC15464318_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CoinPickup_Start_mE7F8C749C07DF705D5AD0854B23AF447748231A2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CoinPickup_Update_mEA03AF4EEEA5E0A7CD3F05E2DDAD6829BF45C406_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CoinPickup__ctor_m3CCEB124EBC831776FD6B97A8D61C5AC0E6DD2EE_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CoinPickup_get_CoinId_mC3A44BA6AE4BA743728600BDDD28F8C56E00A61F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Color_get_yellow_m66637FA14383E8D74F24AE256B577CE1D55D469F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponentInChildren_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m8D7F962D37E4362174AE5FE843014811F239F155_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponentInParent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m49365CF93735FBE624C3828C66E7AD5FF67AD40D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m4B5CAD64B52D153BEA96432633CA9A45FA523DD8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelSaveData_IsCoinCollected_m14DC2FF4A2FE13E828BDCF83F645FEE76707F09F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelSaveData_MarkCoinCollected_m90D93FA69C4CD7986B18CDCD917E8AEBAD11C70F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelSaveData_RecordPosition_m08E78BF5675D9D6C18D0A392EE0792CA9A8F66B0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelSaveData_ResetForFreshRun_m555FDAF4C9B3E6E0484BC62A5A63B9EBF93C1DB5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelSaveData_ToDebugString_m1FABBDC80D0D607D8C4F94539DD1EB402EF3E895_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelSaveData_TryGetRestorePosition_mD585B5F881668B0FA77E1AD8A68E0AF3669CAA9F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelSaveData__ctor_mABD0327C7C4FE888BA116AE6FCF2C1F6795567AC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelSaveData__ctor_mB24B46B7451B97E159D09184412054EEB303F1E7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_Awake_m0442A11986C0244D7B115994F0C7C478E222111C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_FlushBeforeCloudPush_m3AB08591D54C2F8991C344FF11C84322A96333B4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_IsCoinCollected_mFF998A386878F98FAB18580EDB29E2111616E30B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_LoadLevelData_mCBF00820EBC2EFCBBDB3D0C1EDBD9218950212DC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_LogDebugState_mE06E15AF6414227A67A45E05282CB310E648A88A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_MarkCoinCollected_mDC832DF6618FAC97FFDA024A235BC9C8AF0EAB63_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_OnApplicationPause_m51CC119D55421CD955A83F52BB2E44D2F6FEA749_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_OnDestroy_mE4F2BA759B7419AB13C6AFCF8568F688AAF636CD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_ResetLevelForFreshRun_m1D6F86C1281FDCFA4D22B345E3907BD774F92B81_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_RestorePlayerPositionIfSaved_mE4E5C77C80A6E76D74F8FC47CC7CEEA8A596529F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_SamplePlayerState_m84E6C8FA4AB5B57DE4D8353BFD35DB30F5335107_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_SaveNow_m95C3721D0C35B567D665C91AFF41A9507F767A27_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_Start_mCDB4CA0BA9640AEB64F22624FE48EC1A884A2FE6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_Update_m8CFC417CE62D758A1DB337FB385A79527456C374_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager__ctor_m474C60227FA1AB11C0845B6F50681A2835FF0A9D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_get_Current_m9CA54ED53D1916C28657C21080A94F74ADD9D07F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_get_LevelId_mB347FD09DD05B839DCE0EC0AD6BE5E69394C7834_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_get_SaveKey_mE6190F10E1C983853522DACBC3DF3424C97D44CF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_get_Save_mCD5F238EA37A84FCF58CBF84E8CC9ED90E7775A5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelStateManager_set_Current_m21C1EC732AD4058E2633FD78AE16C438B026208D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Clear_mC6C7AEBB0F980A717A87C0D12377984A464F0934_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Contains_m359254483BE42CAD4DCA8FBAFB87473FB4CF00E1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Object_FindAnyObjectByType_TisSphereBody_tAAEA814233272BEF13516D3536CA88414467CE70_mF5002FC09F0881D99A36D6191F3C16AA767528EC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Object_FindAnyObjectByType_TisStaticVirtualJoystickInput_tB9300F6D32E8985A1BE1C30CE49BD4175002EDC6_m5540B563C35662210655396F746E8438F3E2511A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PlayerController_Awake_mB39526C841ED3C31926C34BCBC74C614148FE85E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PlayerController_FixedUpdate_m9C1D385AA195415918AA4740748281CB7E49284C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PlayerController_Possess_mB877315E2A7566A3333EF959C2D524A746FD785F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PlayerController_Start_m52E3F55351084E55DE22F4DF708CE2A5570E8471_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PlayerController__ctor_mDC8A288AEE76D5DFD0C44DC69216C6459F3FCC44_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PlayerController_add_OnActiveBodyChanged_m368C9098DDA537168B3F007E1B155398DA83FF47_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PlayerController_remove_OnActiveBodyChanged_m6B8BDA018BA3013ED89A67EAF9B5F4F998715E06_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PlayerController_set_ActiveBody_mCA8B6DB45B1BF75D8810F3F99876E2B297D2C237_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Quaternion_LookRotation_mFB02EDC8F733774DFAC3BEA4B4BB265A228F8307_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SaveServiceExtensions_SaveObject_TisLevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C_mAE26E7BDD24B46368ECD2658AB33E2ECC5D0DB8E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SaveServiceExtensions_TryLoadObject_TisLevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C_m7499591DA3A3DDE7072C2FC27A5D9E17FD1C9384_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Services_get_Config_m5995F795AD01B199C4AC1EA757E3A2C2D466EB4B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Services_get_Save_m0F051737601C3513AED475D8FFD9A52E6A547397_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Services_get_Sync_mA20BA78E02A7FF3BCEB65BCA3DD47114BB498DDD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Services_get_Wallet_m096FE8E0D06DB9471B77BCB330EB90A97D1634EF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SphereBody_Awake_mB57EC1014400BBF0EB75DC92177EAA8A1C93B575_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SphereBody_FixedUpdate_m1A4E5B100E5495B0B6B7A7BA0100CB45FE0C341E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SphereBody_GetGroundCheckOrigin_m684321789F5E28D02B131BC37400460E42B583D9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SphereBody_OnDrawGizmos_mCC240802DFB70FBB27B72CD7D425931D8B3FCCBD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SphereBody_SetMoveInput_mE2F2B393A90242BBBD7282478A8481072199D6C2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SphereBody_SetPossessed_m55B230D1AD5F9CE536244F61F2716C0A40C11A4D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SphereBody_TeleportTo_m97CCF8F95230D9B8230991F9DB0AF3F079E34A35_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SphereBody__ctor_m5DFEFFA6D89671C5D31EB9DF077BF62D8EE2240B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SphereBody_get_IsGrounded_m06B9623919F23B76CB37D7DE39C7C502CE64A96A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SphereBody_get_IsPossessed_mE997F1E2687A8A7940828F225A11C9473B70B662_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SphereBody_set_IsPossessed_mC0ACA7D68FAC8CD8181E3F219F0A5A1C79788E67_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector2_ClampMagnitude_m9BF093877BD11282C41088022FE4AE70A3A0ECA9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3_RotateTowards_m884BB56D5A071EF6008F9354D5FF1C9A1913AF92_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3_get_down_mF62B2AE7C5AC31EAC9CB62797C7190C90A7A8599_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Vector3_op_UnaryNegation_m5450829F333BD2A88AF9A592C4EE331661225915_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeType* Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* CameraFollow_tFDC3A3A80F939F193FDDB8CC5FCCBCD42E0224C2_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* CoinPickup_tD7EEB62D0C745FB2E4AE6801591B3150E886E608_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* Color_tD001788D726C3A7F1379BEED0260B9591F440C1F_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* Scene_tA1DC762B79745EB5140F054C884855B922318356_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* StringBuilder_t_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* String_t_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_0_0_0_var;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+
+struct KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3;
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct U3CModuleU3E_t66099CA75D76DC9D67FEE7DBADA91C057C8E4024 
+{
+};
+struct List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD  : public RuntimeObject
+{
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E  : public RuntimeObject
+{
+	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct Services_t38485A6E0F91A872A521008765E690DB897232B0  : public RuntimeObject
+{
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct StringBuilder_t  : public RuntimeObject
+{
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___m_ChunkChars;
+	StringBuilder_t* ___m_ChunkPrevious;
+	int32_t ___m_ChunkLength;
+	int32_t ___m_ChunkOffset;
+	int32_t ___m_MaxCapacity;
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F 
+{
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+};
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	double ___m_value;
+};
+struct EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 
+{
+	union
+	{
+		struct
+		{
+			uint64_t ___m_rawData;
+		};
+		uint8_t EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8__padding[8];
+	};
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 
+{
+	float ___m_Time;
+	float ___m_Value;
+	float ___m_InTangent;
+	float ___m_OutTangent;
+	int32_t ___m_WeightedMode;
+	float ___m_InWeight;
+	float ___m_OutWeight;
+};
+struct LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB 
+{
+	int32_t ___m_Mask;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	float ___x;
+	float ___y;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354  : public RuntimeObject
+{
+	intptr_t ___m_Ptr;
+	bool ___m_RequiresNativeCleanup;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_pinvoke
+{
+	intptr_t ___m_Ptr;
+	int32_t ___m_RequiresNativeCleanup;
+};
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_marshaled_com
+{
+	intptr_t ___m_Ptr;
+	int32_t ___m_RequiresNativeCleanup;
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct ForceMode_t603F3ECB085E4FDD30C91273A469047EA64F4459 
+{
+	int32_t ___value__;
+};
+struct LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C  : public RuntimeObject
+{
+	String_t* ___levelId;
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___collectedCoinIds;
+	bool ___hasLastPosition;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___lastPosition;
+	bool ___hasGroundedPosition;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___lastGroundedPosition;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct QueryTriggerInteraction_t5AA443202C8B671F391534A002B7CF48A1412D23 
+{
+	int32_t ___value__;
+};
+struct SceneHandle_t4C3B517546B91EF78A6ED15DDC6C54AB5E03D8A3 
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___m_Value;
+};
+struct Space_tF043E93E06B702DD05199C28C6F779049B38A969 
+{
+	int32_t ___value__;
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct Scene_tA1DC762B79745EB5140F054C884855B922318356 
+{
+	SceneHandle_t4C3B517546B91EF78A6ED15DDC6C54AB5E03D8A3 ___m_Handle;
+};
+struct Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB  : public MulticastDelegate_t
+{
+};
+struct Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505  : public MulticastDelegate_t
+{
+};
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07  : public MulticastDelegate_t
+{
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Rigidbody_t268697F5A994213ED97393309870968BC1C7393C  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	uint32_t ___m_NonSerializedVersion;
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct CameraFollow_tFDC3A3A80F939F193FDDB8CC5FCCBCD42E0224C2  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___playerTransform;
+	float ___followDistance;
+	float ___heightOffset;
+	float ___followElasticity;
+	float ___aimElasticity;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___speedToTrailInfluence;
+	float ___maxTrailOrbitSpeed;
+	Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* ___playerRigidbody;
+};
+struct CoinPickup_tD7EEB62D0C745FB2E4AE6801591B3150E886E608  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	String_t* ___coinId;
+	float ___bobHeight;
+	float ___bobSpeed;
+	float ___rotationSpeed;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___startPosition;
+	bool ___isCollected;
+};
+struct LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	String_t* ___levelId;
+	SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* ___player;
+	float ___sampleInterval;
+	LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* ___currentData;
+	float ___sampleTimer;
+	bool ___isDirty;
+};
+struct PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* ___initialBody;
+	RuntimeObject* ___movementProvider;
+	SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* ___U3CActiveBodyU3Ek__BackingField;
+	Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* ___OnActiveBodyChanged;
+};
+struct SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	float ___acceleration;
+	float ___aiAccelerationMultiplier;
+	float ___topSpeed;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___accelerationBySpeedRatio;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___groundMask;
+	float ___groundCheckRadius;
+	float ___groundCheckOffset;
+	bool ___showGroundGizmo;
+	Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* ___rb;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___pendingMoveInput;
+	bool ___U3CIsPossessedU3Ek__BackingField;
+};
+struct StaticVirtualJoystickInput_tB9300F6D32E8985A1BE1C30CE49BD4175002EDC6  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___background;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___handle;
+	float ___handleRange;
+	float ___deadZone;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___responseCurve;
+	bool ___U3CIsDraggingU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CInputVectorU3Ek__BackingField;
+};
+struct List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_StaticFields
+{
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___s_emptyArray;
+};
+struct List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E_StaticFields
+{
+	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___s_emptyArray;
+};
+struct Services_t38485A6E0F91A872A521008765E690DB897232B0_StaticFields
+{
+	RuntimeObject* ___U3CSaveU3Ek__BackingField;
+	RuntimeObject* ___U3CSyncU3Ek__BackingField;
+	RuntimeObject* ___U3CAccountU3Ek__BackingField;
+	RuntimeObject* ___U3CSettingsU3Ek__BackingField;
+	RuntimeObject* ___U3CWalletU3Ek__BackingField;
+	RuntimeObject* ___U3CSkinsU3Ek__BackingField;
+	RuntimeObject* ___U3CConfigU3Ek__BackingField;
+	RuntimeObject* ___U3CScenesU3Ek__BackingField;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields
+{
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___identityQuaternion;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___zeroVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___oneVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___upVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___downVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___leftVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___rightVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___positiveInfinityVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___negativeInfinityVector;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticFields
+{
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPreCull;
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPreRender;
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPostRender;
+};
+struct LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_StaticFields
+{
+	LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* ___U3CCurrentU3Ek__BackingField;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 m_Items[1];
+
+	inline Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Il2CppSharedGenericObject* m_Items[1];
+
+	inline Il2CppSharedGenericObject* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Il2CppSharedGenericObject** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Il2CppSharedGenericObject* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Il2CppSharedGenericObject* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Il2CppSharedGenericObject** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Il2CppSharedGenericObject* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Object_FindAnyObjectByType_TisIl2CppSharedGenericObject_m5A9F0A9B2072C8A5989356217B8EFD02E7063F90_gshared (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Component_GetComponent_TisIl2CppSharedGenericObject_mB7566A31421DEE164644EC1F96FB5EE487B96CC2_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Component_GetComponentInParent_TisIl2CppSharedGenericObject_m2548D31CCA4E66FC72CB7700AF8185042174B3BB_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Component_GetComponentInChildren_TisIl2CppSharedGenericObject_mB20EB08C5165B2F17789441548186D16B057681B_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Contains_m63E643DC9A821297E2EBF9085D93B39BFC2F9DCE_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_mCCC05B98943E8F4E0F6FBF47063A269048AE71E5_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m9832942FE310479E64D9D0D23F29C65305BE1622_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SaveServiceExtensions_SaveObject_TisIl2CppSharedGenericObject_m7F19D205E905D4016715CF541B605A6AE63D11E5_gshared (RuntimeObject* ___0_save, String_t* ___1_key, Il2CppSharedGenericObject* ___2_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SaveServiceExtensions_TryLoadObject_TisIl2CppSharedGenericObject_mA3E6605ACF01E366A5DE278A3B404DC59C999A75_gshared (RuntimeObject* ___0_save, String_t* ___1_key, Il2CppSharedGenericObject** ___2_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mDB8F7C7381C08B4DCE4E409D2FA4073BC17F90B5_gshared_inline (Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* __this, Il2CppSharedGenericObject* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+inline SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* Object_FindAnyObjectByType_TisSphereBody_tAAEA814233272BEF13516D3536CA88414467CE70_mF5002FC09F0881D99A36D6191F3C16AA767528EC (const RuntimeMethod* method)
+{
+	return ((  SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* (*) (const RuntimeMethod*))Object_FindAnyObjectByType_TisIl2CppSharedGenericObject_m5A9F0A9B2072C8A5989356217B8EFD02E7063F90_gshared)(method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+inline Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* Component_GetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m4B5CAD64B52D153BEA96432633CA9A45FA523DD8 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisIl2CppSharedGenericObject_mB7566A31421DEE164644EC1F96FB5EE487B96CC2_gshared)(__this, method);
+}
+inline Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* Component_GetComponentInParent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m49365CF93735FBE624C3828C66E7AD5FF67AD40D (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponentInParent_TisIl2CppSharedGenericObject_m2548D31CCA4E66FC72CB7700AF8185042174B3BB_gshared)(__this, method);
+}
+inline Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* Component_GetComponentInChildren_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m8D7F962D37E4362174AE5FE843014811F239F155 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponentInChildren_TisIl2CppSharedGenericObject_mB20EB08C5165B2F17789441548186D16B057681B_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_fixedDeltaTime_m43136893D00AF5D5FE80AD05609558F6E2381381 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_UnaryNegation_m5450829F333BD2A88AF9A592C4EE331661225915_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Rigidbody_get_linearVelocity_m367F5415641E5FB968440A91BAE2FCB8CAEA2C8C (Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AnimationCurve_Evaluate_m50B857043DE251A186032ADBCBB4CEF817F4EE3C (AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* __this, float ___0_time, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_RotateTowards_m884BB56D5A071EF6008F9354D5FF1C9A1913AF92_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_current, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_target, float ___2_maxRadiansDelta, float ___3_maxMagnitudeDelta, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_LookRotation_mFB02EDC8F733774DFAC3BEA4B4BB265A228F8307_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_forward, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_upwards, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34 (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0* __this, float ___0_time, float ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnimationCurve__ctor_mEABC98C03805713354D61E50D9340766BD5B717E (AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* __this, KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* ___0_keys, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+inline void List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*, const RuntimeMethod*))List_1__ctor_m7378BA5FBCA1E88080985FB810820B3F47DAD54C_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_IsNullOrWhiteSpace_m42E1F3B2C358068D645E46F01CF1834DC77A5A10 (String_t* ___0_value, const RuntimeMethod* method) ;
+inline bool List_1_Contains_m359254483BE42CAD4DCA8FBAFB87473FB4CF00E1 (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* __this, String_t* ___0_item, const RuntimeMethod* method)
+{
+	return ((  bool (*) (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*, String_t*, const RuntimeMethod*))List_1_Contains_m63E643DC9A821297E2EBF9085D93B39BFC2F9DCE_gshared)(__this, ___0_item, method);
+}
+inline void List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* __this, String_t* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*, String_t*, const RuntimeMethod*))List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline)(__this, ___0_item, method);
+}
+inline void List_1_Clear_mC6C7AEBB0F980A717A87C0D12377984A464F0934_inline (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*, const RuntimeMethod*))List_1_Clear_mCCC05B98943E8F4E0F6FBF47063A269048AE71E5_gshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D (StringBuilder_t* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringBuilder_t* StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D (StringBuilder_t* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_inline (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*, const RuntimeMethod*))List_1_get_Count_m9832942FE310479E64D9D0D23F29C65305BE1622_gshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Join_m8159F953B3D62AA54A0853A6E9573CDC0F63E158 (String_t* ___0_separator, RuntimeObject* ___1_values, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987 (String_t* ___0_format, RuntimeObject* ___1_arg0, RuntimeObject* ___2_arg1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Scene_tA1DC762B79745EB5140F054C884855B922318356 SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Scene_get_name_m3C818DFA663E159274DAD823B780C7616C5E2A8C (Scene_tA1DC762B79745EB5140F054C884855B922318356* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LevelStateManager_get_LevelId_mB347FD09DD05B839DCE0EC0AD6BE5E69394C7834 (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Services_get_Save_m0F051737601C3513AED475D8FFD9A52E6A547397_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* LevelStateManager_get_Current_m9CA54ED53D1916C28657C21080A94F74ADD9D07F_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogWarning_m23033D7E2F0F298BE465B7F3A63CDF40A4EB70EB (RuntimeObject* ___0_message, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_context, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LevelStateManager_set_Current_m21C1EC732AD4058E2633FD78AE16C438B026208D_inline (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Services_get_Sync_mA20BA78E02A7FF3BCEB65BCA3DD47114BB498DDD_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_LoadLevelData_mCBF00820EBC2EFCBBDB3D0C1EDBD9218950212DC (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_RestorePlayerPositionIfSaved_mE4E5C77C80A6E76D74F8FC47CC7CEEA8A596529F (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_SamplePlayerState_m84E6C8FA4AB5B57DE4D8353BFD35DB30F5335107 (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LevelSaveData_IsCoinCollected_m14DC2FF4A2FE13E828BDCF83F645FEE76707F09F (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* __this, String_t* ___0_coinId, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSaveData_MarkCoinCollected_m90D93FA69C4CD7986B18CDCD917E8AEBAD11C70F (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* __this, String_t* ___0_coinId, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_LogDebugState_mE06E15AF6414227A67A45E05282CB310E648A88A (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, String_t* ___0_context, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* LevelStateManager_get_Save_mCD5F238EA37A84FCF58CBF84E8CC9ED90E7775A5 (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LevelStateManager_get_SaveKey_mE6190F10E1C983853522DACBC3DF3424C97D44CF (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) ;
+inline void SaveServiceExtensions_SaveObject_TisLevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C_mAE26E7BDD24B46368ECD2658AB33E2ECC5D0DB8E (RuntimeObject* ___0_save, String_t* ___1_key, LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* ___2_value, const RuntimeMethod* method)
+{
+	((  void (*) (RuntimeObject*, String_t*, LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C*, const RuntimeMethod*))SaveServiceExtensions_SaveObject_TisIl2CppSharedGenericObject_m7F19D205E905D4016715CF541B605A6AE63D11E5_gshared)(___0_save, ___1_key, ___2_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSaveData__ctor_mABD0327C7C4FE888BA116AE6FCF2C1F6795567AC (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* __this, String_t* ___0_levelId, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSaveData_ResetForFreshRun_m555FDAF4C9B3E6E0484BC62A5A63B9EBF93C1DB5 (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_SaveNow_m95C3721D0C35B567D665C91AFF41A9507F767A27 (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) ;
+inline bool SaveServiceExtensions_TryLoadObject_TisLevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C_m7499591DA3A3DDE7072C2FC27A5D9E17FD1C9384 (RuntimeObject* ___0_save, String_t* ___1_key, LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C** ___2_value, const RuntimeMethod* method)
+{
+	return ((  bool (*) (RuntimeObject*, String_t*, LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C**, const RuntimeMethod*))SaveServiceExtensions_TryLoadObject_TisIl2CppSharedGenericObject_mA3E6605ACF01E366A5DE278A3B404DC59C999A75_gshared)(___0_save, ___1_key, ___2_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LevelSaveData_TryGetRestorePosition_mD585B5F881668B0FA77E1AD8A68E0AF3669CAA9F (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_restorePosition, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SphereBody_TeleportTo_m97CCF8F95230D9B8230991F9DB0AF3F079E34A35 (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPosition, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SphereBody_get_IsGrounded_m06B9623919F23B76CB37D7DE39C7C502CE64A96A (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSaveData_RecordPosition_m08E78BF5675D9D6C18D0A392EE0792CA9A8F66B0 (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, bool ___1_isGrounded, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_m06155ED25645EBBC06B4C8F05235EF41B1489C7E (RuntimeObject* ___0_message, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_context, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LevelSaveData_ToDebugString_m1FABBDC80D0D607D8C4F94539DD1EB402EF3E895 (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C (String_t* ___0_format, RuntimeObject* ___1_arg0, RuntimeObject* ___2_arg1, RuntimeObject* ___3_arg2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LevelStateManager_IsCoinCollected_mFF998A386878F98FAB18580EDB29E2111616E30B (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, String_t* ___0_coinId, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_Rotate_mAE711E1B1F639FDBA7B456E1E1B35DB90EEB737A (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_eulers, int32_t ___1_relativeTo, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Component_CompareTag_mE6F8897E84F12DF12D302FFC4D58204D51096FC5 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, String_t* ___0_tag, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Services_get_Config_m5995F795AD01B199C4AC1EA757E3A2C2D466EB4B_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Services_get_Wallet_m096FE8E0D06DB9471B77BCB330EB90A97D1634EF_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_MarkCoinCollected_mDC832DF6618FAC97FFDA024A235BC9C8AF0EAB63 (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, String_t* ___0_coinId, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00 (Delegate_t* ___0_a, Delegate_t* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3 (Delegate_t* ___0_source, Delegate_t* ___1_value, const RuntimeMethod* method) ;
+inline StaticVirtualJoystickInput_tB9300F6D32E8985A1BE1C30CE49BD4175002EDC6* Object_FindAnyObjectByType_TisStaticVirtualJoystickInput_tB9300F6D32E8985A1BE1C30CE49BD4175002EDC6_m5540B563C35662210655396F746E8438F3E2511A (const RuntimeMethod* method)
+{
+	return ((  StaticVirtualJoystickInput_tB9300F6D32E8985A1BE1C30CE49BD4175002EDC6* (*) (const RuntimeMethod*))Object_FindAnyObjectByType_TisIl2CppSharedGenericObject_m5A9F0A9B2072C8A5989356217B8EFD02E7063F90_gshared)(method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E (RuntimeObject* ___0_message, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_context, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_Possess_mB877315E2A7566A3333EF959C2D524A746FD785F (PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88* __this, SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* ___0_newBody, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E_inline (PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SphereBody_SetPossessed_m55B230D1AD5F9CE536244F61F2716C0A40C11A4D (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, bool ___0_possessed, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerController_set_ActiveBody_mCA8B6DB45B1BF75D8810F3F99876E2B297D2C237_inline (PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88* __this, SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* ___0_value, const RuntimeMethod* method) ;
+inline void Action_1_Invoke_m4FB9435C08BA774FFE0ADF6A64A46C80CC65C4F3_inline (Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* __this, SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* ___0_obj, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB*, SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70*, const RuntimeMethod*))Action_1_Invoke_mDB8F7C7381C08B4DCE4E409D2FA4073BC17F90B5_gshared_inline)(__this, ___0_obj, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SphereBody_SetMoveInput_mE2F2B393A90242BBBD7282478A8481072199D6C2 (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_inputDelta, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SphereBody_GetGroundCheckOrigin_m684321789F5E28D02B131BC37400460E42B583D9 (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D_inline (LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___0_mask, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Physics_CheckSphere_mC32BB961B0CF9D23EDDEEC3F30021FD1BE88E261 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, float ___1_radius, int32_t ___2_layerMask, int32_t ___3_queryTriggerInteraction, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SphereBody_set_IsPossessed_mC0ACA7D68FAC8CD8181E3F219F0A5A1C79788E67_inline (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SphereBody_get_IsPossessed_mE997F1E2687A8A7940828F225A11C9473B70B662_inline (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Rigidbody_set_linearVelocity_m29AE03D5FC079EAD4202FCF72E2AEBDC19363985 (Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Rigidbody_set_angularVelocity_m23266B4E52BF0D2E65CC984AC73CC40B8D4A27E0 (Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Rigidbody_set_position_mA15BE12B8D82220E8CA90A0F0CBFB206FE81B41C (Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_right_mC6DC057C23313802E2186A9E0DB760D795A758A4 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_ClampMagnitude_m9BF093877BD11282C41088022FE4AE70A3A0ECA9_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_vector, float ___1_maxLength, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Rigidbody_AddForce_mBDBC288D0E266BC1B62E3649B4FCE46E7EA9CCBC (Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_force, int32_t ___1_mode, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_down_mF62B2AE7C5AC31EAC9CB62797C7190C90A7A8599_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34 (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_yellow_m66637FA14383E8D74F24AE256B577CE1D55D469F_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Gizmos_set_color_m53927A2741937484180B20B55F7F20F8F60C5797 (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Gizmos_DrawWireSphere_m12C01EC9334C32425074A214C5B876271B3DDBA1 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_center, float ___1_radius, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB LayerMask_op_Implicit_m01C8996A2CB2085328B9C33539C43139660D8222 (int32_t ___0_intVal, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Internal_RotateTowards_mAEFE707F84BEAC3FD2B3A11A639F7E0E6A9F664D (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_current, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_target, float ___2_maxRadiansDelta, float ___3_maxMagnitudeDelta, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Internal_LookRotation_m489E6A5E916949FFE91C0B11A60C6016D996C1E0 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_forward, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_upwards, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Internal_Slerp_mDD63B8384FB0F0AAD4B59635B1D66D6ECB49E763 (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) ;
+inline void List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81 (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E*, Il2CppSharedGenericObject*, const RuntimeMethod*))List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81_gshared)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB (RuntimeArray* ___0_array, int32_t ___1_index, int32_t ___2_length, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88311
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraFollow_Start_m4BF19F03999F965418424522D8316968FCF421E6 (CameraFollow_tFDC3A3A80F939F193FDDB8CC5FCCBCD42E0224C2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CameraFollow_Start_m4BF19F03999F965418424522D8316968FCF421E6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponentInChildren_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m8D7F962D37E4362174AE5FE843014811F239F155_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponentInParent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m49365CF93735FBE624C3828C66E7AD5FF67AD40D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m4B5CAD64B52D153BEA96432633CA9A45FA523DD8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_FindAnyObjectByType_TisSphereBody_tAAEA814233272BEF13516D3536CA88414467CE70_mF5002FC09F0881D99A36D6191F3C16AA767528EC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	bool V_0 = false;
+	SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* V_1 = NULL;
+	bool V_2 = false;
+	bool V_3 = false;
+	bool V_4 = false;
+	bool V_5 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_1));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, CameraFollow_Start_m4BF19F03999F965418424522D8316968FCF421E6_RuntimeMethod_var, methodExecutionContextThis, NULL, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 0));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 1));
+	int32_t G_B7_0 = 0;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 2));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:45>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 3));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___playerTransform;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 4));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 4));
+		V_0 = L_1;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 5));
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 6));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:47>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 7));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 8));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_3;
+		L_3 = Object_FindAnyObjectByType_TisSphereBody_tAAEA814233272BEF13516D3536CA88414467CE70_mF5002FC09F0881D99A36D6191F3C16AA767528EC(Object_FindAnyObjectByType_TisSphereBody_tAAEA814233272BEF13516D3536CA88414467CE70_mF5002FC09F0881D99A36D6191F3C16AA767528EC_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 8));
+		V_1 = L_3;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:48>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 9));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_4 = V_1;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 10));
+		bool L_5;
+		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 10));
+		V_2 = L_5;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 11));
+		bool L_6 = V_2;
+		if (!L_6)
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 12));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:50>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 13));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_7 = V_1;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 14));
+		NullCheck(L_7);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8;
+		L_8 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_7, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 14));
+		__this->___playerTransform = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___playerTransform), (void*)L_8);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 15));
+	}
+
+IL_0031:
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 16));
+	}
+
+IL_0032:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:54>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 17));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = __this->___playerTransform;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 18));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_10;
+		L_10 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_9, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 18));
+		if (!L_10)
+		{
+			goto IL_004e;
+		}
+	}
+	{
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_11 = __this->___playerRigidbody;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 19));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_12;
+		L_12 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_11, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 19));
+		G_B7_0 = ((int32_t)(L_12));
+		goto IL_004f;
+	}
+
+IL_004e:
+	{
+		G_B7_0 = 0;
+	}
+
+IL_004f:
+	{
+		V_3 = (bool)G_B7_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 20));
+		bool L_13 = V_3;
+		if (!L_13)
+		{
+			goto IL_00b0;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 21));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:56>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 22));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14 = __this->___playerTransform;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 23));
+		NullCheck(L_14);
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_15;
+		L_15 = Component_GetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m4B5CAD64B52D153BEA96432633CA9A45FA523DD8(L_14, Component_GetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m4B5CAD64B52D153BEA96432633CA9A45FA523DD8_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 23));
+		__this->___playerRigidbody = L_15;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___playerRigidbody), (void*)L_15);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:57>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 24));
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_16 = __this->___playerRigidbody;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 25));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_17;
+		L_17 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_16, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 25));
+		V_4 = L_17;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 26));
+		bool L_18 = V_4;
+		if (!L_18)
+		{
+			goto IL_008a;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 27));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:59>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 28));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19 = __this->___playerTransform;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 29));
+		NullCheck(L_19);
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_20;
+		L_20 = Component_GetComponentInParent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m49365CF93735FBE624C3828C66E7AD5FF67AD40D(L_19, Component_GetComponentInParent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m49365CF93735FBE624C3828C66E7AD5FF67AD40D_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 29));
+		__this->___playerRigidbody = L_20;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___playerRigidbody), (void*)L_20);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 30));
+	}
+
+IL_008a:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:61>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 31));
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_21 = __this->___playerRigidbody;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 32));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_22;
+		L_22 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_21, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 32));
+		V_5 = L_22;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 33));
+		bool L_23 = V_5;
+		if (!L_23)
+		{
+			goto IL_00af;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 34));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:63>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 35));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_24 = __this->___playerTransform;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 36));
+		NullCheck(L_24);
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_25;
+		L_25 = Component_GetComponentInChildren_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m8D7F962D37E4362174AE5FE843014811F239F155(L_24, Component_GetComponentInChildren_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m8D7F962D37E4362174AE5FE843014811F239F155_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 36));
+		__this->___playerRigidbody = L_25;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___playerRigidbody), (void*)L_25);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 37));
+	}
+
+IL_00af:
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 38));
+	}
+
+IL_00b0:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:66>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 39));
+		return;
+	}
+}
+// Method Definition Index: 88312
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraFollow_FixedUpdate_mD5EBA87C7C0A50D76976F41178638BF78C1C928D (CameraFollow_tFDC3A3A80F939F193FDDB8CC5FCCBCD42E0224C2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CameraFollow_FixedUpdate_mD5EBA87C7C0A50D76976F41178638BF78C1C928D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	float V_0 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	float V_4 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	bool V_6 = false;
+	bool V_7 = false;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_8;
+	memset((&V_8), 0, sizeof(V_8));
+	float V_9 = 0.0f;
+	float V_10 = 0.0f;
+	bool V_11 = false;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_12;
+	memset((&V_12), 0, sizeof(V_12));
+	float V_13 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_14;
+	memset((&V_14), 0, sizeof(V_14));
+	bool V_15 = false;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_16;
+	memset((&V_16), 0, sizeof(V_16));
+	float V_17 = 0.0f;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_0), (&V_1), (&V_2), (&V_3), (&V_4), (&V_5), (&V_8), (&V_9), (&V_10), (&V_12), (&V_13), (&V_16), (&V_17));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, CameraFollow_FixedUpdate_mD5EBA87C7C0A50D76976F41178638BF78C1C928D_RuntimeMethod_var, methodExecutionContextThis, NULL, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 40));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 41));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 G_B5_0;
+	memset((&G_B5_0), 0, sizeof(G_B5_0));
+	int32_t G_B9_0 = 0;
+	int32_t G_B13_0 = 0;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 42));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:70>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 43));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___playerTransform;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 44));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 44));
+		V_6 = L_1;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 45));
+		bool L_2 = V_6;
+		if (!L_2)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:70>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 46));
+		goto IL_0242;
+	}
+
+IL_0018:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:72>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 47));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 48));
+		float L_3;
+		L_3 = Time_get_fixedDeltaTime_m43136893D00AF5D5FE80AD05609558F6E2381381(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 48));
+		V_0 = L_3;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:75>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:76>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:77>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:78>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:79>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 49));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 50));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 50));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 51));
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_4, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 51));
+		float L_6 = L_5.___x;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7 = __this->___playerTransform;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 52));
+		NullCheck(L_7);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_7, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 52));
+		float L_9 = L_8.___x;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 53));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
+		L_10 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 53));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 54));
+		NullCheck(L_10);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_10, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 54));
+		float L_12 = L_11.___z;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_13 = __this->___playerTransform;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 55));
+		NullCheck(L_13);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_13, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 55));
+		float L_15 = L_14.___z;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 56));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_1), ((float)il2cpp_codegen_subtract(L_6, L_9)), (0.0f), ((float)il2cpp_codegen_subtract(L_12, L_15)), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 56));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:81>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:82>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:83>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 57));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 58));
+		float L_16;
+		L_16 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_1), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 58));
+		if ((((float)L_16) > ((float)(9.99999975E-05f))))
+		{
+			goto IL_0086;
+		}
+	}
+	{
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 59));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+		L_17 = Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 59));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 60));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
+		L_18 = Vector3_op_UnaryNegation_m5450829F333BD2A88AF9A592C4EE331661225915_inline(L_17, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 60));
+		G_B5_0 = L_18;
+		goto IL_008d;
+	}
+
+IL_0086:
+	{
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 61));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_1), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 61));
+		G_B5_0 = L_19;
+	}
+
+IL_008d:
+	{
+		V_2 = G_B5_0;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:86>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 62));
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_20 = __this->___playerRigidbody;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 63));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_21;
+		L_21 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_20, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 63));
+		if (!L_21)
+		{
+			goto IL_00b3;
+		}
+	}
+	{
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_22 = __this->___speedToTrailInfluence;
+		if (!L_22)
+		{
+			goto IL_00b3;
+		}
+	}
+	{
+		float L_23 = __this->___maxTrailOrbitSpeed;
+		G_B9_0 = ((((float)L_23) > ((float)(0.0f)))? 1 : 0);
+		goto IL_00b4;
+	}
+
+IL_00b3:
+	{
+		G_B9_0 = 0;
+	}
+
+IL_00b4:
+	{
+		V_7 = (bool)G_B9_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 64));
+		bool L_24 = V_7;
+		if (!L_24)
+		{
+			goto IL_015f;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 65));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:88>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:89>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:90>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:91>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:92>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 66));
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_25 = __this->___playerRigidbody;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 67));
+		NullCheck(L_25);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26;
+		L_26 = Rigidbody_get_linearVelocity_m367F5415641E5FB968440A91BAE2FCB8CAEA2C8C(L_25, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 67));
+		float L_27 = L_26.___x;
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_28 = __this->___playerRigidbody;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 68));
+		NullCheck(L_28);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29;
+		L_29 = Rigidbody_get_linearVelocity_m367F5415641E5FB968440A91BAE2FCB8CAEA2C8C(L_28, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 68));
+		float L_30 = L_29.___z;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 69));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_8), L_27, (0.0f), L_30, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 69));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:94>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 70));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 71));
+		float L_31;
+		L_31 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline((&V_8), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 71));
+		V_9 = L_31;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:95>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 72));
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_32 = __this->___speedToTrailInfluence;
+		float L_33 = V_9;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 73));
+		NullCheck(L_32);
+		float L_34;
+		L_34 = AnimationCurve_Evaluate_m50B857043DE251A186032ADBCBB4CEF817F4EE3C(L_32, L_33, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 73));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 74));
+		float L_35;
+		L_35 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_34, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 74));
+		V_10 = L_35;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:97>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 75));
+		float L_36 = V_10;
+		if ((!(((float)L_36) > ((float)(9.99999975E-05f)))))
+		{
+			goto IL_011b;
+		}
+	}
+	{
+		float L_37 = V_9;
+		G_B13_0 = ((((float)L_37) > ((float)(0.00999999978f)))? 1 : 0);
+		goto IL_011c;
+	}
+
+IL_011b:
+	{
+		G_B13_0 = 0;
+	}
+
+IL_011c:
+	{
+		V_11 = (bool)G_B13_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 76));
+		bool L_38 = V_11;
+		if (!L_38)
+		{
+			goto IL_015e;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 77));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:99>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 78));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 79));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_39;
+		L_39 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_8), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 79));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 80));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_40;
+		L_40 = Vector3_op_UnaryNegation_m5450829F333BD2A88AF9A592C4EE331661225915_inline(L_39, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 80));
+		V_12 = L_40;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:100>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 81));
+		float L_41 = __this->___maxTrailOrbitSpeed;
+		float L_42 = V_10;
+		float L_43 = V_0;
+		V_13 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_41, L_42)), L_43)), (0.0174532924f)));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:102>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:103>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:104>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:105>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:106>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:107>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 82));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_44 = V_2;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_45 = V_12;
+		float L_46 = V_13;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 83));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_47;
+		L_47 = Vector3_RotateTowards_m884BB56D5A071EF6008F9354D5FF1C9A1913AF92_inline(L_44, L_45, L_46, ((std::numeric_limits<float>::max)()), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 83));
+		V_14 = L_47;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 84));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_48;
+		L_48 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_14), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 84));
+		V_2 = L_48;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 85));
+	}
+
+IL_015e:
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 86));
+	}
+
+IL_015f:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:112>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:113>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:114>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:115>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 87));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_49 = __this->___playerTransform;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 88));
+		NullCheck(L_49);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_50;
+		L_50 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_49, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 88));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_51 = V_2;
+		float L_52 = __this->___followDistance;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 89));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_53;
+		L_53 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_51, L_52, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 89));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 90));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_54;
+		L_54 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_50, L_53, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 90));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 91));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_55;
+		L_55 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 91));
+		float L_56 = __this->___heightOffset;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 92));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_57;
+		L_57 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_55, L_56, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 92));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 93));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_58;
+		L_58 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_54, L_57, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 93));
+		V_3 = L_58;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:117>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 94));
+		float L_59 = __this->___followElasticity;
+		float L_60 = V_0;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 95));
+		float L_61;
+		L_61 = expf(((float)il2cpp_codegen_multiply(((-L_59)), L_60)));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 95));
+		V_4 = ((float)il2cpp_codegen_subtract((1.0f), L_61));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:118>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 96));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 97));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_62;
+		L_62 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 97));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 98));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_63;
+		L_63 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 98));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 99));
+		NullCheck(L_63);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_64;
+		L_64 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_63, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 99));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_65 = V_3;
+		float L_66 = V_4;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 100));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_67;
+		L_67 = Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline(L_64, L_65, L_66, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 100));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 101));
+		NullCheck(L_62);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_62, L_67, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 101));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:121>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 102));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_68 = __this->___playerTransform;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 103));
+		NullCheck(L_68);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_69;
+		L_69 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_68, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 103));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 104));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_70;
+		L_70 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 104));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 105));
+		NullCheck(L_70);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_71;
+		L_71 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_70, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 105));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 106));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_72;
+		L_72 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_69, L_71, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 106));
+		V_5 = L_72;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:122>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 107));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 108));
+		float L_73;
+		L_73 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_5), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 108));
+		V_15 = (bool)((((float)L_73) > ((float)(9.99999975E-05f)))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 109));
+		bool L_74 = V_15;
+		if (!L_74)
+		{
+			goto IL_0242;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 110));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:124>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 111));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 112));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_75;
+		L_75 = Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline((&V_5), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 112));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 113));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_76;
+		L_76 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 113));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 114));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_77;
+		L_77 = Quaternion_LookRotation_mFB02EDC8F733774DFAC3BEA4B4BB265A228F8307_inline(L_75, L_76, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 114));
+		V_16 = L_77;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:125>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 115));
+		float L_78 = __this->___aimElasticity;
+		float L_79 = V_0;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 116));
+		float L_80;
+		L_80 = expf(((float)il2cpp_codegen_multiply(((-L_78)), L_79)));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 116));
+		V_17 = ((float)il2cpp_codegen_subtract((1.0f), L_80));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:126>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 117));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 118));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_81;
+		L_81 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 118));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 119));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_82;
+		L_82 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 119));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 120));
+		NullCheck(L_82);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_83;
+		L_83 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_82, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 120));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_84 = V_16;
+		float L_85 = V_17;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 121));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_86;
+		L_86 = Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15_inline(L_83, L_84, L_85, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 121));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 122));
+		NullCheck(L_81);
+		Transform_set_rotation_m61340DE74726CF0F9946743A727C4D444397331D(L_81, L_86, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 122));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 123));
+	}
+
+IL_0242:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:128>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 124));
+		return;
+	}
+}
+// Method Definition Index: 88313
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraFollow__ctor_mA9B6846E14E17336B4FEFBE0B50A0E20FB8D4AD5 (CameraFollow_tFDC3A3A80F939F193FDDB8CC5FCCBCD42E0224C2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CameraFollow__ctor_mA9B6846E14E17336B4FEFBE0B50A0E20FB8D4AD5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, CameraFollow__ctor_mA9B6846E14E17336B4FEFBE0B50A0E20FB8D4AD5_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 125));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 126));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:14>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 127));
+		__this->___followDistance = (8.0f);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:17>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 128));
+		__this->___heightOffset = (3.0f);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:21>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 129));
+		__this->___followElasticity = (6.0f);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:26>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 130));
+		__this->___aimElasticity = (10.0f);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:30>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:31>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:32>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:33>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:34>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:35>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 131));
+		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_0 = (KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3*)(KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3*)SZArrayNew(KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3_il2cpp_TypeInfo_var, (uint32_t)4);
+		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_1 = L_0;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 132));
+		Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34((&L_2), (0.0f), (0.0f), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 132));
+		NullCheck(L_1);
+		(L_1)->SetAt(static_cast<il2cpp_array_size_t>(0), (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0)L_2);
+		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_3 = L_1;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 133));
+		Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34((&L_4), (3.0f), (0.150000006f), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 133));
+		NullCheck(L_3);
+		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(1), (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0)L_4);
+		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_5 = L_3;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 134));
+		Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 L_6;
+		memset((&L_6), 0, sizeof(L_6));
+		Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34((&L_6), (12.0f), (0.850000024f), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 134));
+		NullCheck(L_5);
+		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(2), (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0)L_6);
+		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_7 = L_5;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 135));
+		Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34((&L_8), (20.0f), (1.0f), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 135));
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(3), (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0)L_8);
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 136));
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_9 = (AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354*)il2cpp_codegen_object_new(AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_il2cpp_TypeInfo_var);
+		AnimationCurve__ctor_mEABC98C03805713354D61E50D9340766BD5B717E(L_9, L_7, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 136));
+		__this->___speedToTrailInfluence = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___speedToTrailInfluence), (void*)L_9);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Camera/CameraFollow.cs:39>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 137));
+		__this->___maxTrailOrbitSpeed = (120.0f);
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 138));
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 138));
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88314
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSaveData__ctor_mB24B46B7451B97E159D09184412054EEB303F1E7 (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelSaveData__ctor_mB24B46B7451B97E159D09184412054EEB303F1E7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelSaveData__ctor_mB24B46B7451B97E159D09184412054EEB303F1E7_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 139));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 140));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:25>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 141));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 142));
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_0, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 142));
+		__this->___collectedCoinIds = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___collectedCoinIds), (void*)L_0);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:36>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 143));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 144));
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 144));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 145));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:38>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 146));
+		return;
+	}
+}
+// Method Definition Index: 88315
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSaveData__ctor_mABD0327C7C4FE888BA116AE6FCF2C1F6795567AC (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* __this, String_t* ___0_levelId, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelSaveData__ctor_mABD0327C7C4FE888BA116AE6FCF2C1F6795567AC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_levelId));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelSaveData__ctor_mABD0327C7C4FE888BA116AE6FCF2C1F6795567AC_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 147));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 148));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:25>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 149));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 150));
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_0, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 150));
+		__this->___collectedCoinIds = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___collectedCoinIds), (void*)L_0);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:40>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 151));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 152));
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 152));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 153));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:42>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 154));
+		String_t* L_1 = ___0_levelId;
+		__this->___levelId = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___levelId), (void*)L_1);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:43>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 155));
+		return;
+	}
+}
+// Method Definition Index: 88316
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LevelSaveData_IsCoinCollected_m14DC2FF4A2FE13E828BDCF83F645FEE76707F09F (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* __this, String_t* ___0_coinId, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelSaveData_IsCoinCollected_m14DC2FF4A2FE13E828BDCF83F645FEE76707F09F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Contains_m359254483BE42CAD4DCA8FBAFB87473FB4CF00E1_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_coinId));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelSaveData_IsCoinCollected_m14DC2FF4A2FE13E828BDCF83F645FEE76707F09F_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 156));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 157));
+	int32_t G_B3_0 = 0;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 158));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:47>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 159));
+		String_t* L_0 = ___0_coinId;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 160));
+		bool L_1;
+		L_1 = String_IsNullOrWhiteSpace_m42E1F3B2C358068D645E46F01CF1834DC77A5A10(L_0, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 160));
+		if (L_1)
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_2 = __this->___collectedCoinIds;
+		String_t* L_3 = ___0_coinId;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 161));
+		NullCheck(L_2);
+		bool L_4;
+		L_4 = List_1_Contains_m359254483BE42CAD4DCA8FBAFB87473FB4CF00E1(L_2, L_3, List_1_Contains_m359254483BE42CAD4DCA8FBAFB87473FB4CF00E1_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 161));
+		G_B3_0 = ((int32_t)(L_4));
+		goto IL_0018;
+	}
+
+IL_0017:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_0018:
+	{
+		V_0 = (bool)G_B3_0;
+		goto IL_001b;
+	}
+
+IL_001b:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:48>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 162));
+		bool L_5 = V_0;
+		return L_5;
+	}
+}
+// Method Definition Index: 88317
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSaveData_MarkCoinCollected_m90D93FA69C4CD7986B18CDCD917E8AEBAD11C70F (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* __this, String_t* ___0_coinId, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelSaveData_MarkCoinCollected_m90D93FA69C4CD7986B18CDCD917E8AEBAD11C70F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Contains_m359254483BE42CAD4DCA8FBAFB87473FB4CF00E1_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	bool V_1 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_coinId));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelSaveData_MarkCoinCollected_m90D93FA69C4CD7986B18CDCD917E8AEBAD11C70F_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 163));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 164));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 165));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:52>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 166));
+		String_t* L_0 = ___0_coinId;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 167));
+		bool L_1;
+		L_1 = String_IsNullOrWhiteSpace_m42E1F3B2C358068D645E46F01CF1834DC77A5A10(L_0, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 167));
+		V_0 = L_1;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 168));
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:52>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 169));
+		goto IL_002f;
+	}
+
+IL_000d:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:54>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 170));
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_3 = __this->___collectedCoinIds;
+		String_t* L_4 = ___0_coinId;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 171));
+		NullCheck(L_3);
+		bool L_5;
+		L_5 = List_1_Contains_m359254483BE42CAD4DCA8FBAFB87473FB4CF00E1(L_3, L_4, List_1_Contains_m359254483BE42CAD4DCA8FBAFB87473FB4CF00E1_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 171));
+		V_1 = (bool)((((int32_t)L_5) == ((int32_t)0))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 172));
+		bool L_6 = V_1;
+		if (!L_6)
+		{
+			goto IL_002f;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 173));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:56>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 174));
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_7 = __this->___collectedCoinIds;
+		String_t* L_8 = ___0_coinId;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 175));
+		NullCheck(L_7);
+		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_7, L_8, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 175));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 176));
+	}
+
+IL_002f:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:58>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 177));
+		return;
+	}
+}
+// Method Definition Index: 88318
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSaveData_RecordPosition_m08E78BF5675D9D6C18D0A392EE0792CA9A8F66B0 (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, bool ___1_isGrounded, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelSaveData_RecordPosition_m08E78BF5675D9D6C18D0A392EE0792CA9A8F66B0_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_position), (&___1_isGrounded));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelSaveData_RecordPosition_m08E78BF5675D9D6C18D0A392EE0792CA9A8F66B0_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 178));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 179));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 180));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:62>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 181));
+		__this->___hasLastPosition = (bool)1;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:63>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 182));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_position;
+		__this->___lastPosition = L_0;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:66>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 183));
+		bool L_1 = ___1_isGrounded;
+		V_0 = L_1;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 184));
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0024;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 185));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:68>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 186));
+		__this->___hasGroundedPosition = (bool)1;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:69>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 187));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_position;
+		__this->___lastGroundedPosition = L_3;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 188));
+	}
+
+IL_0024:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:71>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 189));
+		return;
+	}
+}
+// Method Definition Index: 88319
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LevelSaveData_TryGetRestorePosition_mD585B5F881668B0FA77E1AD8A68E0AF3669CAA9F (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_restorePosition, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelSaveData_TryGetRestorePosition_mD585B5F881668B0FA77E1AD8A68E0AF3669CAA9F_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_restorePosition));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelSaveData_TryGetRestorePosition_mD585B5F881668B0FA77E1AD8A68E0AF3669CAA9F_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 190));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 191));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 192));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:76>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 193));
+		bool L_0 = __this->___hasGroundedPosition;
+		V_0 = L_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 194));
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 195));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:78>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 196));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_2 = ___0_restorePosition;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = __this->___lastGroundedPosition;
+		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_2 = L_3;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:79>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 197));
+		V_1 = (bool)1;
+		goto IL_0042;
+	}
+
+IL_001c:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:83>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 198));
+		bool L_4 = __this->___hasLastPosition;
+		V_2 = L_4;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 199));
+		bool L_5 = V_2;
+		if (!L_5)
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 200));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:85>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 201));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_6 = ___0_restorePosition;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = __this->___lastPosition;
+		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_6 = L_7;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:86>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 202));
+		V_1 = (bool)1;
+		goto IL_0042;
+	}
+
+IL_0037:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:89>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 203));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_8 = ___0_restorePosition;
+		il2cpp_codegen_initobj(L_8, sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:90>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 204));
+		V_1 = (bool)0;
+		goto IL_0042;
+	}
+
+IL_0042:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:91>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 205));
+		bool L_9 = V_1;
+		return L_9;
+	}
+}
+// Method Definition Index: 88320
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelSaveData_ResetForFreshRun_m555FDAF4C9B3E6E0484BC62A5A63B9EBF93C1DB5 (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelSaveData_ResetForFreshRun_m555FDAF4C9B3E6E0484BC62A5A63B9EBF93C1DB5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Clear_mC6C7AEBB0F980A717A87C0D12377984A464F0934_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelSaveData_ResetForFreshRun_m555FDAF4C9B3E6E0484BC62A5A63B9EBF93C1DB5_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 206));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 207));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 208));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:95>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 209));
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = __this->___collectedCoinIds;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 210));
+		NullCheck(L_0);
+		List_1_Clear_mC6C7AEBB0F980A717A87C0D12377984A464F0934_inline(L_0, List_1_Clear_mC6C7AEBB0F980A717A87C0D12377984A464F0934_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 210));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:96>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 211));
+		__this->___hasLastPosition = (bool)0;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:97>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 212));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_1 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___lastPosition);
+		il2cpp_codegen_initobj(L_1, sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:98>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 213));
+		__this->___hasGroundedPosition = (bool)0;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:99>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 214));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_2 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___lastGroundedPosition);
+		il2cpp_codegen_initobj(L_2, sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:100>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 215));
+		return;
+	}
+}
+// Method Definition Index: 88321
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LevelSaveData_ToDebugString_m1FABBDC80D0D607D8C4F94539DD1EB402EF3E895 (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelSaveData_ToDebugString_m1FABBDC80D0D607D8C4F94539DD1EB402EF3E895_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral046C7DA480D793693FA54359D75D326C2D51FFD3);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4A651C6E23161751FDACA12E8FD71A92C5108389);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral758733BDBED83CBFF4F635AC26CA92AAE477F75D);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9BAC57AF099C20E157CEEB3F9D3C53E998A38A5C);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB7F2D34C6BA40D33098F3A820E3DFA5C1F4E8742);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD02E110DCBACEDD8041D6B78DD416ABAFC08C28A);
+		s_Il2CppMethodInitialized = true;
+	}
+	StringBuilder_t* V_0 = NULL;
+	String_t* V_1 = NULL;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_0));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelSaveData_ToDebugString_m1FABBDC80D0D607D8C4F94539DD1EB402EF3E895_RuntimeMethod_var, methodExecutionContextThis, NULL, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 216));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 217));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 218));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:104>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 219));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 220));
+		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
+		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_0, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 220));
+		V_0 = L_0;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:105>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 221));
+		StringBuilder_t* L_1 = V_0;
+		String_t* L_2 = __this->___levelId;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 222));
+		String_t* L_3;
+		L_3 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral046C7DA480D793693FA54359D75D326C2D51FFD3, L_2, _stringLiteralB7F2D34C6BA40D33098F3A820E3DFA5C1F4E8742, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 222));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 223));
+		NullCheck(L_1);
+		StringBuilder_t* L_4;
+		L_4 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_1, L_3, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 223));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:106>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 224));
+		StringBuilder_t* L_5 = V_0;
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_6 = __this->___collectedCoinIds;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 225));
+		NullCheck(L_6);
+		int32_t L_7;
+		L_7 = List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_inline(L_6, List_1_get_Count_mB63183A9151F4345A9DD444A7CBE0D6E03F77C7C_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 225));
+		int32_t L_8 = L_7;
+		RuntimeObject* L_9 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_8);
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_10 = __this->___collectedCoinIds;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 226));
+		String_t* L_11;
+		L_11 = String_Join_m8159F953B3D62AA54A0853A6E9573CDC0F63E158(_stringLiteral758733BDBED83CBFF4F635AC26CA92AAE477F75D, L_10, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 226));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 227));
+		String_t* L_12;
+		L_12 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralD02E110DCBACEDD8041D6B78DD416ABAFC08C28A, L_9, L_11, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 227));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 228));
+		NullCheck(L_5);
+		StringBuilder_t* L_13;
+		L_13 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_5, L_12, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 228));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:107>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 229));
+		StringBuilder_t* L_14 = V_0;
+		bool L_15 = __this->___hasLastPosition;
+		bool L_16 = L_15;
+		RuntimeObject* L_17 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_16);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = __this->___lastPosition;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19 = L_18;
+		RuntimeObject* L_20 = Box(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var, &L_19);
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 230));
+		String_t* L_21;
+		L_21 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral9BAC57AF099C20E157CEEB3F9D3C53E998A38A5C, L_17, L_20, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 230));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 231));
+		NullCheck(L_14);
+		StringBuilder_t* L_22;
+		L_22 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_14, L_21, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 231));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:108>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 232));
+		StringBuilder_t* L_23 = V_0;
+		bool L_24 = __this->___hasGroundedPosition;
+		bool L_25 = L_24;
+		RuntimeObject* L_26 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_25);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27 = __this->___lastGroundedPosition;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28 = L_27;
+		RuntimeObject* L_29 = Box(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var, &L_28);
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 233));
+		String_t* L_30;
+		L_30 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral4A651C6E23161751FDACA12E8FD71A92C5108389, L_26, L_29, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 233));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 234));
+		NullCheck(L_23);
+		StringBuilder_t* L_31;
+		L_31 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_23, L_30, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 234));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:109>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 235));
+		StringBuilder_t* L_32 = V_0;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 236));
+		NullCheck(L_32);
+		String_t* L_33;
+		L_33 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_32);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 236));
+		V_1 = L_33;
+		goto IL_00ab;
+	}
+
+IL_00ab:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelSaveData.cs:110>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 237));
+		String_t* L_34 = V_1;
+		return L_34;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88322
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* LevelStateManager_get_Current_m9CA54ED53D1916C28657C21080A94F74ADD9D07F (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_get_Current_m9CA54ED53D1916C28657C21080A94F74ADD9D07F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_get_Current_m9CA54ED53D1916C28657C21080A94F74ADD9D07F_RuntimeMethod_var, NULL, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 238));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 239));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:23>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 240));
+		LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* L_0 = ((LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_StaticFields*)il2cpp_codegen_static_fields_for(LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_il2cpp_TypeInfo_var))->___U3CCurrentU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 88323
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_set_Current_m21C1EC732AD4058E2633FD78AE16C438B026208D (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_set_Current_m21C1EC732AD4058E2633FD78AE16C438B026208D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_value));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_set_Current_m21C1EC732AD4058E2633FD78AE16C438B026208D_RuntimeMethod_var, NULL, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 241));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 242));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:23>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 243));
+		LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* L_0 = ___0_value;
+		((LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_StaticFields*)il2cpp_codegen_static_fields_for(LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_il2cpp_TypeInfo_var))->___U3CCurrentU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_StaticFields*)il2cpp_codegen_static_fields_for(LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_il2cpp_TypeInfo_var))->___U3CCurrentU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 88324
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LevelStateManager_get_LevelId_mB347FD09DD05B839DCE0EC0AD6BE5E69394C7834 (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_get_LevelId_mB347FD09DD05B839DCE0EC0AD6BE5E69394C7834_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit);
+	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_get_LevelId_mB347FD09DD05B839DCE0EC0AD6BE5E69394C7834_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 244));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 245));
+	String_t* G_B3_0 = NULL;
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:43>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:44>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:45>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 246));
+		String_t* L_0 = __this->___levelId;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 247));
+		bool L_1;
+		L_1 = String_IsNullOrWhiteSpace_m42E1F3B2C358068D645E46F01CF1834DC77A5A10(L_0, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 247));
+		if (L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		String_t* L_2 = __this->___levelId;
+		G_B3_0 = L_2;
+		goto IL_0022;
+	}
+
+IL_0015:
+	{
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 248));
+		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_3;
+		L_3 = SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 248));
+		V_0 = L_3;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 249));
+		String_t* L_4;
+		L_4 = Scene_get_name_m3C818DFA663E159274DAD823B780C7616C5E2A8C((&V_0), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 249));
+		G_B3_0 = L_4;
+	}
+
+IL_0022:
+	{
+		return G_B3_0;
+	}
+}
+// Method Definition Index: 88325
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LevelStateManager_get_SaveKey_mE6190F10E1C983853522DACBC3DF3424C97D44CF (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_get_SaveKey_mE6190F10E1C983853522DACBC3DF3424C97D44CF_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral359C4BCD544A17D080DD73EFC278DBB386D67ED3);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_get_SaveKey_mE6190F10E1C983853522DACBC3DF3424C97D44CF_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 250));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 251));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:47>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 252));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 253));
+		String_t* L_0;
+		L_0 = LevelStateManager_get_LevelId_mB347FD09DD05B839DCE0EC0AD6BE5E69394C7834(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 253));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 254));
+		String_t* L_1;
+		L_1 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral359C4BCD544A17D080DD73EFC278DBB386D67ED3, L_0, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 254));
+		return L_1;
+	}
+}
+// Method Definition Index: 88326
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* LevelStateManager_get_Save_mCD5F238EA37A84FCF58CBF84E8CC9ED90E7775A5 (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_get_Save_mCD5F238EA37A84FCF58CBF84E8CC9ED90E7775A5_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_get_Save_mCD5F238EA37A84FCF58CBF84E8CC9ED90E7775A5_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 255));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 256));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:49>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 257));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 258));
+		RuntimeObject* L_0;
+		L_0 = Services_get_Save_m0F051737601C3513AED475D8FFD9A52E6A547397_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 258));
+		return L_0;
+	}
+}
+// Method Definition Index: 88327
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_Awake_m0442A11986C0244D7B115994F0C7C478E222111C (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ICloudSyncService_t6479C030AD75D25A1DAF2389BE5AC4098B5FE7AB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_Awake_m0442A11986C0244D7B115994F0C7C478E222111C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_FlushBeforeCloudPush_m3AB08591D54C2F8991C344FF11C84322A96333B4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_FindAnyObjectByType_TisSphereBody_tAAEA814233272BEF13516D3536CA88414467CE70_mF5002FC09F0881D99A36D6191F3C16AA767528EC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0722D8DE77E5E28C2DD98BD25FDFB261586DFCE7);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9EF06926FF5F2D9F6F5A53D62159A562844DE125);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	CHECKED_LOCAL(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit);
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	bool V_0 = false;
+	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	bool V_2 = false;
+	bool V_3 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_Awake_m0442A11986C0244D7B115994F0C7C478E222111C_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 259));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 260));
+	int32_t G_B3_0 = 0;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 261));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:53>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 262));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 263));
+		LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* L_0;
+		L_0 = LevelStateManager_get_Current_m9CA54ED53D1916C28657C21080A94F74ADD9D07F_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 263));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 264));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 264));
+		if (!L_1)
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 265));
+		LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* L_2;
+		L_2 = LevelStateManager_get_Current_m9CA54ED53D1916C28657C21080A94F74ADD9D07F_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 265));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 266));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, __this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 266));
+		G_B3_0 = ((int32_t)(L_3));
+		goto IL_001c;
+	}
+
+IL_001b:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_001c:
+	{
+		V_0 = (bool)G_B3_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 267));
+		bool L_4 = V_0;
+		if (!L_4)
+		{
+			goto IL_0045;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 268));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:55>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 269));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 270));
+		CHECKED_LOCAL_INIT(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_StaticInit,(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_5;
+		L_5 = SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 270));
+		V_1 = L_5;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 271));
+		String_t* L_6;
+		L_6 = Scene_get_name_m3C818DFA663E159274DAD823B780C7616C5E2A8C((&V_1), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 271));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 272));
+		String_t* L_7;
+		L_7 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral9EF06926FF5F2D9F6F5A53D62159A562844DE125, L_6, _stringLiteral0722D8DE77E5E28C2DD98BD25FDFB261586DFCE7, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 272));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 273));
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogWarning_m23033D7E2F0F298BE465B7F3A63CDF40A4EB70EB(L_7, __this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 273));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 274));
+	}
+
+IL_0045:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:57>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 275));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 276));
+		LevelStateManager_set_Current_m21C1EC732AD4058E2633FD78AE16C438B026208D_inline(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 276));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:60>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 277));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 278));
+		RuntimeObject* L_8;
+		L_8 = Services_get_Sync_mA20BA78E02A7FF3BCEB65BCA3DD47114BB498DDD_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 278));
+		V_2 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_8) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 279));
+		bool L_9 = V_2;
+		if (!L_9)
+		{
+			goto IL_0071;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 280));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:62>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 281));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 282));
+		RuntimeObject* L_10;
+		L_10 = Services_get_Sync_mA20BA78E02A7FF3BCEB65BCA3DD47114BB498DDD_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 282));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 283));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_11 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_11, __this, (intptr_t)((void*)LevelStateManager_FlushBeforeCloudPush_m3AB08591D54C2F8991C344FF11C84322A96333B4_RuntimeMethod_var), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 283));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 284));
+		NullCheck(L_10);
+		InterfaceActionInvoker1< Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* >::Invoke(0, ICloudSyncService_t6479C030AD75D25A1DAF2389BE5AC4098B5FE7AB_il2cpp_TypeInfo_var, L_10, L_11);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 284));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 285));
+	}
+
+IL_0071:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:65>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 286));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_12 = __this->___player;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 287));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_13;
+		L_13 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_12, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 287));
+		V_3 = L_13;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 288));
+		bool L_14 = V_3;
+		if (!L_14)
+		{
+			goto IL_008e;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 289));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:67>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 290));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 291));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_15;
+		L_15 = Object_FindAnyObjectByType_TisSphereBody_tAAEA814233272BEF13516D3536CA88414467CE70_mF5002FC09F0881D99A36D6191F3C16AA767528EC(Object_FindAnyObjectByType_TisSphereBody_tAAEA814233272BEF13516D3536CA88414467CE70_mF5002FC09F0881D99A36D6191F3C16AA767528EC_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 291));
+		__this->___player = L_15;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___player), (void*)L_15);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 292));
+	}
+
+IL_008e:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:70>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 293));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 294));
+		LevelStateManager_LoadLevelData_mCBF00820EBC2EFCBBDB3D0C1EDBD9218950212DC(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 294));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:71>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 295));
+		return;
+	}
+}
+// Method Definition Index: 88328
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_Start_mCDB4CA0BA9640AEB64F22624FE48EC1A884A2FE6 (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_Start_mCDB4CA0BA9640AEB64F22624FE48EC1A884A2FE6_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_Start_mCDB4CA0BA9640AEB64F22624FE48EC1A884A2FE6_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 296));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 297));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 298));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:76>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 299));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 300));
+		LevelStateManager_RestorePlayerPositionIfSaved_mE4E5C77C80A6E76D74F8FC47CC7CEEA8A596529F(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 300));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:77>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 301));
+		return;
+	}
+}
+// Method Definition Index: 88329
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_Update_m8CFC417CE62D758A1DB337FB385A79527456C374 (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_Update_m8CFC417CE62D758A1DB337FB385A79527456C374_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	bool V_0 = false;
+	bool V_1 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_Update_m8CFC417CE62D758A1DB337FB385A79527456C374_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 302));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 303));
+	int32_t G_B3_0 = 0;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 304));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:81>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 305));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_0 = __this->___player;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 306));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 306));
+		if (L_1)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_2 = __this->___currentData;
+		G_B3_0 = ((((RuntimeObject*)(LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C*)L_2) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		goto IL_001b;
+	}
+
+IL_001a:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_001b:
+	{
+		V_0 = (bool)G_B3_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 307));
+		bool L_3 = V_0;
+		if (!L_3)
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:81>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 308));
+		goto IL_005c;
+	}
+
+IL_0021:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:84>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 309));
+		float L_4 = __this->___sampleTimer;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 310));
+		float L_5;
+		L_5 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 310));
+		__this->___sampleTimer = ((float)il2cpp_codegen_add(L_4, L_5));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:85>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 311));
+		float L_6 = __this->___sampleTimer;
+		float L_7 = __this->___sampleInterval;
+		V_1 = (bool)((((int32_t)((!(((float)L_6) >= ((float)L_7)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 312));
+		bool L_8 = V_1;
+		if (!L_8)
+		{
+			goto IL_005c;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 313));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:87>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 314));
+		__this->___sampleTimer = (0.0f);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:88>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 315));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 316));
+		LevelStateManager_SamplePlayerState_m84E6C8FA4AB5B57DE4D8353BFD35DB30F5335107(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 316));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 317));
+	}
+
+IL_005c:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:90>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 318));
+		return;
+	}
+}
+// Method Definition Index: 88330
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LevelStateManager_IsCoinCollected_mFF998A386878F98FAB18580EDB29E2111616E30B (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, String_t* ___0_coinId, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_IsCoinCollected_mFF998A386878F98FAB18580EDB29E2111616E30B_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_coinId));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_IsCoinCollected_mFF998A386878F98FAB18580EDB29E2111616E30B_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 319));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 320));
+	int32_t G_B3_0 = 0;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 321));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:94>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 322));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_0 = __this->___currentData;
+		if (!L_0)
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_1 = __this->___currentData;
+		String_t* L_2 = ___0_coinId;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 323));
+		NullCheck(L_1);
+		bool L_3;
+		L_3 = LevelSaveData_IsCoinCollected_m14DC2FF4A2FE13E828BDCF83F645FEE76707F09F(L_1, L_2, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 323));
+		G_B3_0 = ((int32_t)(L_3));
+		goto IL_0018;
+	}
+
+IL_0017:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_0018:
+	{
+		V_0 = (bool)G_B3_0;
+		goto IL_001b;
+	}
+
+IL_001b:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:95>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 324));
+		bool L_4 = V_0;
+		return L_4;
+	}
+}
+// Method Definition Index: 88331
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_MarkCoinCollected_mDC832DF6618FAC97FFDA024A235BC9C8AF0EAB63 (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, String_t* ___0_coinId, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_MarkCoinCollected_mDC832DF6618FAC97FFDA024A235BC9C8AF0EAB63_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDBC2416A244D78A4B5ADC926AE1AC339057E2F76);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	bool V_1 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_coinId));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_MarkCoinCollected_mDC832DF6618FAC97FFDA024A235BC9C8AF0EAB63_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 325));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 326));
+	int32_t G_B3_0 = 0;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 327));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:99>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 328));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_0 = __this->___currentData;
+		if (!L_0)
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		String_t* L_1 = ___0_coinId;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 329));
+		bool L_2;
+		L_2 = String_IsNullOrWhiteSpace_m42E1F3B2C358068D645E46F01CF1834DC77A5A10(L_1, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 329));
+		G_B3_0 = ((int32_t)(L_2));
+		goto IL_0012;
+	}
+
+IL_0011:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_0012:
+	{
+		V_0 = (bool)G_B3_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 330));
+		bool L_3 = V_0;
+		if (!L_3)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:99>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 331));
+		goto IL_0050;
+	}
+
+IL_0018:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:101>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 332));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_4 = __this->___currentData;
+		String_t* L_5 = ___0_coinId;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 333));
+		NullCheck(L_4);
+		bool L_6;
+		L_6 = LevelSaveData_IsCoinCollected_m14DC2FF4A2FE13E828BDCF83F645FEE76707F09F(L_4, L_5, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 333));
+		V_1 = L_6;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 334));
+		bool L_7 = V_1;
+		if (!L_7)
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:101>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 335));
+		goto IL_0050;
+	}
+
+IL_002a:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:103>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 336));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_8 = __this->___currentData;
+		String_t* L_9 = ___0_coinId;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 337));
+		NullCheck(L_8);
+		LevelSaveData_MarkCoinCollected_m90D93FA69C4CD7986B18CDCD917E8AEBAD11C70F(L_8, L_9, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 337));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:104>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 338));
+		__this->___isDirty = (bool)1;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:105>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 339));
+		String_t* L_10 = ___0_coinId;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 340));
+		String_t* L_11;
+		L_11 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralDBC2416A244D78A4B5ADC926AE1AC339057E2F76, L_10, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 340));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 341));
+		LevelStateManager_LogDebugState_mE06E15AF6414227A67A45E05282CB310E648A88A(__this, L_11, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 341));
+	}
+
+IL_0050:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:106>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 342));
+		return;
+	}
+}
+// Method Definition Index: 88332
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_SaveNow_m95C3721D0C35B567D665C91AFF41A9507F767A27 (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_SaveNow_m95C3721D0C35B567D665C91AFF41A9507F767A27_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SaveServiceExtensions_SaveObject_TisLevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C_mAE26E7BDD24B46368ECD2658AB33E2ECC5D0DB8E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE514D8B405A7E60822AF1ECB453FD255764C02C7);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE5FE14B775EBCDF076824AF0D44CED95306CE456);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	bool V_0 = false;
+	bool V_1 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_SaveNow_m95C3721D0C35B567D665C91AFF41A9507F767A27_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 343));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 344));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 345));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:110>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 346));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_0 = __this->___currentData;
+		V_0 = (bool)((((RuntimeObject*)(LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 347));
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:110>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 348));
+		goto IL_005e;
+	}
+
+IL_0010:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:113>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 349));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 350));
+		LevelStateManager_SamplePlayerState_m84E6C8FA4AB5B57DE4D8353BFD35DB30F5335107(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 350));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:115>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 351));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 352));
+		RuntimeObject* L_2;
+		L_2 = LevelStateManager_get_Save_mCD5F238EA37A84FCF58CBF84E8CC9ED90E7775A5(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 352));
+		V_1 = (bool)((((RuntimeObject*)(RuntimeObject*)L_2) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 353));
+		bool L_3 = V_1;
+		if (!L_3)
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 354));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:117>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 355));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 356));
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogWarning_m23033D7E2F0F298BE465B7F3A63CDF40A4EB70EB(_stringLiteralE514D8B405A7E60822AF1ECB453FD255764C02C7, __this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 356));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:118>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 357));
+		goto IL_005e;
+	}
+
+IL_0033:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:121>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 358));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 359));
+		LevelStateManager_LogDebugState_mE06E15AF6414227A67A45E05282CB310E648A88A(__this, _stringLiteralE5FE14B775EBCDF076824AF0D44CED95306CE456, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 359));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:122>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 360));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 361));
+		RuntimeObject* L_4;
+		L_4 = LevelStateManager_get_Save_mCD5F238EA37A84FCF58CBF84E8CC9ED90E7775A5(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 361));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 362));
+		String_t* L_5;
+		L_5 = LevelStateManager_get_SaveKey_mE6190F10E1C983853522DACBC3DF3424C97D44CF(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 362));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_6 = __this->___currentData;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 363));
+		SaveServiceExtensions_SaveObject_TisLevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C_mAE26E7BDD24B46368ECD2658AB33E2ECC5D0DB8E(L_4, L_5, L_6, SaveServiceExtensions_SaveObject_TisLevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C_mAE26E7BDD24B46368ECD2658AB33E2ECC5D0DB8E_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 363));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:123>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 364));
+		__this->___isDirty = (bool)0;
+	}
+
+IL_005e:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:124>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 365));
+		return;
+	}
+}
+// Method Definition Index: 88333
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_ResetLevelForFreshRun_m1D6F86C1281FDCFA4D22B345E3907BD774F92B81 (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, bool ___0_saveImmediately, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_ResetLevelForFreshRun_m1D6F86C1281FDCFA4D22B345E3907BD774F92B81_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	bool V_1 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_saveImmediately));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_ResetLevelForFreshRun_m1D6F86C1281FDCFA4D22B345E3907BD774F92B81_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 366));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 367));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 368));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:128>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 369));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_0 = __this->___currentData;
+		V_0 = (bool)((((RuntimeObject*)(LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C*)L_0) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 370));
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 371));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:130>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 372));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 373));
+		String_t* L_2;
+		L_2 = LevelStateManager_get_LevelId_mB347FD09DD05B839DCE0EC0AD6BE5E69394C7834(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 373));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 374));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_3 = (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C*)il2cpp_codegen_object_new(LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C_il2cpp_TypeInfo_var);
+		LevelSaveData__ctor_mABD0327C7C4FE888BA116AE6FCF2C1F6795567AC(L_3, L_2, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 374));
+		__this->___currentData = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentData), (void*)L_3);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 375));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 376));
+		goto IL_0031;
+	}
+
+IL_0023:
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 377));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:134>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 378));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_4 = __this->___currentData;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 379));
+		NullCheck(L_4);
+		LevelSaveData_ResetForFreshRun_m555FDAF4C9B3E6E0484BC62A5A63B9EBF93C1DB5(L_4, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 379));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 380));
+	}
+
+IL_0031:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:137>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 381));
+		__this->___isDirty = (bool)1;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:139>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 382));
+		bool L_5 = ___0_saveImmediately;
+		V_1 = L_5;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 383));
+		bool L_6 = V_1;
+		if (!L_6)
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 384));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:141>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 385));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 386));
+		LevelStateManager_SaveNow_m95C3721D0C35B567D665C91AFF41A9507F767A27(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 386));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 387));
+	}
+
+IL_0046:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:143>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 388));
+		return;
+	}
+}
+// Method Definition Index: 88334
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_LoadLevelData_mCBF00820EBC2EFCBBDB3D0C1EDBD9218950212DC (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_LoadLevelData_mCBF00820EBC2EFCBBDB3D0C1EDBD9218950212DC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SaveServiceExtensions_TryLoadObject_TisLevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C_m7499591DA3A3DDE7072C2FC27A5D9E17FD1C9384_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral36ECB4F27113C8E18BABEB959175C5855A0E73C6);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral61F4077B75F86F6B6AE77F6F809A2306D890DBF5);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* V_0 = NULL;
+	bool V_1 = false;
+	bool V_2 = false;
+	bool V_3 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_0));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_LoadLevelData_mCBF00820EBC2EFCBBDB3D0C1EDBD9218950212DC_RuntimeMethod_var, methodExecutionContextThis, NULL, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 389));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 390));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 391));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:148>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 392));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 393));
+		String_t* L_0;
+		L_0 = LevelStateManager_get_LevelId_mB347FD09DD05B839DCE0EC0AD6BE5E69394C7834(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 393));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 394));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_1 = (LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C*)il2cpp_codegen_object_new(LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C_il2cpp_TypeInfo_var);
+		LevelSaveData__ctor_mABD0327C7C4FE888BA116AE6FCF2C1F6795567AC(L_1, L_0, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 394));
+		__this->___currentData = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentData), (void*)L_1);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:150>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 395));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 396));
+		RuntimeObject* L_2;
+		L_2 = LevelStateManager_get_Save_mCD5F238EA37A84FCF58CBF84E8CC9ED90E7775A5(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 396));
+		V_1 = (bool)((((RuntimeObject*)(RuntimeObject*)L_2) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 397));
+		bool L_3 = V_1;
+		if (!L_3)
+		{
+			goto IL_002e;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 398));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:152>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 399));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 400));
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogWarning_m23033D7E2F0F298BE465B7F3A63CDF40A4EB70EB(_stringLiteral36ECB4F27113C8E18BABEB959175C5855A0E73C6, __this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 400));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:153>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 401));
+		goto IL_0081;
+	}
+
+IL_002e:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:156>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 402));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 403));
+		RuntimeObject* L_4;
+		L_4 = LevelStateManager_get_Save_mCD5F238EA37A84FCF58CBF84E8CC9ED90E7775A5(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 403));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 404));
+		String_t* L_5;
+		L_5 = LevelStateManager_get_SaveKey_mE6190F10E1C983853522DACBC3DF3424C97D44CF(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 404));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 405));
+		bool L_6;
+		L_6 = SaveServiceExtensions_TryLoadObject_TisLevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C_m7499591DA3A3DDE7072C2FC27A5D9E17FD1C9384(L_4, L_5, (&V_0), SaveServiceExtensions_TryLoadObject_TisLevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C_m7499591DA3A3DDE7072C2FC27A5D9E17FD1C9384_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 405));
+		V_2 = L_6;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 406));
+		bool L_7 = V_2;
+		if (!L_7)
+		{
+			goto IL_0075;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 407));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:158>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 408));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_8 = V_0;
+		__this->___currentData = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentData), (void*)L_8);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:161>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 409));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_9 = __this->___currentData;
+		NullCheck(L_9);
+		String_t* L_10 = L_9->___levelId;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 410));
+		bool L_11;
+		L_11 = String_IsNullOrWhiteSpace_m42E1F3B2C358068D645E46F01CF1834DC77A5A10(L_10, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 410));
+		V_3 = L_11;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 411));
+		bool L_12 = V_3;
+		if (!L_12)
+		{
+			goto IL_0074;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 412));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:163>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 413));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_13 = __this->___currentData;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 414));
+		String_t* L_14;
+		L_14 = LevelStateManager_get_LevelId_mB347FD09DD05B839DCE0EC0AD6BE5E69394C7834(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 414));
+		NullCheck(L_13);
+		L_13->___levelId = L_14;
+		Il2CppCodeGenWriteBarrier((void**)(&L_13->___levelId), (void*)L_14);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 415));
+	}
+
+IL_0074:
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 416));
+	}
+
+IL_0075:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:167>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 417));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 418));
+		LevelStateManager_LogDebugState_mE06E15AF6414227A67A45E05282CB310E648A88A(__this, _stringLiteral61F4077B75F86F6B6AE77F6F809A2306D890DBF5, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 418));
+	}
+
+IL_0081:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:168>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 419));
+		return;
+	}
+}
+// Method Definition Index: 88335
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_RestorePlayerPositionIfSaved_mE4E5C77C80A6E76D74F8FC47CC7CEEA8A596529F (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_RestorePlayerPositionIfSaved_mE4E5C77C80A6E76D74F8FC47CC7CEEA8A596529F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	bool V_1 = false;
+	bool V_2 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_0));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_RestorePlayerPositionIfSaved_mE4E5C77C80A6E76D74F8FC47CC7CEEA8A596529F_RuntimeMethod_var, methodExecutionContextThis, NULL, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 420));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 421));
+	int32_t G_B3_0 = 0;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 422));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:172>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 423));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_0 = __this->___player;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 424));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 424));
+		if (L_1)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_2 = __this->___currentData;
+		G_B3_0 = ((((RuntimeObject*)(LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C*)L_2) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		goto IL_001b;
+	}
+
+IL_001a:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_001b:
+	{
+		V_1 = (bool)G_B3_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 425));
+		bool L_3 = V_1;
+		if (!L_3)
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:172>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 426));
+		goto IL_0041;
+	}
+
+IL_0021:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:174>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 427));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_4 = __this->___currentData;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 428));
+		NullCheck(L_4);
+		bool L_5;
+		L_5 = LevelSaveData_TryGetRestorePosition_mD585B5F881668B0FA77E1AD8A68E0AF3669CAA9F(L_4, (&V_0), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 428));
+		V_2 = L_5;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 429));
+		bool L_6 = V_2;
+		if (!L_6)
+		{
+			goto IL_0041;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 430));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:176>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 431));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_7 = __this->___player;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = V_0;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 432));
+		NullCheck(L_7);
+		SphereBody_TeleportTo_m97CCF8F95230D9B8230991F9DB0AF3F079E34A35(L_7, L_8, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 432));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 433));
+	}
+
+IL_0041:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:178>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 434));
+		return;
+	}
+}
+// Method Definition Index: 88336
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_SamplePlayerState_m84E6C8FA4AB5B57DE4D8353BFD35DB30F5335107 (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_SamplePlayerState_m84E6C8FA4AB5B57DE4D8353BFD35DB30F5335107_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	bool V_1 = false;
+	bool V_2 = false;
+	bool V_3 = false;
+	bool V_4 = false;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	bool V_6 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_0), (&V_1), (&V_2), (&V_3));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_SamplePlayerState_m84E6C8FA4AB5B57DE4D8353BFD35DB30F5335107_RuntimeMethod_var, methodExecutionContextThis, NULL, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 435));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 436));
+	int32_t G_B3_0 = 0;
+	int32_t G_B8_0 = 0;
+	int32_t G_B12_0 = 0;
+	int32_t G_B14_0 = 0;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 437));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:182>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 438));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_0 = __this->___player;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 439));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 439));
+		if (L_1)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_2 = __this->___currentData;
+		G_B3_0 = ((((RuntimeObject*)(LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C*)L_2) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		goto IL_001b;
+	}
+
+IL_001a:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_001b:
+	{
+		V_4 = (bool)G_B3_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 440));
+		bool L_3 = V_4;
+		if (!L_3)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:182>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 441));
+		goto IL_00cd;
+	}
+
+IL_0026:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:184>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 442));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_4 = __this->___player;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 443));
+		NullCheck(L_4);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5;
+		L_5 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_4, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 443));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 444));
+		NullCheck(L_5);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_5, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 444));
+		V_0 = L_6;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:185>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 445));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_7 = __this->___player;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 446));
+		NullCheck(L_7);
+		bool L_8;
+		L_8 = SphereBody_get_IsGrounded_m06B9623919F23B76CB37D7DE39C7C502CE64A96A(L_7, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 446));
+		V_1 = L_8;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:188>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:189>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 447));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_9 = __this->___currentData;
+		NullCheck(L_9);
+		bool L_10 = L_9->___hasLastPosition;
+		if (!L_10)
+		{
+			goto IL_0073;
+		}
+	}
+	{
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_11 = __this->___currentData;
+		NullCheck(L_11);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = L_11->___lastPosition;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_0;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 448));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_12, L_13, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 448));
+		V_5 = L_14;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 449));
+		float L_15;
+		L_15 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_5), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 449));
+		G_B8_0 = ((((float)L_15) > ((float)(9.99999975E-05f)))? 1 : 0);
+		goto IL_0074;
+	}
+
+IL_0073:
+	{
+		G_B8_0 = 1;
+	}
+
+IL_0074:
+	{
+		V_2 = (bool)G_B8_0;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:190>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:191>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 450));
+		bool L_16 = V_1;
+		if (!L_16)
+		{
+			goto IL_00ab;
+		}
+	}
+	{
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_17 = __this->___currentData;
+		NullCheck(L_17);
+		bool L_18 = L_17->___hasGroundedPosition;
+		if (!L_18)
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_19 = __this->___currentData;
+		NullCheck(L_19);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = L_19->___lastGroundedPosition;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21 = V_0;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 451));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
+		L_22 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_20, L_21, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 451));
+		V_5 = L_22;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 452));
+		float L_23;
+		L_23 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_5), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 452));
+		G_B12_0 = ((((float)L_23) > ((float)(9.99999975E-05f)))? 1 : 0);
+		goto IL_00a9;
+	}
+
+IL_00a8:
+	{
+		G_B12_0 = 1;
+	}
+
+IL_00a9:
+	{
+		G_B14_0 = G_B12_0;
+		goto IL_00ac;
+	}
+
+IL_00ab:
+	{
+		G_B14_0 = 0;
+	}
+
+IL_00ac:
+	{
+		V_3 = (bool)G_B14_0;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:193>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 453));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_24 = __this->___currentData;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = V_0;
+		bool L_26 = V_1;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 454));
+		NullCheck(L_24);
+		LevelSaveData_RecordPosition_m08E78BF5675D9D6C18D0A392EE0792CA9A8F66B0(L_24, L_25, L_26, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 454));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:195>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 455));
+		bool L_27 = V_2;
+		bool L_28 = V_3;
+		V_6 = (bool)((int32_t)((int32_t)L_27|(int32_t)L_28));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 456));
+		bool L_29 = V_6;
+		if (!L_29)
+		{
+			goto IL_00cd;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 457));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:197>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 458));
+		__this->___isDirty = (bool)1;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 459));
+	}
+
+IL_00cd:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:199>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 460));
+		return;
+	}
+}
+// Method Definition Index: 88337
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_FlushBeforeCloudPush_m3AB08591D54C2F8991C344FF11C84322A96333B4 (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_FlushBeforeCloudPush_m3AB08591D54C2F8991C344FF11C84322A96333B4_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_FlushBeforeCloudPush_m3AB08591D54C2F8991C344FF11C84322A96333B4_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 461));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 462));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 463));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:204>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 464));
+		bool L_0 = __this->___isDirty;
+		V_0 = L_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 465));
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 466));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:206>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 467));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 468));
+		LevelStateManager_SaveNow_m95C3721D0C35B567D665C91AFF41A9507F767A27(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 468));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 469));
+	}
+
+IL_0014:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:208>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 470));
+		return;
+	}
+}
+// Method Definition Index: 88338
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_OnApplicationPause_m51CC119D55421CD955A83F52BB2E44D2F6FEA749 (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, bool ___0_paused, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_OnApplicationPause_m51CC119D55421CD955A83F52BB2E44D2F6FEA749_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_paused));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_OnApplicationPause_m51CC119D55421CD955A83F52BB2E44D2F6FEA749_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 471));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 472));
+	int32_t G_B3_0 = 0;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 473));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:213>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 474));
+		bool L_0 = ___0_paused;
+		if (!L_0)
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		bool L_1 = __this->___isDirty;
+		G_B3_0 = ((int32_t)(L_1));
+		goto IL_000d;
+	}
+
+IL_000c:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_000d:
+	{
+		V_0 = (bool)G_B3_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 475));
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 476));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:215>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 477));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 478));
+		LevelStateManager_SaveNow_m95C3721D0C35B567D665C91AFF41A9507F767A27(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 478));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 479));
+	}
+
+IL_001a:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:217>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 480));
+		return;
+	}
+}
+// Method Definition Index: 88339
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_OnDestroy_mE4F2BA759B7419AB13C6AFCF8568F688AAF636CD (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ICloudSyncService_t6479C030AD75D25A1DAF2389BE5AC4098B5FE7AB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_FlushBeforeCloudPush_m3AB08591D54C2F8991C344FF11C84322A96333B4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_OnDestroy_mE4F2BA759B7419AB13C6AFCF8568F688AAF636CD_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_OnDestroy_mE4F2BA759B7419AB13C6AFCF8568F688AAF636CD_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 481));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 482));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 483));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:222>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 484));
+		bool L_0 = __this->___isDirty;
+		V_0 = L_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 485));
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 486));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:224>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 487));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 488));
+		LevelStateManager_SaveNow_m95C3721D0C35B567D665C91AFF41A9507F767A27(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 488));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 489));
+	}
+
+IL_0014:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:227>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 490));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 491));
+		RuntimeObject* L_2;
+		L_2 = Services_get_Sync_mA20BA78E02A7FF3BCEB65BCA3DD47114BB498DDD_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 491));
+		V_1 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_2) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 492));
+		bool L_3 = V_1;
+		if (!L_3)
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 493));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:229>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 494));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 495));
+		RuntimeObject* L_4;
+		L_4 = Services_get_Sync_mA20BA78E02A7FF3BCEB65BCA3DD47114BB498DDD_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 495));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 496));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_5 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_5, __this, (intptr_t)((void*)LevelStateManager_FlushBeforeCloudPush_m3AB08591D54C2F8991C344FF11C84322A96333B4_RuntimeMethod_var), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 496));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 497));
+		NullCheck(L_4);
+		InterfaceActionInvoker1< Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* >::Invoke(1, ICloudSyncService_t6479C030AD75D25A1DAF2389BE5AC4098B5FE7AB_il2cpp_TypeInfo_var, L_4, L_5);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 497));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 498));
+	}
+
+IL_0039:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:232>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 499));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 500));
+		LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* L_6;
+		L_6 = LevelStateManager_get_Current_m9CA54ED53D1916C28657C21080A94F74ADD9D07F_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 500));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 501));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_7;
+		L_7 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_6, __this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 501));
+		V_2 = L_7;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 502));
+		bool L_8 = V_2;
+		if (!L_8)
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 503));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:234>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 504));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 505));
+		LevelStateManager_set_Current_m21C1EC732AD4058E2633FD78AE16C438B026208D_inline((LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 505));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 506));
+	}
+
+IL_0051:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:236>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 507));
+		return;
+	}
+}
+// Method Definition Index: 88340
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager_LogDebugState_mE06E15AF6414227A67A45E05282CB310E648A88A (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, String_t* ___0_context, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_LogDebugState_mE06E15AF6414227A67A45E05282CB310E648A88A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3BA0EF63375017AF4A293787FDF8DF43E19E6995);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5C03637EDA5D89382A763DA152B3BEBB4D48A839);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC04AB4079E9219DFE4A72B0A786A2F150E5C89A5);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDC635D8F9E7C30EB8E4CAD1C8FF51A2BE65EF60A);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE166C9564FBDE461738077E3B1B506525EB6ACCC);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	String_t* V_0 = NULL;
+	bool V_1 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_context));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_0));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_LogDebugState_mE06E15AF6414227A67A45E05282CB310E648A88A_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 508));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 509));
+	String_t* G_B3_0 = NULL;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 510));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:240>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 511));
+		String_t* L_0 = ___0_context;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 512));
+		bool L_1;
+		L_1 = String_IsNullOrWhiteSpace_m42E1F3B2C358068D645E46F01CF1834DC77A5A10(L_0, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 512));
+		if (L_1)
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		String_t* L_2 = ___0_context;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 513));
+		String_t* L_3;
+		L_3 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralDC635D8F9E7C30EB8E4CAD1C8FF51A2BE65EF60A, L_2, _stringLiteralE166C9564FBDE461738077E3B1B506525EB6ACCC, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 513));
+		G_B3_0 = L_3;
+		goto IL_0020;
+	}
+
+IL_001b:
+	{
+		G_B3_0 = _stringLiteral3BA0EF63375017AF4A293787FDF8DF43E19E6995;
+	}
+
+IL_0020:
+	{
+		V_0 = G_B3_0;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:241>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 514));
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_4 = __this->___currentData;
+		V_1 = (bool)((((RuntimeObject*)(LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C*)L_4) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 515));
+		bool L_5 = V_1;
+		if (!L_5)
+		{
+			goto IL_004e;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 516));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:243>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 517));
+		String_t* L_6 = V_0;
+		bool L_7 = __this->___isDirty;
+		bool L_8 = L_7;
+		RuntimeObject* L_9 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_8);
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 518));
+		String_t* L_10;
+		L_10 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral5C03637EDA5D89382A763DA152B3BEBB4D48A839, L_6, L_9, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 518));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 519));
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_Log_m06155ED25645EBBC06B4C8F05235EF41B1489C7E(L_10, __this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 519));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:244>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 520));
+		goto IL_0076;
+	}
+
+IL_004e:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:247>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 521));
+		String_t* L_11 = V_0;
+		bool L_12 = __this->___isDirty;
+		bool L_13 = L_12;
+		RuntimeObject* L_14 = Box(Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var, &L_13);
+		LevelSaveData_tD81DBF06BF148B4D018097818C5BFEA859FA5D8C* L_15 = __this->___currentData;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 522));
+		NullCheck(L_15);
+		String_t* L_16;
+		L_16 = LevelSaveData_ToDebugString_m1FABBDC80D0D607D8C4F94539DD1EB402EF3E895(L_15, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 522));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 523));
+		String_t* L_17;
+		L_17 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteralC04AB4079E9219DFE4A72B0A786A2F150E5C89A5, L_11, L_14, L_16, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 523));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 524));
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_Log_m06155ED25645EBBC06B4C8F05235EF41B1489C7E(L_17, __this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 524));
+	}
+
+IL_0076:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:248>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 525));
+		return;
+	}
+}
+// Method Definition Index: 88341
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelStateManager__ctor_m474C60227FA1AB11C0845B6F50681A2835FF0A9D (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager__ctor_m474C60227FA1AB11C0845B6F50681A2835FF0A9D_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager__ctor_m474C60227FA1AB11C0845B6F50681A2835FF0A9D_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 526));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 527));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:34>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 528));
+		__this->___sampleInterval = (0.25f);
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 529));
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 529));
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88342
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CoinPickup_get_CoinId_mC3A44BA6AE4BA743728600BDDD28F8C56E00A61F (CoinPickup_tD7EEB62D0C745FB2E4AE6801591B3150E886E608* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CoinPickup_get_CoinId_mC3A44BA6AE4BA743728600BDDD28F8C56E00A61F_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, CoinPickup_get_CoinId_mC3A44BA6AE4BA743728600BDDD28F8C56E00A61F_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 530));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 531));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:31>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 532));
+		String_t* L_0 = __this->___coinId;
+		return L_0;
+	}
+}
+// Method Definition Index: 88343
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoinPickup_Start_mE7F8C749C07DF705D5AD0854B23AF447748231A2 (CoinPickup_tD7EEB62D0C745FB2E4AE6801591B3150E886E608* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CoinPickup_Start_mE7F8C749C07DF705D5AD0854B23AF447748231A2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	bool V_0 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, CoinPickup_Start_mE7F8C749C07DF705D5AD0854B23AF447748231A2_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 533));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 534));
+	int32_t G_B3_0 = 0;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 535));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:72>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 536));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 537));
+		LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* L_0;
+		L_0 = LevelStateManager_get_Current_m9CA54ED53D1916C28657C21080A94F74ADD9D07F_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 537));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 538));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 538));
+		if (!L_1)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 539));
+		LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* L_2;
+		L_2 = LevelStateManager_get_Current_m9CA54ED53D1916C28657C21080A94F74ADD9D07F_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 539));
+		String_t* L_3 = __this->___coinId;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 540));
+		NullCheck(L_2);
+		bool L_4;
+		L_4 = LevelStateManager_IsCoinCollected_mFF998A386878F98FAB18580EDB29E2111616E30B(L_2, L_3, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 540));
+		G_B3_0 = ((int32_t)(L_4));
+		goto IL_0021;
+	}
+
+IL_0020:
+	{
+		G_B3_0 = 0;
+	}
+
+IL_0021:
+	{
+		V_0 = (bool)G_B3_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 541));
+		bool L_5 = V_0;
+		if (!L_5)
+		{
+			goto IL_0048;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 542));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:74>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 543));
+		__this->___isCollected = (bool)1;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:75>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 544));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 545));
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6;
+		L_6 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 545));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 546));
+		NullCheck(L_6);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_6, (bool)0, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 546));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:76>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 547));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 548));
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7;
+		L_7 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 548));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 549));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_7, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 549));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:77>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 550));
+		goto IL_0059;
+	}
+
+IL_0048:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:80>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 551));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 552));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8;
+		L_8 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 552));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 553));
+		NullCheck(L_8);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_8, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 553));
+		__this->___startPosition = L_9;
+	}
+
+IL_0059:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:81>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 554));
+		return;
+	}
+}
+// Method Definition Index: 88344
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoinPickup_Update_mEA03AF4EEEA5E0A7CD3F05E2DDAD6829BF45C406 (CoinPickup_tD7EEB62D0C745FB2E4AE6801591B3150E886E608* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CoinPickup_Update_mEA03AF4EEEA5E0A7CD3F05E2DDAD6829BF45C406_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	bool V_1 = false;
+	bool V_2 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_0));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, CoinPickup_Update_mEA03AF4EEEA5E0A7CD3F05E2DDAD6829BF45C406_RuntimeMethod_var, methodExecutionContextThis, NULL, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 555));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 556));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 557));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:86>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 558));
+		bool L_0 = __this->___isCollected;
+		V_1 = L_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 559));
+		bool L_1 = V_1;
+		if (!L_1)
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:86>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 560));
+		goto IL_009a;
+	}
+
+IL_0010:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:89>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 561));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_2 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___startPosition);
+		float L_3 = L_2->___y;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 562));
+		float L_4;
+		L_4 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 562));
+		float L_5 = __this->___bobSpeed;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 563));
+		float L_6;
+		L_6 = sinf(((float)il2cpp_codegen_multiply(L_4, L_5)));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 563));
+		float L_7 = __this->___bobHeight;
+		V_0 = ((float)il2cpp_codegen_add(L_3, ((float)il2cpp_codegen_multiply(L_6, L_7))));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:90>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 564));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 565));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8;
+		L_8 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 565));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_9 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___startPosition);
+		float L_10 = L_9->___x;
+		float L_11 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_12 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___startPosition);
+		float L_13 = L_12->___z;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 566));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		memset((&L_14), 0, sizeof(L_14));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_14), L_10, L_11, L_13, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 566));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 567));
+		NullCheck(L_8);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_8, L_14, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 567));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:92>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 568));
+		float L_15 = __this->___rotationSpeed;
+		V_2 = (bool)((((int32_t)((((float)L_15) == ((float)(0.0f)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 569));
+		bool L_16 = V_2;
+		if (!L_16)
+		{
+			goto IL_009a;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 570));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:94>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 571));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 572));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_17;
+		L_17 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 572));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 573));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
+		L_18 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 573));
+		float L_19 = __this->___rotationSpeed;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 574));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+		L_20 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_18, L_19, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 574));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 575));
+		float L_21;
+		L_21 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 575));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 576));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
+		L_22 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_20, L_21, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 576));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 577));
+		NullCheck(L_17);
+		Transform_Rotate_mAE711E1B1F639FDBA7B456E1E1B35DB90EEB737A(L_17, L_22, 0, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 577));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 578));
+	}
+
+IL_009a:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:96>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 579));
+		return;
+	}
+}
+// Method Definition Index: 88345
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoinPickup_OnTriggerEnter_m776303908E5970C9A98B8286B0363ABC15464318 (CoinPickup_tD7EEB62D0C745FB2E4AE6801591B3150E886E608* __this, Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___0_other, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CoinPickup_OnTriggerEnter_m776303908E5970C9A98B8286B0363ABC15464318_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IConfigService_tF5BA8F4480C58051EAFB71172673D32D032C0019_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IWalletService_t50A2D14FF376441C2CF8F1B5757FCBC6E26C5AD9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCAF8804297181FF007CA835529DD4477CFD94A70);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_other));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, CoinPickup_OnTriggerEnter_m776303908E5970C9A98B8286B0363ABC15464318_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 580));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 581));
+	RuntimeObject* G_B6_0 = NULL;
+	RuntimeObject* G_B5_0 = NULL;
+	LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* G_B10_0 = NULL;
+	LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* G_B9_0 = NULL;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 582));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:100>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 583));
+		bool L_0 = __this->___isCollected;
+		V_0 = L_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 584));
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:100>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 585));
+		goto IL_0071;
+	}
+
+IL_000d:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:102>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 586));
+		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_2 = ___0_other;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 587));
+		NullCheck(L_2);
+		bool L_3;
+		L_3 = Component_CompareTag_mE6F8897E84F12DF12D302FFC4D58204D51096FC5(L_2, _stringLiteralCAF8804297181FF007CA835529DD4477CFD94A70, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 587));
+		V_1 = L_3;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 588));
+		bool L_4 = V_1;
+		if (!L_4)
+		{
+			goto IL_0071;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 589));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:105>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 590));
+		__this->___isCollected = (bool)1;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:106>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 591));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 592));
+		RuntimeObject* L_5;
+		L_5 = Services_get_Config_m5995F795AD01B199C4AC1EA757E3A2C2D466EB4B_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 592));
+		V_2 = (bool)((!(((RuntimeObject*)(RuntimeObject*)L_5) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 593));
+		bool L_6 = V_2;
+		if (!L_6)
+		{
+			goto IL_004d;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 594));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:108>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 595));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 596));
+		RuntimeObject* L_7;
+		L_7 = Services_get_Wallet_m096FE8E0D06DB9471B77BCB330EB90A97D1634EF_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 596));
+		RuntimeObject* L_8 = L_7;
+		if (L_8)
+		{
+			G_B6_0 = L_8;
+			goto IL_003c;
+		}
+		G_B5_0 = L_8;
+	}
+	{
+		goto IL_004c;
+	}
+
+IL_003c:
+	{
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 597));
+		RuntimeObject* L_9;
+		L_9 = Services_get_Config_m5995F795AD01B199C4AC1EA757E3A2C2D466EB4B_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 597));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 598));
+		NullCheck(L_9);
+		int32_t L_10;
+		L_10 = InterfaceFuncInvoker0< int32_t >::Invoke(1, IConfigService_tF5BA8F4480C58051EAFB71172673D32D032C0019_il2cpp_TypeInfo_var, L_9);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 598));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 599));
+		NullCheck(G_B6_0);
+		InterfaceActionInvoker1< int32_t >::Invoke(4, IWalletService_t50A2D14FF376441C2CF8F1B5757FCBC6E26C5AD9_il2cpp_TypeInfo_var, G_B6_0, L_10);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 599));
+	}
+
+IL_004c:
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 600));
+	}
+
+IL_004d:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:111>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 601));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 602));
+		LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* L_11;
+		L_11 = LevelStateManager_get_Current_m9CA54ED53D1916C28657C21080A94F74ADD9D07F_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 602));
+		LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* L_12 = L_11;
+		if (L_12)
+		{
+			G_B10_0 = L_12;
+			goto IL_0058;
+		}
+		G_B9_0 = L_12;
+	}
+	{
+		goto IL_0064;
+	}
+
+IL_0058:
+	{
+		String_t* L_13 = __this->___coinId;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 603));
+		NullCheck(G_B10_0);
+		LevelStateManager_MarkCoinCollected_mDC832DF6618FAC97FFDA024A235BC9C8AF0EAB63(G_B10_0, L_13, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 603));
+	}
+
+IL_0064:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:112>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 604));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 605));
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_14;
+		L_14 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 605));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 606));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_14, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 606));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 607));
+	}
+
+IL_0071:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:114>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 608));
+		return;
+	}
+}
+// Method Definition Index: 88346
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CoinPickup__ctor_m3CCEB124EBC831776FD6B97A8D61C5AC0E6DD2EE (CoinPickup_tD7EEB62D0C745FB2E4AE6801591B3150E886E608* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CoinPickup__ctor_m3CCEB124EBC831776FD6B97A8D61C5AC0E6DD2EE_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, CoinPickup__ctor_m3CCEB124EBC831776FD6B97A8D61C5AC0E6DD2EE_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 609));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 610));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:24>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 611));
+		__this->___bobHeight = (0.25f);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:25>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 612));
+		__this->___bobSpeed = (3.0f);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Pickups/CoinPickup.cs:26>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 613));
+		__this->___rotationSpeed = (45.0f);
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 614));
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 614));
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88347
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E (PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 615));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 616));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:14>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 617));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_0 = __this->___U3CActiveBodyU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 88348
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_set_ActiveBody_mCA8B6DB45B1BF75D8810F3F99876E2B297D2C237 (PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88* __this, SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PlayerController_set_ActiveBody_mCA8B6DB45B1BF75D8810F3F99876E2B297D2C237_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_value));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, PlayerController_set_ActiveBody_mCA8B6DB45B1BF75D8810F3F99876E2B297D2C237_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 618));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 619));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:14>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 620));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_0 = ___0_value;
+		__this->___U3CActiveBodyU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CActiveBodyU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 88349
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_add_OnActiveBodyChanged_m368C9098DDA537168B3F007E1B155398DA83FF47 (PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88* __this, Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PlayerController_add_OnActiveBodyChanged_m368C9098DDA537168B3F007E1B155398DA83FF47_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* V_0 = NULL;
+	Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* V_1 = NULL;
+	Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* V_2 = NULL;
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, PlayerController_add_OnActiveBodyChanged_m368C9098DDA537168B3F007E1B155398DA83FF47_RuntimeMethod_var, NULL, NULL, NULL);
+	CHECK_PAUSE_POINT;
+	{
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_0 = __this->___OnActiveBodyChanged;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		CHECK_PAUSE_POINT;
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_1 = V_0;
+		V_1 = L_1;
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_2 = V_1;
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_2, L_3, NULL);
+		V_2 = ((Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB*)Castclass((RuntimeObject*)L_4, Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB_il2cpp_TypeInfo_var));
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB** L_5 = (Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB**)(&__this->___OnActiveBodyChanged);
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_6 = V_2;
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_7 = V_1;
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_8;
+		L_8 = il2cpp_intrinsic_interlocked_compare_exchange(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_9 = V_0;
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB*)L_9) == ((RuntimeObject*)(Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 88350
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_remove_OnActiveBodyChanged_m6B8BDA018BA3013ED89A67EAF9B5F4F998715E06 (PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88* __this, Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PlayerController_remove_OnActiveBodyChanged_m6B8BDA018BA3013ED89A67EAF9B5F4F998715E06_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* V_0 = NULL;
+	Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* V_1 = NULL;
+	Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* V_2 = NULL;
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, PlayerController_remove_OnActiveBodyChanged_m6B8BDA018BA3013ED89A67EAF9B5F4F998715E06_RuntimeMethod_var, NULL, NULL, NULL);
+	CHECK_PAUSE_POINT;
+	{
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_0 = __this->___OnActiveBodyChanged;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		CHECK_PAUSE_POINT;
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_1 = V_0;
+		V_1 = L_1;
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_2 = V_1;
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_2, L_3, NULL);
+		V_2 = ((Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB*)Castclass((RuntimeObject*)L_4, Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB_il2cpp_TypeInfo_var));
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB** L_5 = (Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB**)(&__this->___OnActiveBodyChanged);
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_6 = V_2;
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_7 = V_1;
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_8;
+		L_8 = il2cpp_intrinsic_interlocked_compare_exchange(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_9 = V_0;
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB*)L_9) == ((RuntimeObject*)(Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 88351
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_Awake_mB39526C841ED3C31926C34BCBC74C614148FE85E (PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_FindAnyObjectByType_TisStaticVirtualJoystickInput_tB9300F6D32E8985A1BE1C30CE49BD4175002EDC6_m5540B563C35662210655396F746E8438F3E2511A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PlayerController_Awake_mB39526C841ED3C31926C34BCBC74C614148FE85E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral46CF7FA7060F135EA4C55F2D8CAB78CACEEA0E53);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
+	bool V_0 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, PlayerController_Awake_mB39526C841ED3C31926C34BCBC74C614148FE85E_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 621));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 622));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 623));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:19>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 624));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 625));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		StaticVirtualJoystickInput_tB9300F6D32E8985A1BE1C30CE49BD4175002EDC6* L_0;
+		L_0 = Object_FindAnyObjectByType_TisStaticVirtualJoystickInput_tB9300F6D32E8985A1BE1C30CE49BD4175002EDC6_m5540B563C35662210655396F746E8438F3E2511A(Object_FindAnyObjectByType_TisStaticVirtualJoystickInput_tB9300F6D32E8985A1BE1C30CE49BD4175002EDC6_m5540B563C35662210655396F746E8438F3E2511A_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 625));
+		__this->___movementProvider = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___movementProvider), (void*)L_0);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:21>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 626));
+		RuntimeObject* L_1 = __this->___movementProvider;
+		V_0 = (bool)((((RuntimeObject*)(RuntimeObject*)L_1) == ((RuntimeObject*)(RuntimeObject*)NULL))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 627));
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 628));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:23>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 629));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 630));
+		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		Debug_LogError_m94F967AB31244EACE68C3BE1DD85B69ED3334C0E(_stringLiteral46CF7FA7060F135EA4C55F2D8CAB78CACEEA0E53, __this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 630));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 631));
+	}
+
+IL_0027:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:25>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 632));
+		return;
+	}
+}
+// Method Definition Index: 88352
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_Start_m52E3F55351084E55DE22F4DF708CE2A5570E8471 (PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_FindAnyObjectByType_TisSphereBody_tAAEA814233272BEF13516D3536CA88414467CE70_mF5002FC09F0881D99A36D6191F3C16AA767528EC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PlayerController_Start_m52E3F55351084E55DE22F4DF708CE2A5570E8471_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* V_0 = NULL;
+	bool V_1 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_0));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, PlayerController_Start_m52E3F55351084E55DE22F4DF708CE2A5570E8471_RuntimeMethod_var, methodExecutionContextThis, NULL, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 633));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 634));
+	SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* G_B3_0 = NULL;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 635));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:29>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 636));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_0 = __this->___initialBody;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 637));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 637));
+		if (L_1)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 638));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_2;
+		L_2 = Object_FindAnyObjectByType_TisSphereBody_tAAEA814233272BEF13516D3536CA88414467CE70_mF5002FC09F0881D99A36D6191F3C16AA767528EC(Object_FindAnyObjectByType_TisSphereBody_tAAEA814233272BEF13516D3536CA88414467CE70_mF5002FC09F0881D99A36D6191F3C16AA767528EC_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 638));
+		G_B3_0 = L_2;
+		goto IL_001c;
+	}
+
+IL_0016:
+	{
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_3 = __this->___initialBody;
+		G_B3_0 = L_3;
+	}
+
+IL_001c:
+	{
+		V_0 = G_B3_0;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:30>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 639));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_4 = V_0;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 640));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_5;
+		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 640));
+		V_1 = L_5;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 641));
+		bool L_6 = V_1;
+		if (!L_6)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 642));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:32>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 643));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_7 = V_0;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 644));
+		PlayerController_Possess_mB877315E2A7566A3333EF959C2D524A746FD785F(__this, L_7, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 644));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 645));
+	}
+
+IL_0032:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:34>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 646));
+		return;
+	}
+}
+// Method Definition Index: 88353
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_Possess_mB877315E2A7566A3333EF959C2D524A746FD785F (PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88* __this, SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* ___0_newBody, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PlayerController_Possess_mB877315E2A7566A3333EF959C2D524A746FD785F_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	bool V_0 = false;
+	bool V_1 = false;
+	bool V_2 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_newBody));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, PlayerController_Possess_mB877315E2A7566A3333EF959C2D524A746FD785F_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 647));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 648));
+	Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* G_B8_0 = NULL;
+	Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* G_B7_0 = NULL;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 649));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:38>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 650));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 651));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_0;
+		L_0 = PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E_inline(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 651));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_1 = ___0_newBody;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 652));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_2;
+		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, L_1, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 652));
+		V_0 = L_2;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 653));
+		bool L_3 = V_0;
+		if (!L_3)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:38>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 654));
+		goto IL_0071;
+	}
+
+IL_0013:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:40>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 655));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 656));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_4;
+		L_4 = PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E_inline(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 656));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 657));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_5;
+		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 657));
+		V_1 = L_5;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 658));
+		bool L_6 = V_1;
+		if (!L_6)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 659));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:42>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 660));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 661));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_7;
+		L_7 = PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E_inline(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 661));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 662));
+		NullCheck(L_7);
+		SphereBody_SetPossessed_m55B230D1AD5F9CE536244F61F2716C0A40C11A4D(L_7, (bool)0, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 662));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 663));
+	}
+
+IL_0032:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:45>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 664));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_8 = ___0_newBody;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 665));
+		PlayerController_set_ActiveBody_mCA8B6DB45B1BF75D8810F3F99876E2B297D2C237_inline(__this, L_8, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 665));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:47>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 666));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 667));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_9;
+		L_9 = PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E_inline(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 667));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 668));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_10;
+		L_10 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_9, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 668));
+		V_2 = L_10;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 669));
+		bool L_11 = V_2;
+		if (!L_11)
+		{
+			goto IL_0059;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 670));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:49>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 671));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 672));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_12;
+		L_12 = PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E_inline(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 672));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 673));
+		NullCheck(L_12);
+		SphereBody_SetPossessed_m55B230D1AD5F9CE536244F61F2716C0A40C11A4D(L_12, (bool)1, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 673));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 674));
+	}
+
+IL_0059:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:52>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 675));
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_13 = __this->___OnActiveBodyChanged;
+		Action_1_t3C9B5DB987434BF534A602A1B102E6EE43DD25AB* L_14 = L_13;
+		if (L_14)
+		{
+			G_B8_0 = L_14;
+			goto IL_0065;
+		}
+		G_B7_0 = L_14;
+	}
+	{
+		goto IL_0071;
+	}
+
+IL_0065:
+	{
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 676));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_15;
+		L_15 = PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E_inline(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 676));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 677));
+		NullCheck(G_B8_0);
+		Action_1_Invoke_m4FB9435C08BA774FFE0ADF6A64A46C80CC65C4F3_inline(G_B8_0, L_15, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 677));
+	}
+
+IL_0071:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:53>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 678));
+		return;
+	}
+}
+// Method Definition Index: 88354
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_FixedUpdate_m9C1D385AA195415918AA4740748281CB7E49284C (PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IMobileDragInputProvider_t1285EB6E486A21819A5BBCB0E75548967998E439_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PlayerController_FixedUpdate_m9C1D385AA195415918AA4740748281CB7E49284C_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	bool V_0 = false;
+	bool V_1 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, PlayerController_FixedUpdate_m9C1D385AA195415918AA4740748281CB7E49284C_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 679));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 680));
+	int32_t G_B5_0 = 0;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 681));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:57>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 682));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 683));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_0;
+		L_0 = PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E_inline(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 683));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 684));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 684));
+		V_0 = L_1;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 685));
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:57>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 686));
+		goto IL_005b;
+	}
+
+IL_0013:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:59>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 687));
+		RuntimeObject* L_3 = __this->___movementProvider;
+		if (!L_3)
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		RuntimeObject* L_4 = __this->___movementProvider;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 688));
+		NullCheck(L_4);
+		bool L_5;
+		L_5 = InterfaceFuncInvoker0< bool >::Invoke(0, IMobileDragInputProvider_t1285EB6E486A21819A5BBCB0E75548967998E439_il2cpp_TypeInfo_var, L_4);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 688));
+		G_B5_0 = ((((int32_t)L_5) == ((int32_t)0))? 1 : 0);
+		goto IL_002c;
+	}
+
+IL_002b:
+	{
+		G_B5_0 = 1;
+	}
+
+IL_002c:
+	{
+		V_1 = (bool)G_B5_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 689));
+		bool L_6 = V_1;
+		if (!L_6)
+		{
+			goto IL_0044;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 690));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:61>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 691));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 692));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_7;
+		L_7 = PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E_inline(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 692));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 693));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8;
+		L_8 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 693));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 694));
+		NullCheck(L_7);
+		SphereBody_SetMoveInput_mE2F2B393A90242BBBD7282478A8481072199D6C2(L_7, L_8, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 694));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:62>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 695));
+		goto IL_005b;
+	}
+
+IL_0044:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:65>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 696));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 697));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_9;
+		L_9 = PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E_inline(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 697));
+		RuntimeObject* L_10 = __this->___movementProvider;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 698));
+		NullCheck(L_10);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_11;
+		L_11 = InterfaceFuncInvoker0< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 >::Invoke(1, IMobileDragInputProvider_t1285EB6E486A21819A5BBCB0E75548967998E439_il2cpp_TypeInfo_var, L_10);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 698));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 699));
+		NullCheck(L_9);
+		SphereBody_SetMoveInput_mE2F2B393A90242BBBD7282478A8481072199D6C2(L_9, L_11, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 699));
+	}
+
+IL_005b:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:66>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 700));
+		return;
+	}
+}
+// Method Definition Index: 88355
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController__ctor_mDC8A288AEE76D5DFD0C44DC69216C6459F3FCC44 (PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PlayerController__ctor_mDC8A288AEE76D5DFD0C44DC69216C6459F3FCC44_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	//<source_info:<no-source>:1>
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, PlayerController__ctor_mDC8A288AEE76D5DFD0C44DC69216C6459F3FCC44_RuntimeMethod_var, NULL, NULL, NULL);
+	CHECK_PAUSE_POINT;
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 88356
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SphereBody_get_IsPossessed_mE997F1E2687A8A7940828F225A11C9473B70B662 (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SphereBody_get_IsPossessed_mE997F1E2687A8A7940828F225A11C9473B70B662_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, SphereBody_get_IsPossessed_mE997F1E2687A8A7940828F225A11C9473B70B662_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 701));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 702));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:35>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 703));
+		bool L_0 = __this->___U3CIsPossessedU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 88357
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SphereBody_set_IsPossessed_mC0ACA7D68FAC8CD8181E3F219F0A5A1C79788E67 (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SphereBody_set_IsPossessed_mC0ACA7D68FAC8CD8181E3F219F0A5A1C79788E67_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_value));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, SphereBody_set_IsPossessed_mC0ACA7D68FAC8CD8181E3F219F0A5A1C79788E67_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 704));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 705));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:35>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 706));
+		bool L_0 = ___0_value;
+		__this->___U3CIsPossessedU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 88358
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SphereBody_get_IsGrounded_m06B9623919F23B76CB37D7DE39C7C502CE64A96A (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SphereBody_get_IsGrounded_m06B9623919F23B76CB37D7DE39C7C502CE64A96A_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_StaticInit);
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	bool V_1 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_0));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, SphereBody_get_IsGrounded_m06B9623919F23B76CB37D7DE39C7C502CE64A96A_RuntimeMethod_var, methodExecutionContextThis, NULL, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 707));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 708));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 709));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:41>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 710));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 711));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
+		L_0 = SphereBody_GetGroundCheckOrigin_m684321789F5E28D02B131BC37400460E42B583D9(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 711));
+		V_0 = L_0;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:42>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 712));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = V_0;
+		float L_2 = __this->___groundCheckRadius;
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_3 = __this->___groundMask;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 713));
+		int32_t L_4;
+		L_4 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D_inline(L_3, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 713));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 714));
+		CHECKED_LOCAL_INIT(Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_StaticInit,(Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_5;
+		L_5 = Physics_CheckSphere_mC32BB961B0CF9D23EDDEEC3F30021FD1BE88E261(L_1, L_2, L_4, 1, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 714));
+		V_1 = L_5;
+		goto IL_0023;
+	}
+
+IL_0023:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:43>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 715));
+		bool L_6 = V_1;
+		return L_6;
+	}
+}
+// Method Definition Index: 88359
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SphereBody_Awake_mB57EC1014400BBF0EB75DC92177EAA8A1C93B575 (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m4B5CAD64B52D153BEA96432633CA9A45FA523DD8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SphereBody_Awake_mB57EC1014400BBF0EB75DC92177EAA8A1C93B575_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, SphereBody_Awake_mB57EC1014400BBF0EB75DC92177EAA8A1C93B575_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 716));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 717));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 718));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:48>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 719));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 720));
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_0;
+		L_0 = Component_GetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m4B5CAD64B52D153BEA96432633CA9A45FA523DD8(__this, Component_GetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m4B5CAD64B52D153BEA96432633CA9A45FA523DD8_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 720));
+		__this->___rb = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___rb), (void*)L_0);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:49>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 721));
+		return;
+	}
+}
+// Method Definition Index: 88360
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SphereBody_SetPossessed_m55B230D1AD5F9CE536244F61F2716C0A40C11A4D (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, bool ___0_possessed, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SphereBody_SetPossessed_m55B230D1AD5F9CE536244F61F2716C0A40C11A4D_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_possessed));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, SphereBody_SetPossessed_m55B230D1AD5F9CE536244F61F2716C0A40C11A4D_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 722));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 723));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 724));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:53>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 725));
+		bool L_0 = ___0_possessed;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 726));
+		SphereBody_set_IsPossessed_mC0ACA7D68FAC8CD8181E3F219F0A5A1C79788E67_inline(__this, L_0, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 726));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:54>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 727));
+		bool L_1 = ___0_possessed;
+		V_0 = (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 728));
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 729));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:56>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 730));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 731));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3;
+		L_3 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 731));
+		__this->___pendingMoveInput = L_3;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 732));
+	}
+
+IL_001e:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:58>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 733));
+		return;
+	}
+}
+// Method Definition Index: 88361
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SphereBody_SetMoveInput_mE2F2B393A90242BBBD7282478A8481072199D6C2 (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_inputDelta, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SphereBody_SetMoveInput_mE2F2B393A90242BBBD7282478A8481072199D6C2_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_inputDelta));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, SphereBody_SetMoveInput_mE2F2B393A90242BBBD7282478A8481072199D6C2_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 734));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 735));
+	SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* G_B2_0 = NULL;
+	SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* G_B1_0 = NULL;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 G_B3_0;
+	memset((&G_B3_0), 0, sizeof(G_B3_0));
+	SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* G_B3_1 = NULL;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 736));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:62>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 737));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 738));
+		bool L_0;
+		L_0 = SphereBody_get_IsPossessed_mE997F1E2687A8A7940828F225A11C9473B70B662_inline(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 738));
+		if (L_0)
+		{
+			G_B2_0 = __this;
+			goto IL_0011;
+		}
+		G_B1_0 = __this;
+	}
+	{
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 739));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
+		L_1 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 739));
+		G_B3_0 = L_1;
+		G_B3_1 = G_B1_0;
+		goto IL_0012;
+	}
+
+IL_0011:
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___0_inputDelta;
+		G_B3_0 = L_2;
+		G_B3_1 = G_B2_0;
+	}
+
+IL_0012:
+	{
+		NullCheck(G_B3_1);
+		G_B3_1->___pendingMoveInput = G_B3_0;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:63>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 740));
+		return;
+	}
+}
+// Method Definition Index: 88362
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SphereBody_TeleportTo_m97CCF8F95230D9B8230991F9DB0AF3F079E34A35 (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPosition, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m4B5CAD64B52D153BEA96432633CA9A45FA523DD8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SphereBody_TeleportTo_m97CCF8F95230D9B8230991F9DB0AF3F079E34A35_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	bool V_0 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_worldPosition));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, SphereBody_TeleportTo_m97CCF8F95230D9B8230991F9DB0AF3F079E34A35_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 741));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 742));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 743));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:67>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 744));
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_0 = __this->___rb;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 745));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 745));
+		V_0 = L_1;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 746));
+		bool L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_001d;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:68>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 747));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 748));
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_3;
+		L_3 = Component_GetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m4B5CAD64B52D153BEA96432633CA9A45FA523DD8(__this, Component_GetComponent_TisRigidbody_t268697F5A994213ED97393309870968BC1C7393C_m4B5CAD64B52D153BEA96432633CA9A45FA523DD8_RuntimeMethod_var);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 748));
+		__this->___rb = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___rb), (void*)L_3);
+	}
+
+IL_001d:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:70>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 749));
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_4 = __this->___rb;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 750));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 750));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 751));
+		NullCheck(L_4);
+		Rigidbody_set_linearVelocity_m29AE03D5FC079EAD4202FCF72E2AEBDC19363985(L_4, L_5, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 751));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:71>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 752));
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_6 = __this->___rb;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 753));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 753));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 754));
+		NullCheck(L_6);
+		Rigidbody_set_angularVelocity_m23266B4E52BF0D2E65CC984AC73CC40B8D4A27E0(L_6, L_7, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 754));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:72>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 755));
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_8 = __this->___rb;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = ___0_worldPosition;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 756));
+		NullCheck(L_8);
+		Rigidbody_set_position_mA15BE12B8D82220E8CA90A0F0CBFB206FE81B41C(L_8, L_9, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 756));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:73>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 757));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 758));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
+		L_10 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 758));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = ___0_worldPosition;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 759));
+		NullCheck(L_10);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_10, L_11, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 759));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:74>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 760));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 761));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_12;
+		L_12 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 761));
+		__this->___pendingMoveInput = L_12;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:75>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 762));
+		return;
+	}
+}
+// Method Definition Index: 88363
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SphereBody_FixedUpdate_m1A4E5B100E5495B0B6B7A7BA0100CB45FE0C341E (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SphereBody_FixedUpdate_m1A4E5B100E5495B0B6B7A7BA0100CB45FE0C341E_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* V_0 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_1 = NULL;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_6;
+	memset((&V_6), 0, sizeof(V_6));
+	float V_7 = 0.0f;
+	float V_8 = 0.0f;
+	float V_9 = 0.0f;
+	float V_10 = 0.0f;
+	float V_11 = 0.0f;
+	bool V_12 = false;
+	bool V_13 = false;
+	bool V_14 = false;
+	bool V_15 = false;
+	bool V_16 = false;
+	bool V_17 = false;
+	bool V_18 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_0), (&V_1), (&V_2), (&V_3), (&V_4), (&V_5), (&V_6), (&V_7), (&V_8), (&V_9), (&V_10), (&V_11));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, SphereBody_FixedUpdate_m1A4E5B100E5495B0B6B7A7BA0100CB45FE0C341E_RuntimeMethod_var, methodExecutionContextThis, NULL, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 763));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 764));
+	int32_t G_B3_0 = 0;
+	int32_t G_B10_0 = 0;
+	float G_B17_0 = 0.0f;
+	int32_t G_B22_0 = 0;
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 765));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:79>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 766));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 767));
+		bool L_0;
+		L_0 = SphereBody_get_IsPossessed_mE997F1E2687A8A7940828F225A11C9473B70B662_inline(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 767));
+		if (!L_0)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_1 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___pendingMoveInput);
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 768));
+		float L_2;
+		L_2 = Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline(L_1, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 768));
+		G_B3_0 = ((((int32_t)((!(((float)L_2) <= ((float)(9.99999975E-05f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		goto IL_0021;
+	}
+
+IL_0020:
+	{
+		G_B3_0 = 1;
+	}
+
+IL_0021:
+	{
+		V_12 = (bool)G_B3_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 769));
+		bool L_3 = V_12;
+		if (!L_3)
+		{
+			goto IL_002c;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:79>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 770));
+		goto IL_020c;
+	}
+
+IL_002c:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:81>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 771));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 772));
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_4;
+		L_4 = Camera_get_main_m52C992F18E05355ABB9EEB64A4BF2215E12762DF(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 772));
+		V_0 = L_4;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:82>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 773));
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_5 = V_0;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 774));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_6;
+		L_6 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 774));
+		V_13 = L_6;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 775));
+		bool L_7 = V_13;
+		if (!L_7)
+		{
+			goto IL_0044;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:82>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 776));
+		goto IL_020c;
+	}
+
+IL_0044:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:84>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 777));
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_8 = V_0;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 778));
+		NullCheck(L_8);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9;
+		L_9 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_8, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 778));
+		V_1 = L_9;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:85>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 779));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10 = V_1;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 780));
+		NullCheck(L_10);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_10, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 780));
+		V_2 = L_11;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:86>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 781));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = V_1;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 782));
+		NullCheck(L_12);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = Transform_get_right_mC6DC057C23313802E2186A9E0DB760D795A758A4(L_12, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 782));
+		V_3 = L_13;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:88>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 783));
+		(&V_2)->___y = (0.0f);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:89>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 784));
+		(&V_3)->___y = (0.0f);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:91>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 785));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 786));
+		float L_14;
+		L_14 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_2), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 786));
+		if ((((float)L_14) <= ((float)(9.99999975E-05f))))
+		{
+			goto IL_0092;
+		}
+	}
+	{
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 787));
+		float L_15;
+		L_15 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_3), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 787));
+		G_B10_0 = ((((int32_t)((!(((float)L_15) <= ((float)(9.99999975E-05f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		goto IL_0093;
+	}
+
+IL_0092:
+	{
+		G_B10_0 = 1;
+	}
+
+IL_0093:
+	{
+		V_14 = (bool)G_B10_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 788));
+		bool L_16 = V_14;
+		if (!L_16)
+		{
+			goto IL_009e;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:91>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 789));
+		goto IL_020c;
+	}
+
+IL_009e:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:93>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 790));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 791));
+		Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_inline((&V_2), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 791));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:94>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 792));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 793));
+		Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_inline((&V_3), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 793));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:96>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 794));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_17 = __this->___pendingMoveInput;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 795));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_18;
+		L_18 = Vector2_ClampMagnitude_m9BF093877BD11282C41088022FE4AE70A3A0ECA9_inline(L_17, (1.0f), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 795));
+		V_4 = L_18;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:97>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 796));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19 = V_3;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_20 = V_4;
+		float L_21 = L_20.___x;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 797));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
+		L_22 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_19, L_21, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 797));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = V_2;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_24 = V_4;
+		float L_25 = L_24.___y;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 798));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26;
+		L_26 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_23, L_25, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 798));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 799));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_27;
+		L_27 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_22, L_26, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 799));
+		V_5 = L_27;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:99>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 800));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 801));
+		float L_28;
+		L_28 = Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline((&V_5), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 801));
+		V_15 = (bool)((((int32_t)((!(((float)L_28) <= ((float)(9.99999975E-05f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 802));
+		bool L_29 = V_15;
+		if (!L_29)
+		{
+			goto IL_00fd;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:99>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 803));
+		goto IL_020c;
+	}
+
+IL_00fd:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:100>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 804));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 805));
+		Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_inline((&V_5), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 805));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:103>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 806));
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_30 = __this->___rb;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 807));
+		NullCheck(L_30);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31;
+		L_31 = Rigidbody_get_linearVelocity_m367F5415641E5FB968440A91BAE2FCB8CAEA2C8C(L_30, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 807));
+		float L_32 = L_31.___x;
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_33 = __this->___rb;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 808));
+		NullCheck(L_33);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34;
+		L_34 = Rigidbody_get_linearVelocity_m367F5415641E5FB968440A91BAE2FCB8CAEA2C8C(L_33, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 808));
+		float L_35 = L_34.___z;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 809));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_6), L_32, (0.0f), L_35, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 809));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:104>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 810));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_36 = V_6;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_37 = V_5;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 811));
+		float L_38;
+		L_38 = Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline(L_36, L_37, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 811));
+		V_7 = L_38;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:106>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 812));
+		float L_39 = V_7;
+		float L_40 = __this->___topSpeed;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 813));
+		float L_41;
+		L_41 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline((0.00999999978f), L_40, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 813));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 814));
+		float L_42;
+		L_42 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(((float)(L_39/L_41)), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 814));
+		V_8 = L_42;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:107>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:108>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:109>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 815));
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_43 = __this->___accelerationBySpeedRatio;
+		if (L_43)
+		{
+			goto IL_0165;
+		}
+	}
+	{
+		G_B17_0 = (1.0f);
+		goto IL_0177;
+	}
+
+IL_0165:
+	{
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_44 = __this->___accelerationBySpeedRatio;
+		float L_45 = V_8;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 816));
+		NullCheck(L_44);
+		float L_46;
+		L_46 = AnimationCurve_Evaluate_m50B857043DE251A186032ADBCBB4CEF817F4EE3C(L_44, L_45, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 816));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 817));
+		float L_47;
+		L_47 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_46, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 817));
+		G_B17_0 = L_47;
+	}
+
+IL_0177:
+	{
+		V_9 = G_B17_0;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:112>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 818));
+		float L_48 = V_7;
+		float L_49 = __this->___topSpeed;
+		V_16 = (bool)((((int32_t)((!(((float)L_48) >= ((float)L_49)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 819));
+		bool L_50 = V_16;
+		if (!L_50)
+		{
+			goto IL_0195;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 820));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:114>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 821));
+		V_9 = (0.0f);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 822));
+	}
+
+IL_0195:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:117>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 823));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 824));
+		float L_51;
+		L_51 = Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_inline((&V_4), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 824));
+		V_10 = L_51;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:118>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 825));
+		float L_52 = __this->___acceleration;
+		float L_53 = V_9;
+		float L_54 = V_10;
+		V_11 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_52, L_53)), L_54));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:120>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 826));
+		float L_55 = V_11;
+		if ((!(((float)L_55) > ((float)(9.99999975E-05f)))))
+		{
+			goto IL_01bd;
+		}
+	}
+	{
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 827));
+		bool L_56;
+		L_56 = SphereBody_get_IsGrounded_m06B9623919F23B76CB37D7DE39C7C502CE64A96A(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 827));
+		G_B22_0 = ((int32_t)(L_56));
+		goto IL_01be;
+	}
+
+IL_01bd:
+	{
+		G_B22_0 = 0;
+	}
+
+IL_01be:
+	{
+		V_17 = (bool)G_B22_0;
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 828));
+		bool L_57 = V_17;
+		if (!L_57)
+		{
+			goto IL_01de;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 829));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:122>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 830));
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_58 = __this->___rb;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_59 = V_5;
+		float L_60 = V_11;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 831));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_61;
+		L_61 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_59, L_60, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 831));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 832));
+		NullCheck(L_58);
+		Rigidbody_AddForce_mBDBC288D0E266BC1B62E3649B4FCE46E7EA9CCBC(L_58, L_61, 5, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 832));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 833));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 834));
+		goto IL_020c;
+	}
+
+IL_01de:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:124>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 835));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 836));
+		bool L_62;
+		L_62 = SphereBody_get_IsGrounded_m06B9623919F23B76CB37D7DE39C7C502CE64A96A(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 836));
+		V_18 = (bool)((((int32_t)L_62) == ((int32_t)0))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 837));
+		bool L_63 = V_18;
+		if (!L_63)
+		{
+			goto IL_020c;
+		}
+	}
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 838));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:127>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 839));
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_64 = __this->___rb;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_65 = V_5;
+		float L_66 = V_11;
+		float L_67 = __this->___aiAccelerationMultiplier;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 840));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_68;
+		L_68 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_65, ((float)il2cpp_codegen_multiply(L_66, L_67)), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 840));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 841));
+		NullCheck(L_64);
+		Rigidbody_AddForce_mBDBC288D0E266BC1B62E3649B4FCE46E7EA9CCBC(L_64, L_68, 5, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 841));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 842));
+	}
+
+IL_020c:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:129>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 843));
+		return;
+	}
+}
+// Method Definition Index: 88364
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SphereBody_GetGroundCheckOrigin_m684321789F5E28D02B131BC37400460E42B583D9 (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SphereBody_GetGroundCheckOrigin_m684321789F5E28D02B131BC37400460E42B583D9_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_0));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, SphereBody_GetGroundCheckOrigin_m684321789F5E28D02B131BC37400460E42B583D9_RuntimeMethod_var, methodExecutionContextThis, NULL, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 844));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 845));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 846));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:133>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 847));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 848));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
+		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 848));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 849));
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Transform_get_localScale_m804A002A53A645CDFCD15BB0F37209162720363F(L_0, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 849));
+		float L_2 = L_1.___y;
+		V_0 = ((float)il2cpp_codegen_multiply(L_2, (0.5f)));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:134>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 850));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 851));
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
+		L_3 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 851));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 852));
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_3, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 852));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 853));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Vector3_get_down_mF62B2AE7C5AC31EAC9CB62797C7190C90A7A8599_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 853));
+		float L_6 = V_0;
+		float L_7 = __this->___groundCheckOffset;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 854));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_5, ((float)il2cpp_codegen_add(L_6, L_7)), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 854));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 855));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_4, L_8, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 855));
+		V_1 = L_9;
+		goto IL_003d;
+	}
+
+IL_003d:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:135>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 856));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = V_1;
+		return L_10;
+	}
+}
+// Method Definition Index: 88365
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SphereBody_OnDrawGizmos_mCC240802DFB70FBB27B72CD7D425931D8B3FCCBD (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SphereBody_OnDrawGizmos_mCC240802DFB70FBB27B72CD7D425931D8B3FCCBD_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
+	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
+	bool V_0 = false;
+	bool V_1 = false;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_0));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, SphereBody_OnDrawGizmos_mCC240802DFB70FBB27B72CD7D425931D8B3FCCBD_RuntimeMethod_var, methodExecutionContextThis, NULL, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 857));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 858));
+	int32_t G_B6_0 = 0;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F G_B9_0;
+	memset((&G_B9_0), 0, sizeof(G_B9_0));
+	{
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 859));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:139>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 860));
+		bool L_0 = __this->___showGroundGizmo;
+		V_1 = (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 861));
+		bool L_1 = V_1;
+		if (!L_1)
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:139>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 862));
+		goto IL_0056;
+	}
+
+IL_0010:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:141>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 863));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 864));
+		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_2;
+		L_2 = Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 864));
+		if (!L_2)
+		{
+			goto IL_002d;
+		}
+	}
+	{
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_3 = __this->___rb;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 865));
+		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 865));
+		if (!L_4)
+		{
+			goto IL_002d;
+		}
+	}
+	{
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 866));
+		bool L_5;
+		L_5 = SphereBody_get_IsGrounded_m06B9623919F23B76CB37D7DE39C7C502CE64A96A(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 866));
+		G_B6_0 = ((int32_t)(L_5));
+		goto IL_002e;
+	}
+
+IL_002d:
+	{
+		G_B6_0 = 0;
+	}
+
+IL_002e:
+	{
+		V_0 = (bool)G_B6_0;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:142>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 867));
+		bool L_6 = V_0;
+		if (L_6)
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 868));
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_7;
+		L_7 = Color_get_yellow_m66637FA14383E8D74F24AE256B577CE1D55D469F_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 868));
+		G_B9_0 = L_7;
+		goto IL_003e;
+	}
+
+IL_0039:
+	{
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 869));
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_8;
+		L_8 = Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline(NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 869));
+		G_B9_0 = L_8;
+	}
+
+IL_003e:
+	{
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 870));
+		Gizmos_set_color_m53927A2741937484180B20B55F7F20F8F60C5797(G_B9_0, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 870));
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:143>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 871));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 872));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = SphereBody_GetGroundCheckOrigin_m684321789F5E28D02B131BC37400460E42B583D9(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 872));
+		float L_10 = __this->___groundCheckRadius;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 873));
+		Gizmos_DrawWireSphere_m12C01EC9334C32425074A214C5B876271B3DDBA1(L_9, L_10, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 873));
+	}
+
+IL_0056:
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:144>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 874));
+		return;
+	}
+}
+// Method Definition Index: 88366
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SphereBody__ctor_m5DFEFFA6D89671C5D31EB9DF077BF62D8EE2240B (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SphereBody__ctor_m5DFEFFA6D89671C5D31EB9DF077BF62D8EE2240B_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, SphereBody__ctor_m5DFEFFA6D89671C5D31EB9DF077BF62D8EE2240B_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 875));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 876));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:11>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 877));
+		__this->___acceleration = (25.0f);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:12>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 878));
+		__this->___aiAccelerationMultiplier = (0.25f);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:16>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 879));
+		__this->___topSpeed = (14.0f);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:19>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:20>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:21>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:22>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:23>
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:24>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 880));
+		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_0 = (KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3*)(KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3*)SZArrayNew(KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3_il2cpp_TypeInfo_var, (uint32_t)4);
+		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_1 = L_0;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 881));
+		Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34((&L_2), (0.0f), (1.0f), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 881));
+		NullCheck(L_1);
+		(L_1)->SetAt(static_cast<il2cpp_array_size_t>(0), (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0)L_2);
+		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_3 = L_1;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 882));
+		Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 L_4;
+		memset((&L_4), 0, sizeof(L_4));
+		Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34((&L_4), (0.600000024f), (0.75f), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 882));
+		NullCheck(L_3);
+		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(1), (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0)L_4);
+		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_5 = L_3;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 883));
+		Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 L_6;
+		memset((&L_6), 0, sizeof(L_6));
+		Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34((&L_6), (0.899999976f), (0.25f), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 883));
+		NullCheck(L_5);
+		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(2), (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0)L_6);
+		KeyframeU5BU5D_t63250A46914A6A07B2A6689850D47D7D19D80BA3* L_7 = L_5;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 884));
+		Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0 L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		Keyframe__ctor_mECF144086B28785BE911A22C06194A9E0FBF3C34((&L_8), (1.0f), (0.0f), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 884));
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(3), (Keyframe_tB9C67DCBFE10C0AE9C52CB5C66E944255C9254F0)L_8);
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 885));
+		AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* L_9 = (AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354*)il2cpp_codegen_object_new(AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354_il2cpp_TypeInfo_var);
+		AnimationCurve__ctor_mEABC98C03805713354D61E50D9340766BD5B717E(L_9, L_7, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 885));
+		__this->___accelerationBySpeedRatio = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___accelerationBySpeedRatio), (void*)L_9);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:27>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 886));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 887));
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_10;
+		L_10 = LayerMask_op_Implicit_m01C8996A2CB2085328B9C33539C43139660D8222((-1), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 887));
+		__this->___groundMask = L_10;
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:28>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 888));
+		__this->___groundCheckRadius = (0.200000003f);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:29>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 889));
+		__this->___groundCheckOffset = (0.0500000007f);
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:30>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 890));
+		__this->___showGroundGizmo = (bool)1;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 891));
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 891));
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 44330
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_x), (&___1_y), (&___2_z));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9091));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9092));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9093));
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9094));
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9095));
+		float L_2 = ___2_z;
+		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9096));
+		return;
+	}
+}
+// Method Definition Index: 44351
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9213));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9214));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:688>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9215));
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		float L_4 = __this->___z;
+		float L_5 = __this->___z;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5))));
+	}
+}
+// Method Definition Index: 44358
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_RuntimeMethod_var, NULL, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9246));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9247));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:734>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9248));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___forwardVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 44366
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_UnaryNegation_m5450829F333BD2A88AF9A592C4EE331661225915_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_op_UnaryNegation_m5450829F333BD2A88AF9A592C4EE331661225915_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_a));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3_op_UnaryNegation_m5450829F333BD2A88AF9A592C4EE331661225915_RuntimeMethod_var, NULL, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9270));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9271));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:784>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9272));
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		(&V_0)->___x = ((-L_1));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_a;
+		float L_3 = L_2.___y;
+		(&V_0)->___y = ((-L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___z;
+		(&V_0)->___z = ((-L_5));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 44342
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3_get_normalized_m736BBF65D5CDA7A18414370D15B4DFCC1E466F07_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9153));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9154));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:456>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9155));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9156));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
+		L_0 = Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9156));
+		return L_0;
+	}
+}
+// Method Definition Index: 44349
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9205));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9206));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:673>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9207));
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		float L_4 = __this->___z;
+		float L_5 = __this->___z;
+		double L_6 = (il2cpp_codegen_conv<double,float,float,false,false>(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5)))),NULL));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9208));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_7;
+		L_7 = sqrt(L_6);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9208));
+		float L_8 = (il2cpp_codegen_conv<float,double,double,false,false>(L_7,NULL));
+		return L_8;
+	}
+}
+// Method Definition Index: 44453
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_value));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_RuntimeMethod_var, NULL, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9620));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9621));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:302>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9622));
+		float L_0 = ___0_value;
+		if ((((float)L_0) < ((float)(0.0f))))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		float L_1 = ___0_value;
+		if ((((float)L_1) > ((float)(1.0f))))
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		float L_2 = ___0_value;
+		return L_2;
+	}
+
+IL_0012:
+	{
+		return (1.0f);
+	}
+
+IL_0018:
+	{
+		return (0.0f);
+	}
+}
+// Method Definition Index: 44325
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_RotateTowards_m884BB56D5A071EF6008F9354D5FF1C9A1913AF92_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_current, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_target, float ___2_maxRadiansDelta, float ___3_maxMagnitudeDelta, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_RotateTowards_m884BB56D5A071EF6008F9354D5FF1C9A1913AF92_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_current), (&___1_target), (&___2_maxRadiansDelta), (&___3_maxMagnitudeDelta));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3_RotateTowards_m884BB56D5A071EF6008F9354D5FF1C9A1913AF92_RuntimeMethod_var, NULL, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9057));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9058));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Math.bindings.cs:123>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9059));
+		float L_0 = ___2_maxRadiansDelta;
+		float L_1 = ___3_maxMagnitudeDelta;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9060));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = Vector3_Internal_RotateTowards_mAEFE707F84BEAC3FD2B3A11A639F7E0E6A9F664D((&___0_current), (&___1_target), L_0, L_1, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9060));
+		return L_2;
+	}
+}
+// Method Definition Index: 44367
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_a), (&___1_d));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_RuntimeMethod_var, NULL, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9273));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9274));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:787>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9275));
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_d;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_1, L_2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_a;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_d;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_4, L_5));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_a;
+		float L_7 = L_6.___z;
+		float L_8 = ___1_d;
+		(&V_0)->___z = ((float)il2cpp_codegen_multiply(L_7, L_8));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = V_0;
+		return L_9;
+	}
+}
+// Method Definition Index: 44364
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_a), (&___1_b));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_RuntimeMethod_var, NULL, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9264));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9265));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:778>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9266));
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_add(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_add(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_add(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
+	}
+}
+// Method Definition Index: 44360
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_RuntimeMethod_var, NULL, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9252));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9253));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:745>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9254));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___upVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 44326
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_a), (&___1_b), (&___2_t));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_0));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3_Lerp_m3A906D0530A94FAABB94F0F905E84D99BE85C3F8_RuntimeMethod_var, NULL, methodExecutionContextParameters, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9061));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9062));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:37>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9063));
+		float L_0 = ___2_t;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9064));
+		float L_1;
+		L_1 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_0, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9064));
+		___2_t = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:40>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9065));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_a;
+		float L_3 = L_2.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___1_b;
+		float L_5 = L_4.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_a;
+		float L_7 = L_6.___x;
+		float L_8 = ___2_t;
+		(&V_0)->___x = ((float)il2cpp_codegen_add(L_3, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_5, L_7)), L_8))));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:41>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9066));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = ___0_a;
+		float L_10 = L_9.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = ___1_b;
+		float L_12 = L_11.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = ___0_a;
+		float L_14 = L_13.___y;
+		float L_15 = ___2_t;
+		(&V_0)->___y = ((float)il2cpp_codegen_add(L_10, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_12, L_14)), L_15))));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:42>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9067));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = ___0_a;
+		float L_17 = L_16.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = ___1_b;
+		float L_19 = L_18.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = ___0_a;
+		float L_21 = L_20.___z;
+		float L_22 = ___2_t;
+		(&V_0)->___z = ((float)il2cpp_codegen_add(L_17, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_19, L_21)), L_22))));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:43>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9068));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = V_0;
+		return L_23;
+	}
+}
+// Method Definition Index: 44365
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_a), (&___1_b));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_RuntimeMethod_var, NULL, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9267));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9268));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:781>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9269));
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_subtract(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
+	}
+}
+// Method Definition Index: 44390
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_LookRotation_mFB02EDC8F733774DFAC3BEA4B4BB265A228F8307_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_forward, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_upwards, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Quaternion_LookRotation_mFB02EDC8F733774DFAC3BEA4B4BB265A228F8307_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_forward), (&___1_upwards));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Quaternion_LookRotation_mFB02EDC8F733774DFAC3BEA4B4BB265A228F8307_RuntimeMethod_var, NULL, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9360));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9361));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Math.bindings.cs:180>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9362));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9363));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0;
+		L_0 = Quaternion_Internal_LookRotation_m489E6A5E916949FFE91C0B11A60C6016D996C1E0((&___0_forward), (&___1_upwards), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9363));
+		return L_0;
+	}
+}
+// Method Definition Index: 44383
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_a), (&___1_b), (&___2_t));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15_RuntimeMethod_var, NULL, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9352));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9353));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Math.bindings.cs:151>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9354));
+		float L_0 = ___2_t;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9355));
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_1;
+		L_1 = Quaternion_Internal_Slerp_mDD63B8384FB0F0AAD4B59635B1D66D6ECB49E763((&___0_a), (&___1_b), L_0, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9355));
+		return L_1;
+	}
+}
+// Method Definition Index: 83609
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Services_get_Save_m0F051737601C3513AED475D8FFD9A52E6A547397_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Services_get_Save_m0F051737601C3513AED475D8FFD9A52E6A547397_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Services_t38485A6E0F91A872A521008765E690DB897232B0_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Services_get_Save_m0F051737601C3513AED475D8FFD9A52E6A547397_RuntimeMethod_var, NULL, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsSystems + 1689));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsSystems + 1690));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Systems/Services/Account/Services.cs:25>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsSystems + 1691));
+		RuntimeObject* L_0 = ((Services_t38485A6E0F91A872A521008765E690DB897232B0_StaticFields*)il2cpp_codegen_static_fields_for(Services_t38485A6E0F91A872A521008765E690DB897232B0_il2cpp_TypeInfo_var))->___U3CSaveU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 88322
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* LevelStateManager_get_Current_m9CA54ED53D1916C28657C21080A94F74ADD9D07F_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_get_Current_m9CA54ED53D1916C28657C21080A94F74ADD9D07F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_get_Current_m9CA54ED53D1916C28657C21080A94F74ADD9D07F_RuntimeMethod_var, NULL, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 238));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 239));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:23>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 240));
+		LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* L_0 = ((LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_StaticFields*)il2cpp_codegen_static_fields_for(LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_il2cpp_TypeInfo_var))->___U3CCurrentU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 88323
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LevelStateManager_set_Current_m21C1EC732AD4058E2633FD78AE16C438B026208D_inline (LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_set_Current_m21C1EC732AD4058E2633FD78AE16C438B026208D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_value));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LevelStateManager_set_Current_m21C1EC732AD4058E2633FD78AE16C438B026208D_RuntimeMethod_var, NULL, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 241));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 242));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/GameplayManagers/LevelStateManager.cs:23>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 243));
+		LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443* L_0 = ___0_value;
+		((LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_StaticFields*)il2cpp_codegen_static_fields_for(LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_il2cpp_TypeInfo_var))->___U3CCurrentU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_StaticFields*)il2cpp_codegen_static_fields_for(LevelStateManager_tE9E1FD86AAA6E8EF8D22A2096C9F3B54D1DD6443_il2cpp_TypeInfo_var))->___U3CCurrentU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 83611
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Services_get_Sync_mA20BA78E02A7FF3BCEB65BCA3DD47114BB498DDD_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Services_get_Sync_mA20BA78E02A7FF3BCEB65BCA3DD47114BB498DDD_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Services_t38485A6E0F91A872A521008765E690DB897232B0_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Services_get_Sync_mA20BA78E02A7FF3BCEB65BCA3DD47114BB498DDD_RuntimeMethod_var, NULL, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsSystems + 1695));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsSystems + 1696));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Systems/Services/Account/Services.cs:26>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsSystems + 1697));
+		RuntimeObject* L_0 = ((Services_t38485A6E0F91A872A521008765E690DB897232B0_StaticFields*)il2cpp_codegen_static_fields_for(Services_t38485A6E0F91A872A521008765E690DB897232B0_il2cpp_TypeInfo_var))->___U3CSyncU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 83621
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Services_get_Config_m5995F795AD01B199C4AC1EA757E3A2C2D466EB4B_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Services_get_Config_m5995F795AD01B199C4AC1EA757E3A2C2D466EB4B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Services_t38485A6E0F91A872A521008765E690DB897232B0_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Services_get_Config_m5995F795AD01B199C4AC1EA757E3A2C2D466EB4B_RuntimeMethod_var, NULL, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsSystems + 1725));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsSystems + 1726));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Systems/Services/Account/Services.cs:31>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsSystems + 1727));
+		RuntimeObject* L_0 = ((Services_t38485A6E0F91A872A521008765E690DB897232B0_StaticFields*)il2cpp_codegen_static_fields_for(Services_t38485A6E0F91A872A521008765E690DB897232B0_il2cpp_TypeInfo_var))->___U3CConfigU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 83617
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Services_get_Wallet_m096FE8E0D06DB9471B77BCB330EB90A97D1634EF_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Services_get_Wallet_m096FE8E0D06DB9471B77BCB330EB90A97D1634EF_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Services_t38485A6E0F91A872A521008765E690DB897232B0_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Services_get_Wallet_m096FE8E0D06DB9471B77BCB330EB90A97D1634EF_RuntimeMethod_var, NULL, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsSystems + 1713));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsSystems + 1714));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Systems/Services/Account/Services.cs:29>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsSystems + 1715));
+		RuntimeObject* L_0 = ((Services_t38485A6E0F91A872A521008765E690DB897232B0_StaticFields*)il2cpp_codegen_static_fields_for(Services_t38485A6E0F91A872A521008765E690DB897232B0_il2cpp_TypeInfo_var))->___U3CWalletU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 88347
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E_inline (PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, PlayerController_get_ActiveBody_mA08D320E96210479E031EB276A8684F75A8A174E_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 615));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 616));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:14>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 617));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_0 = __this->___U3CActiveBodyU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 88348
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void PlayerController_set_ActiveBody_mCA8B6DB45B1BF75D8810F3F99876E2B297D2C237_inline (PlayerController_t2DE753EF8FDE899A66E44B513B74687E8986AD88* __this, SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PlayerController_set_ActiveBody_mCA8B6DB45B1BF75D8810F3F99876E2B297D2C237_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_value));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, PlayerController_set_ActiveBody_mCA8B6DB45B1BF75D8810F3F99876E2B297D2C237_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 618));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 619));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/PlayerController.cs:14>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 620));
+		SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* L_0 = ___0_value;
+		__this->___U3CActiveBodyU3Ek__BackingField = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CActiveBodyU3Ek__BackingField), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 44503
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_RuntimeMethod_var, NULL, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9897));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9898));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:670>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9899));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ((Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields*)il2cpp_codegen_static_fields_for(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var))->___zeroVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 44974
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D_inline (LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___0_mask, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_mask));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D_RuntimeMethod_var, NULL, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 11866));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 11867));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Scripting/LayerMask.bindings.cs:22>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 11868));
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_0 = ___0_mask;
+		int32_t L_1 = L_0.___m_Mask;
+		return L_1;
+	}
+}
+// Method Definition Index: 88357
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SphereBody_set_IsPossessed_mC0ACA7D68FAC8CD8181E3F219F0A5A1C79788E67_inline (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SphereBody_set_IsPossessed_mC0ACA7D68FAC8CD8181E3F219F0A5A1C79788E67_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_value));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, SphereBody_set_IsPossessed_mC0ACA7D68FAC8CD8181E3F219F0A5A1C79788E67_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 704));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 705));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:35>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 706));
+		bool L_0 = ___0_value;
+		__this->___U3CIsPossessedU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 88356
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SphereBody_get_IsPossessed_mE997F1E2687A8A7940828F225A11C9473B70B662_inline (SphereBody_tAAEA814233272BEF13516D3536CA88414467CE70* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SphereBody_get_IsPossessed_mE997F1E2687A8A7940828F225A11C9473B70B662_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, SphereBody_get_IsPossessed_mE997F1E2687A8A7940828F225A11C9473B70B662_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 701));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsGameplay + 702));
+	{
+		//<source_info:C:/Users/user/Documents/Unity Projects/ZENN/Assets/ZENN/Scripts/Game/Gameplay/Player/SphereBody.cs:35>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsGameplay + 703));
+		bool L_0 = __this->___U3CIsPossessedU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 44356
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_RuntimeMethod_var, NULL, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9240));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9241));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:722>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9242));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 44487
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9829));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9830));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:282>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9831));
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3))));
+	}
+}
+// Method Definition Index: 44341
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_0));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_RuntimeMethod_var, methodExecutionContextThis, NULL, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9140));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9141));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:437>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9142));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9143));
+		float L_0;
+		L_0 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline(__this, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9143));
+		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:438>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9144));
+		float L_1 = V_0;
+		if ((!(((float)L_1) > ((float)(9.99999975E-06f)))))
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:440>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9145));
+		float L_2 = __this->___x;
+		float L_3 = V_0;
+		__this->___x = ((float)(L_2/L_3));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:441>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9146));
+		float L_4 = __this->___y;
+		float L_5 = V_0;
+		__this->___y = ((float)(L_4/L_5));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:442>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9147));
+		float L_6 = __this->___z;
+		float L_7 = V_0;
+		__this->___z = ((float)(L_6/L_7));
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9148));
+		return;
+	}
+
+IL_003a:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:446>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9149));
+		__this->___x = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:447>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9150));
+		__this->___y = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:448>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9151));
+		__this->___z = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:450>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9152));
+		return;
+	}
+}
+// Method Definition Index: 44488
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_ClampMagnitude_m9BF093877BD11282C41088022FE4AE70A3A0ECA9_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_vector, float ___1_maxLength, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector2_ClampMagnitude_m9BF093877BD11282C41088022FE4AE70A3A0ECA9_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	float V_2 = 0.0f;
+	float V_3 = 0.0f;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_vector), (&___1_maxLength));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_0), (&V_1), (&V_2), (&V_3), (&V_4));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector2_ClampMagnitude_m9BF093877BD11282C41088022FE4AE70A3A0ECA9_RuntimeMethod_var, NULL, methodExecutionContextParameters, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9832));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9833));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:355>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9834));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9835));
+		float L_0;
+		L_0 = Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline((&___0_vector), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9835));
+		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:356>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9836));
+		float L_1 = V_0;
+		float L_2 = ___1_maxLength;
+		float L_3 = ___1_maxLength;
+		if ((!(((float)L_1) > ((float)((float)il2cpp_codegen_multiply(L_2, L_3))))))
+		{
+			goto IL_0040;
+		}
+	}
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:358>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9837));
+		float L_4 = V_0;
+		double L_5 = (il2cpp_codegen_conv<double,float,float,false,false>(L_4,NULL));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9838));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_6;
+		L_6 = sqrt(L_5);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9838));
+		float L_7 = (il2cpp_codegen_conv<float,double,double,false,false>(L_6,NULL));
+		V_1 = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:363>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9839));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8 = ___0_vector;
+		float L_9 = L_8.___x;
+		float L_10 = V_1;
+		V_2 = ((float)(L_9/L_10));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:364>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9840));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_11 = ___0_vector;
+		float L_12 = L_11.___y;
+		float L_13 = V_1;
+		V_3 = ((float)(L_12/L_13));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:367>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9841));
+		float L_14 = V_2;
+		float L_15 = ___1_maxLength;
+		(&V_4)->___x = ((float)il2cpp_codegen_multiply(L_14, L_15));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:368>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9842));
+		float L_16 = V_3;
+		float L_17 = ___1_maxLength;
+		(&V_4)->___y = ((float)il2cpp_codegen_multiply(L_16, L_17));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:369>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9843));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_18 = V_4;
+		return L_18;
+	}
+
+IL_0040:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:371>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9844));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_19 = ___0_vector;
+		return L_19;
+	}
+}
+// Method Definition Index: 44343
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_lhs), (&___1_rhs));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_RuntimeMethod_var, NULL, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9157));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9158));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:461>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9159));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_lhs;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_rhs;
+		float L_3 = L_2.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_lhs;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_rhs;
+		float L_7 = L_6.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_lhs;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_rhs;
+		float L_11 = L_10.___z;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
+	}
+}
+// Method Definition Index: 44437
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_a), (&___1_b));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_RuntimeMethod_var, NULL, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9561));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9562));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:148>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9563));
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		if ((((float)L_0) > ((float)L_1)))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		float L_2 = ___1_b;
+		return L_2;
+	}
+
+IL_0006:
+	{
+		float L_3 = ___0_a;
+		return L_3;
+	}
+}
+// Method Definition Index: 44486
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_RuntimeMethod_var, methodExecutionContextThis, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9825));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9826));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:275>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9827));
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		double L_4 = (il2cpp_codegen_conv<double,float,float,false,false>(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))),NULL));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9828));
+		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
+		double L_5;
+		L_5 = sqrt(L_4);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9828));
+		float L_6 = (il2cpp_codegen_conv<float,double,double,false,false>(L_5,NULL));
+		return L_6;
+	}
+}
+// Method Definition Index: 44361
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_down_mF62B2AE7C5AC31EAC9CB62797C7190C90A7A8599_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_get_down_mF62B2AE7C5AC31EAC9CB62797C7190C90A7A8599_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3_get_down_mF62B2AE7C5AC31EAC9CB62797C7190C90A7A8599_RuntimeMethod_var, NULL, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9255));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9256));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:750>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9257));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___downVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 44221
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_yellow_m66637FA14383E8D74F24AE256B577CE1D55D469F_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Color_get_yellow_m66637FA14383E8D74F24AE256B577CE1D55D469F_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Color_get_yellow_m66637FA14383E8D74F24AE256B577CE1D55D469F_RuntimeMethod_var, NULL, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8585));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8586));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:1035>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8587));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8588));
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (1.0f), (0.921568632f), (0.0156862754f), (1.0f), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8588));
+		return L_0;
+	}
+}
+// Method Definition Index: 44217
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_RuntimeMethod_var, NULL, NULL, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8569));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8570));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:753>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8571));
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8572));
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (1.0f), (0.0f), (1.0f), NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8572));
+		return L_0;
+	}
+}
+// Method Definition Index: 11398
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* V_0 = NULL;
+	int32_t V_1 = 0;
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, method, NULL, NULL, NULL);
+	CHECK_PAUSE_POINT;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_1 = __this->____items;
+		V_0 = L_1;
+		int32_t L_2 = __this->____size;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_4 = V_0;
+		NullCheck(L_4);
+		int32_t L_5 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_4)->max_length),NULL));
+		if ((!(((uint32_t)L_3) < ((uint32_t)L_5))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_6 = V_1;
+		__this->____size = ((int32_t)il2cpp_codegen_add(L_6, 1));
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_7 = V_0;
+		int32_t L_8 = V_1;
+		Il2CppSharedGenericObject* L_9 = ___0_item;
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (Il2CppSharedGenericObject*)L_9);
+		return;
+	}
+
+IL_0034:
+	{
+		Il2CppSharedGenericObject* L_10 = ___0_item;
+		List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81(__this, L_10, il2cpp_rgctx_method(il2cpp_codegen_method_rgctx(method), 14));
+		return;
+	}
+}
+// Method Definition Index: 11406
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_mCCC05B98943E8F4E0F6FBF47063A269048AE71E5_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	int32_t V_0 = 0;
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, method, NULL, NULL, NULL);
+	CHECK_PAUSE_POINT;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+	}
+	{
+		int32_t L_1 = __this->____size;
+		V_0 = L_1;
+		__this->____size = 0;
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) <= ((int32_t)0)))
+		{
+			goto IL_003c;
+		}
+	}
+	{
+		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_3 = __this->____items;
+		int32_t L_4 = V_0;
+		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_3, 0, L_4, NULL);
+		return;
+	}
+
+IL_003c:
+	{
+		return;
+	}
+}
+// Method Definition Index: 11387
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m9832942FE310479E64D9D0D23F29C65305BE1622_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, method, NULL, NULL, NULL);
+	CHECK_PAUSE_POINT;
+	{
+		int32_t L_0 = __this->____size;
+		return L_0;
+	}
+}
+// Method Definition Index: 877
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mDB8F7C7381C08B4DCE4E409D2FA4073BC17F90B5_gshared_inline (Action_1_tF0E1373A391479E6E235E0D82CE1EF1DE6B6C505* __this, Il2CppSharedGenericObject* ___0_obj, const RuntimeMethod* method) 
+{
+	//<source_info:<no-source>:1>
+	typedef void (*FunctionPointerType) (RuntimeObject*, Il2CppSharedGenericObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 44340
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_value));
+	DECLARE_METHOD_LOCALS(methodExecutionContextLocals, (&V_0));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Vector3_Normalize_m1DE89849FE2019B6AA0031306896F3B800849399_RuntimeMethod_var, NULL, methodExecutionContextParameters, methodExecutionContextLocals);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9135));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9136));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:429>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9137));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = ___0_value;
+		STORE_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9138));
+		float L_1;
+		L_1 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline(L_0, NULL);
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9138));
+		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:430>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 9139));
+		float L_2 = V_0;
+		if ((((float)L_2) > ((float)(9.99999975E-06f))))
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
+		return L_3;
+	}
+
+IL_0015:
+	{
+		il2cpp_codegen_initobj((&V_1), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_4 = ___0_value;
+		float L_5 = L_4->___x;
+		float L_6 = V_0;
+		(&V_1)->___x = ((float)(L_5/L_6));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_7 = ___0_value;
+		float L_8 = L_7->___y;
+		float L_9 = V_0;
+		(&V_1)->___y = ((float)(L_8/L_9));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_10 = ___0_value;
+		float L_11 = L_10->___z;
+		float L_12 = V_0;
+		(&V_1)->___z = ((float)(L_11/L_12));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_1;
+		return L_13;
+	}
+}
+// Method Definition Index: 44191
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	DECLARE_METHOD_THIS(methodExecutionContextThis, (&__this));
+	DECLARE_METHOD_PARAMS(methodExecutionContextParameters, (&___0_r), (&___1_g), (&___2_b), (&___3_a));
+	DECLARE_METHOD_EXEC_CTX(methodExecutionContext, Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_RuntimeMethod_var, methodExecutionContextThis, methodExecutionContextParameters, NULL);
+	CHECK_METHOD_ENTRY_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8423));
+	CHECK_METHOD_EXIT_SEQ_POINT(methodExitChecker, methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8424));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8425));
+		float L_0 = ___0_r;
+		__this->___r = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8426));
+		float L_1 = ___1_g;
+		__this->___g = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8427));
+		float L_2 = ___2_b;
+		__this->___b = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8428));
+		float L_3 = ___3_a;
+		__this->___a = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:40>
+		CHECK_SEQ_POINT(methodExecutionContext, (g_sequencePointsUnityEngine_CoreModule + 8429));
+		return;
+	}
+}

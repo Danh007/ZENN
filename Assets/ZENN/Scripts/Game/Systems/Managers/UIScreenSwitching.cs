@@ -15,7 +15,8 @@ namespace ZENN.Systems
     {
         Home,
         Options,
-        Shop
+        Shop,
+        Account
     }
 
     [Serializable]

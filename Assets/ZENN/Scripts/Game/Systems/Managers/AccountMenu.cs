@@ -5,10 +5,11 @@ using UnityEngine.UI;
 using ZENN.Core;
 
 /*
-    AccountMenu: the account form on the Settings screen (username, password, and two buttons).
+    AccountMenu: the Account screen's logic (username, password, and two buttons).
     "Save my progress" attaches the username and password to the current guest player, so the same player and the
     same cloud save can be reached from another phone. "I have an account" switches to an existing account: it
-    signs in, pulls that account's cloud save onto this phone, reloads the wallet and skins, and reopens Home.
+    signs in, pulls that account's cloud save onto this phone, and reloads the wallet and skins. The screens
+    refresh themselves from the services' change events, so the player stays on this screen.
 
     Terms
     - Guest player: the anonymous player created automatically on first launch. After "Save my progress" the
@@ -37,10 +38,8 @@ namespace ZENN.Systems
 
         [Header("Labels (optional)")]
         [SerializeField] private TMP_Text statusText;
+        [SerializeField] private TMP_Text playerIdText;
         [SerializeField] private TMP_Text messageText;
-
-        [Header("After Switching Account")]
-        [SerializeField] private string homeSceneName = "Home";
 
         //---------------------------Runtime State-------------------------------
         private bool _isBusy;
@@ -149,11 +148,11 @@ namespace ZENN.Systems
                 return;
             }
 
-            // The wallet and skins still hold the old values in memory: read the new save, then reopen Home
+            // The wallet and skins still hold the old values in memory: read the new save.
+            // Both announce the change, so the other screens refresh themselves.
             passwordInput.text = string.Empty;
             Services.ReloadSavedData();
-            FinishAction("Signed in. Loading your game...");
-            Services.Scenes.LoadScene(homeSceneName);
+            FinishAction("Signed in. Your progress was loaded.");
         }
 
         //---------------------------Reading the Form-------------------------------
@@ -178,6 +177,7 @@ namespace ZENN.Systems
             bool hasAccount = account.IsSignedIn && account.HasAccount;
 
             SetText(statusText, DescribeStatus(account));
+            SetText(playerIdText, account.IsSignedIn ? $"Player ID: {account.PlayerId}" : "Player ID: not signed in");
 
             if (accountForm != null)
             {

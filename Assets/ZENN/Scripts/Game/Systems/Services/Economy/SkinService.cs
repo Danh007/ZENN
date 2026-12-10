@@ -88,6 +88,11 @@ namespace ZENN.Systems
             }
 
             EnsureDefaultSkinState();
+
+            // Announce the loaded state, like WalletService does. At startup nobody listens yet; after an
+            // account switch this is what makes the shop and the equipped skin show the new save.
+            OnOwnedSkinsChanged?.Invoke();
+            OnEquippedSkinChanged?.Invoke(_equippedSkinId);
         }
 
         private void ReadSavedState(SkinSaveData data)

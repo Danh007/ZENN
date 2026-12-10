@@ -223,13 +223,17 @@ namespace ZENN.Systems
             Services.Scenes = sceneService;
         }
 
-        // Checkpoint pushes, plus one now for changes left over from an earlier offline session
+        // Checkpoint pushes, one right after every purchase, and one now for changes left over from an offline session
         private void StartCloudSyncing()
         {
             if (!TryGetComponent(out CloudSyncTrigger syncTrigger))
             {
                 syncTrigger = gameObject.AddComponent<CloudSyncTrigger>();
             }
+
+            // A purchase is a checkpoint: send it now. Waiting for the app to be paused can be too late,
+            // because the phone may freeze the game before the request finishes.
+            Services.Skins.OnOwnedSkinsChanged += syncTrigger.RequestPush;
 
             syncTrigger.RequestPush();
         }

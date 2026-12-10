@@ -50,3 +50,11 @@ Options: 30 / 60
 Chose: 60 (with an option to toggle to 30 for older phone, ideally we should do this automatically based on specs from the phone itself) - a puzzle physics game is meant to be pleasing for the eyes, smooth and responsive 30 FPS would clash with that goal. But support for it should not be neglected! In the future we should find a way to know if a phone can support 60 FPS or not, using external tools like a list online or something a kin to a short benchmark that happens without the player's knowledge!
 Who: Denis Beigel
 ```
+
+## 2026-12-10 — Framerate
+```
+Options: Cloud takes precedent, Local takes precedent, Most progress.
+Chose: Most progress - Regardless of game it's always best to have the conflict resolved by taking the most up to data save the player has. Handy for offline play as that's something we definitely want to support!
+The method by which we measure this twofold, skins owned and then the number of coins you have, added together we get the a consistent way to gage the players progress before getting into the levels they have completed and the checkpoints they reached.
+Who: Denis Beigel
+```
