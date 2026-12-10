@@ -6,6 +6,7 @@
  * Notes:
  * - Both events fire after the change has happened and been saved.
  * - PurchaseAndEquipSkin also works on an already owned skin: it just equips it, at no cost.
+ * - GetSkinPrice is the one price the shop shows and a purchase charges (0 is free). It may come from Remote Config.
  * - TryGetEquippedSkin falls back to the default skin when the equipped one can't be found.
  */
 using System;
@@ -26,5 +27,8 @@ namespace ZENN.Core
 
         bool EquipSkin(string skinId);
         bool PurchaseAndEquipSkin(string skinId);
+
+        // What the shop shows and what a purchase charges; 0 means free
+        int GetSkinPrice(SkinDefinition skin);
     }
 }

@@ -1,13 +1,14 @@
 /*
  * PlayerPrefsSaveService: ISaveService backed by Unity's PlayerPrefs
  * In practice: a value saved here is still there the next time the game starts. On Windows it is stored in the registry, not in the project folder, so deleting the project does not clear it.
- * Used by: Bootstrap (creates it and publishes it as Services.Save)
+ * Used by: Bootstrap (creates it and hands it to CloudSaveService, which is what the rest of the game sees as Services.Save)
  * Depends on: ISaveService (Core), UnityEngine.PlayerPrefs
  * Notes:
- * - The only class that knows storage is PlayerPrefs. To change backend, swap this class in Bootstrap.
+ * - The only class that knows local storage is PlayerPrefs. It knows nothing about the cloud: CloudSaveService wraps it and tracks what needs syncing.
  * - Saves to disk on every SetString and DeleteKey, so data survives the app being killed. Each call is a disk write, so avoid calling it every frame.
  * - Stateless, so there is nothing to Load (not ILoadable).
  * - Not encrypted. Values can be edited on the device.
+ * - PlayerPrefs also holds Unity's sign-in token, so never call PlayerPrefs.DeleteAll(): it would sign the player out and make them a brand-new player.
  */
 using UnityEngine;
 using ZENN.Core;

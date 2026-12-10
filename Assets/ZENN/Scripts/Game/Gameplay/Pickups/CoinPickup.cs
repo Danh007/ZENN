@@ -1,11 +1,12 @@
 /*
  * CoinPickup: a collectable coin that bobs and spins, pays into the wallet when the player touches it, and stays gone once collected
- * In practice: the ball rolls into a coin, the coin vanishes and the coin counter goes up by coinValue. After leaving and re-entering the level, that coin does not come back.
+ * In practice: the ball rolls into a coin, the coin vanishes and the coin counter goes up by the configured coin value. After leaving and re-entering the level, that coin does not come back.
  * Used by: coin objects placed in level scenes
- * Depends on: Services.Wallet (Systems), LevelStateManager, a trigger collider on the coin, the "Player" tag on the player
+ * Depends on: Services.Wallet and Services.Config (Systems), LevelStateManager, a trigger collider on the coin, the "Player" tag on the player
  * Notes:
+ * - What a coin is worth comes from Services.Config (the Economy Config default, or Remote Config when online), not from the prefab. The old per-coin coinValue field was removed, so every coin pays the same.
  * - coinId must be unique within a scene and stay stable: it is the key stored in the level save. In the Editor it is generated when blank or duplicated. Don't change it on a level the player has progressed in, or that coin will respawn.
- * - The wallet is saved immediately on pickup, but the level save only on pause or unload, so a crash right after a pickup could pay the same coin out again.
+ * - The wallet is saved on the device immediately on pickup, but the level save only on pause, on unload, or just before a cloud push, so a crash right after a pickup could pay the same coin out again. Nothing is sent to the cloud per pickup.
  * - The "already collected" check runs in Start, after LevelStateManager's Awake has loaded the save.
  */
 using System;
@@ -23,9 +24,6 @@ namespace ZENN.Gameplay
         [SerializeField] private float bobHeight = 0.25f;
         [SerializeField] private float bobSpeed = 3f;
         [SerializeField] private float rotationSpeed = 45f;
-
-        [Header("Pickup Settings")]
-        [SerializeField] private int coinValue = 1;
 
         private Vector3 startPosition;
         private bool isCollected;
@@ -105,7 +103,11 @@ namespace ZENN.Gameplay
             {
                 // Set first so a second trigger this frame can't pay out twice
                 isCollected = true;
-                Services.Wallet?.AddCoins(coinValue);
+                if (Services.Config != null)
+                {
+                    Services.Wallet?.AddCoins(Services.Config.CoinValue);
+                }
+
                 LevelStateManager.Current?.MarkCoinCollected(coinId);
                 Destroy(gameObject);
             }

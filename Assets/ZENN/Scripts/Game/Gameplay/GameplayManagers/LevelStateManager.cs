@@ -2,10 +2,10 @@
  * LevelStateManager: remembers one level's progress (collected coins, player position) and saves it
  * In practice: the player grabs 3 of 10 coins, then leaves the level. On coming back, the 3 coins are still marked collected and the ball starts on the last solid ground it stood on.
  * Used by: CoinPickup (checks and marks coins through Current)
- * Depends on: LevelSaveData, SphereBody, Services.Save (Systems), SaveServiceExtensions (Core)
+ * Depends on: LevelSaveData, SphereBody, Services.Save and Services.Sync (Systems), SaveServiceExtensions (Core)
  * Notes:
  * - One per level scene, reached through LevelStateManager.Current. Current is null in a scene without one, so callers must check.
- * - Position is sampled into memory every sampleInterval seconds. It only reaches disk on SaveNow(), when the app is paused/backgrounded, or when this object is destroyed (scene unload), and only if something changed (isDirty).
+ * - Position is sampled into memory every sampleInterval seconds. It only reaches disk on SaveNow(), when the app is paused/backgrounded, when this object is destroyed (scene unload), or just before a cloud push starts (so the cloud copy never misses the latest level changes), and only if something changed (isDirty).
  * - Save key is "level_state_" + level id. The level id defaults to the scene name, so renaming a scene orphans its save unless levelId is set explicitly.
  * - ResetLevelForFreshRun clears the data but does not move the player. Nothing calls it yet; it is groundwork for replaying on a fresh save (planned multiple save slots).
  */
@@ -55,6 +55,12 @@ namespace ZENN.Gameplay
                 Debug.LogWarning($"Duplicate LevelStateManager in scene '{SceneManager.GetActiveScene().name}'. Replacing reference.", this);
             }
             Current = this;
+
+            // Lets a cloud push ask this level to write its unsaved changes first
+            if (Services.Sync != null)
+            {
+                Services.Sync.BeforePush += FlushBeforeCloudPush;
+            }
 
             if (player == null)
             {
@@ -192,6 +198,15 @@ namespace ZENN.Gameplay
             }
         }
 
+        private void FlushBeforeCloudPush()
+        {
+            // The push is about to read the save: write pending level changes first so the cloud copy is complete
+            if (isDirty)
+            {
+                SaveNow();
+            }
+        }
+
         private void OnApplicationPause(bool paused)
         {
             // Mobile: the app can be killed while in the background, without OnDestroy running
@@ -207,6 +222,11 @@ namespace ZENN.Gameplay
             if (isDirty)
             {
                 SaveNow();
+            }
+
+            if (Services.Sync != null)
+            {
+                Services.Sync.BeforePush -= FlushBeforeCloudPush;
             }
 
             if (Current == this)

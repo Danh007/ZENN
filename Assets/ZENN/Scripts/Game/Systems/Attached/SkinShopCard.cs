@@ -6,7 +6,7 @@
  * Notes:
  * - The card reads nothing global: the view passes the skin service into Refresh and receives clicks through the callback.
  * - The equipped card's button is disabled.
- * - A skin with price 0 shows "Free".
+ * - A skin with price 0 shows "Free". The price comes from the skin service (GetSkinPrice), so it always matches what a purchase charges.
  */
 using System;
 using TMPro;
@@ -67,7 +67,8 @@ namespace ZENN.Systems
             }
             else
             {
-                statusText.text = boundSkin.cost > 0 ? $"{boundSkin.cost} Coins" : "Free";
+                int price = skinService.GetSkinPrice(boundSkin);
+                statusText.text = price > 0 ? $"{price} Coins" : "Free";
             }
 
             // The equipped skin has nothing left to click

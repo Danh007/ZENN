@@ -1,62 +1,82 @@
-/*
- * WalletService: holds the player's coin balance and saves every change
- * In practice: a new player starts with the starting coins from EconomyConfig; each coin picked up is added and written to disk straight away, so the balance survives closing the game.
- * Used by: Bootstrap (creates it, publishes it as Services.Wallet, and calls Load once)
- * Depends on: ISaveService, IConfigService (Core)
- * Notes:
- * - First launch is detected by the "wallet_coins" key not existing yet, so a player who really has 0 coins is not given the starting coins again.
- * - AddCoins, TrySpendCoins and SetCoins each write to disk immediately.
- * - A corrupt or negative saved value loads as 0, not as the starting coins.
- */
 using System;
 using ZENN.Core;
 
+/*
+    WalletService: holds the player's coin balance and saves every change.
+    A new player starts with the starting coins from the config. Each change is saved on the phone straight away
+    and reaches the cloud at the next checkpoint, never per change.
+
+    Terms
+    - Starting coins: given once, on the first launch. First launch means the coins key does not exist yet, so a
+      player who really has 0 coins is not given them again. Bootstrap pulls the cloud save before Load(), so a
+      balance that exists only in the cloud also counts as "not a first launch".
+    - Config: where the starting coins come from. It can be the Remote Config value, which is why Bootstrap
+      fetches Remote Config before calling Load().
+    - Corrupt value: a saved balance that is unreadable or negative loads as 0, not as the starting coins.
+*/
 namespace ZENN.Systems
 {
     public class WalletService : IWalletService, ILoadable
     {
-        private const string WalletCoinsKey = "wallet_coins";
+        //=============================================================================================
+        // Class Variables
+        //=============================================================================================
+        //---------------------------Constants-------------------------------
+        // Also read by ProgressScore, which compares coins between saves
+        internal const string CoinsKey = "wallet_coins";
 
-        private readonly ISaveService saveService;
-        private readonly IConfigService configService;
+        //---------------------------Dependencies-------------------------------
+        private readonly ISaveService _saveService;
+        private readonly IConfigService _configService;
 
+        //---------------------------Public API-------------------------------
         public int Coins { get; private set; }
         public event Action<int> OnCoinsChanged;
 
+        //=============================================================================================
+        // Constructor
+        //=============================================================================================
         public WalletService(ISaveService saveService, IConfigService configService)
         {
             // Bootstrap always provides both; fail loudly if that ever changes
-            this.saveService = saveService ?? throw new ArgumentNullException(nameof(saveService));
-            this.configService = configService ?? throw new ArgumentNullException(nameof(configService));
+            _saveService = saveService ?? throw new ArgumentNullException(nameof(saveService));
+            _configService = configService ?? throw new ArgumentNullException(nameof(configService));
         }
 
+        //=============================================================================================
+        // Custom Methods
+        //=============================================================================================
+
+        //---------------------------Loading-------------------------------
         public void Load()
         {
-            if (!saveService.HasKey(WalletCoinsKey))
+            if (_saveService.HasKey(CoinsKey))
             {
-                // First launch: give the starting coins
-                Coins = Math.Max(0, configService.Economy.StartingCoins);
-                Save();
+                Coins = ReadSavedCoins();
             }
             else
             {
-                string raw = saveService.GetString(WalletCoinsKey);
-                Coins = int.TryParse(raw, out int parsedCoins) && parsedCoins >= 0
-                    ? parsedCoins
-                    : 0;
+                // First launch: give the starting coins
+                Coins = Math.Max(0, _configService.StartingCoins);
+                SaveCoins();
             }
 
             OnCoinsChanged?.Invoke(Coins);
         }
 
+        private int ReadSavedCoins()
+        {
+            string raw = _saveService.GetString(CoinsKey);
+            return int.TryParse(raw, out int coins) && coins >= 0 ? coins : 0;
+        }
+
+        //---------------------------Changing the Balance-------------------------------
         public void AddCoins(int amount)
         {
             // Zero or negative amounts are ignored; use SetCoins to lower the balance
             if (amount <= 0) return;
 
-            Coins += amount;
-            Save();
-            OnCoinsChanged?.Invoke(Coins);
+            ChangeBalance(Coins + amount);
         }
 
         public bool TrySpendCoins(int amount)
@@ -64,23 +84,28 @@ namespace ZENN.Systems
             // Refuse invalid amounts and amounts the balance can't cover; nothing changes in that case
             if (amount <= 0 || Coins < amount) return false;
 
-            Coins -= amount;
-            Save();
-            OnCoinsChanged?.Invoke(Coins);
+            ChangeBalance(Coins - amount);
             return true;
         }
 
         public void SetCoins(int amount)
         {
             // Clamped so the balance can never go negative
-            Coins = Math.Max(0, amount);
-            Save();
+            ChangeBalance(Math.Max(0, amount));
+        }
+
+        // The one place a balance change is applied, saved and announced
+        private void ChangeBalance(int newBalance)
+        {
+            Coins = newBalance;
+            SaveCoins();
             OnCoinsChanged?.Invoke(Coins);
         }
 
-        private void Save()
+        //---------------------------Saving-------------------------------
+        private void SaveCoins()
         {
-            saveService.SetString(WalletCoinsKey, Coins.ToString());
+            _saveService.SetString(CoinsKey, Coins.ToString());
         }
     }
 }
