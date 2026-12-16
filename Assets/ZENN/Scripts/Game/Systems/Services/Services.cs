@@ -30,6 +30,7 @@ namespace ZENN.Systems
         public static ISkinService Skins { get; set; }
         public static IConfigService Config { get; set; }
         public static ISceneService Scenes { get; set; }
+        public static IAnalyticsService Analytics { get; set; }
 
         //=============================================================================================
         // Custom Methods

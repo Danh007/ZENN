@@ -7,6 +7,7 @@
  * - What a coin is worth comes from Services.Config (the Economy Config default, or Remote Config when online), not from the prefab. The old per-coin coinValue field was removed, so every coin pays the same.
  * - coinId must be unique within a scene and stay stable: it is the key stored in the level save. In the Editor it is generated when blank or duplicated. Don't change it on a level the player has progressed in, or that coin will respawn.
  * - The wallet is saved on the device immediately on pickup, but the level save only on pause, on unload, or just before a cloud push, so a crash right after a pickup could pay the same coin out again. Nothing is sent to the cloud per pickup.
+ * - Analytics: a pickup only tells LevelStateManager how many coins it paid out. The coin_collected event is sent once, when the level ends, so no event is sent per coin.
  * - The "already collected" check runs in Start, after LevelStateManager's Awake has loaded the save.
  */
 using System;
@@ -17,6 +18,13 @@ namespace ZENN.Gameplay
 {
     public class CoinPickup : MonoBehaviour
     {
+        //=============================================================================================
+        // Class Variables
+        //=============================================================================================
+        //---------------------------Public API-------------------------------
+        public string CoinId => coinId;
+
+        //---------------------------Inspector Configuration------------------------------
         [Header("Identity")]
         [SerializeField] private string coinId;
 
@@ -25,11 +33,13 @@ namespace ZENN.Gameplay
         [SerializeField] private float bobSpeed = 3f;
         [SerializeField] private float rotationSpeed = 45f;
 
+        //---------------------------Runtime State-------------------------------
         private Vector3 startPosition;
         private bool isCollected;
 
-        public string CoinId => coinId;
-
+        //=============================================================================================
+        // Unity Lifecycle Methods
+        //=============================================================================================
 #if UNITY_EDITOR
         private void OnValidate()
         {
@@ -43,26 +53,6 @@ namespace ZENN.Gameplay
                 coinId = GenerateUniqueCoinId();
                 UnityEditor.EditorUtility.SetDirty(this);
             }
-        }
-
-        private bool IsDuplicateIdInScene()
-        {
-            if (string.IsNullOrWhiteSpace(coinId))
-                return false;
-
-            var allCoins = FindObjectsByType<CoinPickup>(FindObjectsInactive.Include);
-            foreach (var other in allCoins)
-            {
-                if (other != null && other != this && other.coinId == coinId)
-                    return true;
-            }
-
-            return false;
-        }
-
-        private static string GenerateUniqueCoinId()
-        {
-            return $"coin_{Guid.NewGuid().ToString("N")[..8]}";
         }
 #endif
 
@@ -85,6 +75,26 @@ namespace ZENN.Gameplay
             // Destroy happens at the end of the frame, so a just-collected coin can still reach Update once
             if (isCollected) return;
 
+            AnimateCoin();
+        }
+
+        private void OnTriggerEnter(Collider other)
+        {
+            if (isCollected) return;
+
+            if (other.CompareTag("Player"))
+            {
+                Collect();
+            }
+        }
+
+        //=============================================================================================
+        // Custom Methods
+        //=============================================================================================
+
+        //---------------------------Animation-------------------------------
+        private void AnimateCoin()
+        {
             // Bob up and down around the start position
             float newY = startPosition.y + Mathf.Sin(Time.time * bobSpeed) * bobHeight;
             transform.position = new Vector3(startPosition.x, newY, startPosition.z);
@@ -95,22 +105,46 @@ namespace ZENN.Gameplay
             }
         }
 
-        private void OnTriggerEnter(Collider other)
+        //---------------------------Collecting-------------------------------
+        private void Collect()
         {
-            if (isCollected) return;
+            // Set first so a second trigger this frame can't pay out twice
+            isCollected = true;
 
-            if (other.CompareTag("Player"))
+            if (Services.Config != null)
             {
-                // Set first so a second trigger this frame can't pay out twice
-                isCollected = true;
-                if (Services.Config != null)
-                {
-                    Services.Wallet?.AddCoins(Services.Config.CoinValue);
-                }
+                int value = Services.Config.CoinValue;
+                Services.Wallet?.AddCoins(value);
 
-                LevelStateManager.Current?.MarkCoinCollected(coinId);
-                Destroy(gameObject);
+                // Counted in memory only: the level reports the total once, when it ends
+                LevelStateManager.Current?.RecordCoinsEarned(value);
             }
+
+            LevelStateManager.Current?.MarkCoinCollected(coinId);
+            Destroy(gameObject);
         }
+
+        //---------------------------Editor Id Generation-------------------------------
+#if UNITY_EDITOR
+        private bool IsDuplicateIdInScene()
+        {
+            if (string.IsNullOrWhiteSpace(coinId))
+                return false;
+
+            var allCoins = FindObjectsByType<CoinPickup>(FindObjectsInactive.Include);
+            foreach (var other in allCoins)
+            {
+                if (other != null && other != this && other.coinId == coinId)
+                    return true;
+            }
+
+            return false;
+        }
+
+        private static string GenerateUniqueCoinId()
+        {
+            return $"coin_{Guid.NewGuid().ToString("N")[..8]}";
+        }
+#endif
     }
 }

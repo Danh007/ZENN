@@ -212,6 +212,7 @@ namespace ZENN.Systems
             _equippedSkinId = normalizedId;
 
             SaveState();
+            Services.Analytics?.SkinBought(normalizedId, GetSkinPrice(skin));
             OnOwnedSkinsChanged?.Invoke();
             OnEquippedSkinChanged?.Invoke(_equippedSkinId);
             return true;

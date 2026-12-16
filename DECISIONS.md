@@ -51,10 +51,17 @@ Chose: 60 (with an option to toggle to 30 for older phone, ideally we should do 
 Who: Denis Beigel
 ```
 
-## 2026-12-10 — Framerate
+## 2026-12-10 — Save conflict
 ```
 Options: Cloud takes precedent, Local takes precedent, Most progress.
 Chose: Most progress - Regardless of game it's always best to have the conflict resolved by taking the most up to data save the player has. Handy for offline play as that's something we definitely want to support!
 The method by which we measure this twofold, skins owned and then the number of coins you have, added together we get the a consistent way to gage the players progress before getting into the levels they have completed and the checkpoints they reached.
+Who: Denis Beigel
+```
+
+## 2026-12-16 — Override
+```
+Options: Skin prices / coin_value
+Chose: Both aim to test economics but ultimately chose coin_value as it will also help in test the amount of coins you get per collection as I build out more of the game's mechanics.
 Who: Denis Beigel
 ```

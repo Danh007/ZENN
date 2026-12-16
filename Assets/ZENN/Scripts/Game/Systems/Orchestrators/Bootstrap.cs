@@ -1,5 +1,7 @@
 using System.Threading.Tasks;
 using UnityEngine;
+using Unity.Services.Core;
+using UnityEngine.UnityConsent;
 using ZENN.Core;
 
 /*
@@ -30,7 +32,6 @@ namespace ZENN.Systems
         //---------------------------Constants-------------------------------
         // Must match the environment name in the Unity Dashboard exactly. Switch to "production" before a store release.
         private const string UgsEnvironment = "development";
-
         //---------------------------Inspector Configuration------------------------------
         [Header("Configs & Content")]
         [SerializeField] private EconomyConfig economyConfig;
@@ -73,6 +74,7 @@ namespace ZENN.Systems
             }
 
             Debug.Log("Bootstrap: services ready");
+            Services.Analytics?.GameStarted();
             OpenFirstScene();
         }
 
@@ -108,6 +110,21 @@ namespace ZENN.Systems
         }
 
         //---------------------------Building the Services-------------------------------
+        // Analytics needs Unity services initialized, but not a signed-in player
+        private static void BuildAnalyticsService()
+        {
+            if (UnityServices.State != ServicesInitializationState.Initialized)
+            {
+                Debug.LogWarning("Bootstrap: Unity services did not start. Analytics is off.");
+                return;
+            }
+
+            // Development only: this becomes the player's choice later
+            ConsentState consent = EndUserConsent.GetConsentState();  // read the current answers
+            consent.AnalyticsIntent = ConsentStatus.Granted;          // change only the analytics one
+            EndUserConsent.SetConsentState(consent);                  // hand them back to Unity
+            Services.Analytics = new UgsAnalytics();                  // create your sender
+        }
         private async Task InitializeServicesAsync()
         {
             ISaveService localSave = new PlayerPrefsSaveService();
@@ -121,6 +138,8 @@ namespace ZENN.Systems
             {
                 return;
             }
+
+            BuildAnalyticsService();
 
             CloudSaveService cloudSave = BuildSaveService(localSave);
 
@@ -192,6 +211,7 @@ namespace ZENN.Systems
             if (fetched)
             {
                 Services.Config = remoteConfig;
+                Services.Analytics?.ConfigAssigned(remoteConfig.AssignmentId, remoteConfig.CoinValue);
             }
             else
             {

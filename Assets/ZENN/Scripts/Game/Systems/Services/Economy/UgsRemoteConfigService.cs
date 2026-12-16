@@ -68,7 +68,7 @@ namespace ZENN.Systems
         //---------------------------Public API-------------------------------
         public int StartingCoins => _startingCoins;
         public int CoinValue => _coinValue;
-
+        public string AssignmentId { get; private set; } = string.Empty;
         //=============================================================================================
         // Constructor
         //=============================================================================================
@@ -146,6 +146,8 @@ namespace ZENN.Systems
         //---------------------------Reading Cloud Values-------------------------------
         private void ReadCloudValues()
         {
+            string assignmentId = RemoteConfigService.Instance.appConfig.assignmentId;
+            AssignmentId = string.IsNullOrEmpty(assignmentId) ? "none" : assignmentId;
             // Every value is recomputed from the fallback, so a key removed from the Dashboard stops applying
             _startingCoins = ReadInt(StartingCoinsKey, _fallback.StartingCoins, minimum: 0);
             _coinValue = ReadInt(CoinValueKey, _fallback.CoinValue, minimum: 1);
