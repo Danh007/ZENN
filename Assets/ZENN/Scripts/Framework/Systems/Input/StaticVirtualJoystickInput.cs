@@ -60,7 +60,7 @@ namespace ZENN.Systems
                 return;
             }
 
-            // 2. Rescale distance smoothly from [deadZone..1] to [0..1] so there's no sudden jump
+            // 2. Rescale distance smoothly from [deadZone...1] to [0...1] so there's no sudden jump
             float remappedMagnitude = Mathf.InverseLerp(deadZone, 1f, normalizedDistance);
 
             // 3. Evaluate your custom curve for fine control
