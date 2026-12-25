@@ -1,14 +1,8 @@
 /*
- * CoinPickup: a collectable coin that bobs and spins, pays into the wallet when the player touches it, and stays gone once collected
- * In practice: the ball rolls into a coin, the coin vanishes and the coin counter goes up by the configured coin value. After leaving and re-entering the level, that coin does not come back.
- * Used by: coin objects placed in level scenes
- * Depends on: Services.Wallet and Services.Config (Systems), LevelStateManager, a trigger collider on the coin, the "Player" tag on the player
- * Notes:
- * - What a coin is worth comes from Services.Config (the Economy Config default, or Remote Config when online), not from the prefab. The old per-coin coinValue field was removed, so every coin pays the same.
- * - coinId must be unique within a scene and stay stable: it is the key stored in the level save. In the Editor it is generated when blank or duplicated. Don't change it on a level the player has progressed in, or that coin will respawn.
- * - The wallet is saved on the device immediately on pickup, but the level save only on pause, on unload, or just before a cloud push, so a crash right after a pickup could pay the same coin out again. Nothing is sent to the cloud per pickup.
- * - Analytics: a pickup only tells LevelStateManager how many coins it paid out. The coin_collected event is sent once, when the level ends, so no event is sent per coin.
- * - The "already collected" check runs in Start, after LevelStateManager's Awake has loaded the save.
+ * CoinPickup: a bobbing, spinning coin that pays into the wallet once.
+ * - Value comes from Services.Config, so all coins are worth the same.
+ * - coinId is the save key. Changing it makes a collected coin respawn.
+ * - The wallet saves before the level does, so a crash in between can pay a coin twice.
  */
 using System;
 using UnityEngine;

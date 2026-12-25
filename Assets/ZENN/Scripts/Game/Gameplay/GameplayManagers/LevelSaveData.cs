@@ -1,13 +1,7 @@
 /*
- * LevelSaveData: saved progress for one level (collected coins and last known positions)
- * In practice: the player grabs 3 of 10 coins, then leaves the level. On coming back, those 3 stay collected and the ball is placed on the last solid ground it stood on.
- * Used by: LevelStateManager (the only user)
- * Depends on: UnityEngine (Vector3)
- * Notes:
- * - Plain data with helper methods. It does not save itself; LevelStateManager stores it through ISaveService as JSON.
- * - Fields are public because Unity's serializer reads fields, not properties. Renaming a field breaks existing saves.
- * - Two positions are kept: the latest, and the latest while grounded. Restoring prefers the grounded one so the player doesn't respawn mid-air.
- * - ResetForFreshRun clears progress but keeps levelId.
+ * LevelSaveData: one level's saved progress (coins, positions, checkpoints).
+ * - Plain data; LevelStateManager saves it as JSON.
+ * - Renaming a field breaks existing saves. ProgressScore also reads furthestCheckpoint by name.
  */
 using System;
 using System.Text;
@@ -31,8 +25,9 @@ namespace ZENN.Gameplay
         public bool hasGroundedPosition;
         public Vector3 lastGroundedPosition;
 
-        // Kept on purpose: the serializer needs a parameterless constructor,
-        // and defining the one below would otherwise remove the implicit one
+        // Checkpoint numbers; 0 means none reached
+        public int activeCheckpoint;   // where a fall respawns
+        public int furthestCheckpoint; // highest ever reached
         public LevelSaveData()
         {
         }
@@ -90,6 +85,17 @@ namespace ZENN.Gameplay
             return false;
         }
 
+        // Returns true if anything changed
+        public bool SetCheckpoint(int number)
+        {
+            if (number <= 0 || (number == activeCheckpoint && number <= furthestCheckpoint))
+                return false;
+
+            activeCheckpoint = number;
+            furthestCheckpoint = Mathf.Max(furthestCheckpoint, number);
+            return true;
+        }
+
         public void ResetForFreshRun()
         {
             collectedCoinIds.Clear();
@@ -97,6 +103,8 @@ namespace ZENN.Gameplay
             lastPosition = default;
             hasGroundedPosition = false;
             lastGroundedPosition = default;
+            activeCheckpoint = 0;
+            furthestCheckpoint = 0;
         }
 
         public string ToDebugString()

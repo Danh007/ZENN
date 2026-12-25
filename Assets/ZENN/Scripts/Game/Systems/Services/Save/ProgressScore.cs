@@ -1,17 +1,12 @@
 using System;
+using ZENN.Core;
 using System.Collections.Generic;
 using UnityEngine;
 
 /*
-    ProgressScore: the number that decides which save wins when the phone and the cloud disagree.
-    More skins owned wins. If the skin counts are equal, more coins wins. If both are equal, neither is
-    higher, and the save already on the phone stays.
-    When levels and checkpoints exist, they become a new first tier in IsHigherThan; nothing else changes.
-
-    Terms
-    - Save (the parameter of From): a snapshot, the whole save as a dictionary of game key -> saved string.
-    - Tier: one number in the comparison. A higher tier always beats a lower one, however big the lower one is.
-    - Default skin: always owned, even when no skin state is saved yet, so a save with no skin key counts as 1 skin.
+    ProgressScore: decides which save wins when the phone and cloud differ.
+    Compared in order: furthest checkpoints (summed over levels), skins owned, coins.
+    A full tie keeps the phone's save.
 */
 namespace ZENN.Systems
 {
@@ -26,12 +21,14 @@ namespace ZENN.Systems
         //---------------------------Public API-------------------------------
         public readonly int SkinsOwned;
         public readonly int Coins;
+        public readonly int Checkpoints;
 
         //=============================================================================================
         // Constructor
         //=============================================================================================
-        public ProgressScore(int skinsOwned, int coins)
+        public ProgressScore(int checkpoints, int skinsOwned, int coins)
         {
+            Checkpoints = checkpoints;
             SkinsOwned = skinsOwned;
             Coins = coins;
         }
@@ -43,24 +40,21 @@ namespace ZENN.Systems
         //---------------------------Building a Score-------------------------------
         public static ProgressScore From(IReadOnlyDictionary<string, string> save)
         {
-            return new ProgressScore(CountSkinsOwned(save), ReadCoins(save));
+            return new ProgressScore(CountCheckpoints(save), CountSkinsOwned(save), ReadCoins(save));
         }
 
         //---------------------------Comparing-------------------------------
         // Strictly higher: a tie is not higher
         public bool IsHigherThan(ProgressScore other)
         {
-            if (SkinsOwned != other.SkinsOwned)
-            {
-                return SkinsOwned > other.SkinsOwned;
-            }
-
+            if (Checkpoints != other.Checkpoints) return Checkpoints > other.Checkpoints;
+            if (SkinsOwned != other.SkinsOwned) return SkinsOwned > other.SkinsOwned;
             return Coins > other.Coins;
         }
 
         public override string ToString()
         {
-            return $"{SkinsOwned} skin(s), {Coins} coin(s)";
+            return $"{Checkpoints} checkpoint(s), {SkinsOwned} skin(s), {Coins} coin(s)";
         }
 
         //---------------------------Reading the Save-------------------------------
@@ -95,6 +89,34 @@ namespace ZENN.Systems
                 // Unreadable skin state counts as having only the default skin
                 return DefaultSkinCount;
             }
+        }
+        // Field name must match LevelSaveData
+        [Serializable]
+        private class LevelCheckpointData
+        {
+            public int furthestCheckpoint;
+        }
+
+        private static int CountCheckpoints(IReadOnlyDictionary<string, string> save)
+        {
+            int total = 0;
+
+            foreach (KeyValuePair<string, string> pair in save)
+            {
+                if (!pair.Key.StartsWith(LevelProgressKeys.SaveKeyPrefix, StringComparison.Ordinal)) continue;
+
+                try
+                {
+                    var level = JsonUtility.FromJson<LevelCheckpointData>(pair.Value);
+                    total += Math.Max(0, level?.furthestCheckpoint ?? 0);
+                }
+                catch (ArgumentException)
+                {
+                    // An unreadable level counts as 0
+                }
+            }
+
+            return total;
         }
     }
 }

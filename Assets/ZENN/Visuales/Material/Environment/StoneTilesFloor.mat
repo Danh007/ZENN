@@ -55,7 +55,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _AO_Strength: 1
-    - _EvenTiling: 41.2
+    - _EvenTiling: 18.1
     - _Height_Amplitude: 0.1
     - _Normal_Strength: 2
     - _QueueControl: 0

@@ -5,30 +5,13 @@ using UnityEngine;
 using ZENN.Core;
 
 /*
-    CloudSaveService: the game's save. Every write lands on the phone first, instantly, online or not.
-    Changed progress is sent to Unity Cloud Save at checkpoints. Bootstrap publishes this one object as both
-    Services.Save (what the game writes to) and Services.Sync (the cloud side: pull and push).
-
-    Conflict rule: when the phone and the cloud disagree, the save with more progress wins, as a whole.
-    - Startup pull: the cloud save replaces the local one if its progress score is higher, or if the local data
-      belongs to another player. Otherwise the local save stays.
-    - Push: if the cloud already has a higher score, the push is held back and the cloud wins at the next
-      startup. Otherwise the whole local save replaces the cloud copy.
-
-    Terms
-    - Snapshot: the whole synced save as a dictionary, game key -> the string the game saved under it.
-    - Pending changes: the phone has changes the cloud has not received. One flag, saved on the phone, so it
-      survives the app being killed.
-    - Checkpoint: a moment worth a network call (app paused, scene changed, startup). Never every coin.
-    - Pull / Push: pull = cloud to phone (once, at startup). Push = phone to cloud (at checkpoints).
-    - Progress score: skins owned, then coins. See ProgressScore.
-    - Owner: the player ID the local data belongs to. If it differs from the signed-in player (fresh install,
-      or the player switched account), the local data is not theirs and the cloud save replaces it.
-    - Local-only key: saved on the phone and never sent (like settings). Keys starting with "cloudsync." are
-      this class's own bookkeeping and are also never sent.
-
-    Limits: keys written before this class existed are not sent until saved again (PlayerPrefs cannot list its
-    keys). A push has no timeout of its own; it relies on the UGS request timeout.
+    CloudSaveService: local-first save, synced with Unity Cloud Save. Published as Services.Save and Services.Sync.
+    - Pull (startup): the cloud save replaces the local one if it scores higher (see ProgressScore)
+      or the local data belongs to another player.
+    - Push (app pause, scene change, startup): replaces the cloud copy, unless the cloud scores higher.
+    - Keys starting with "cloudsync." and local-only keys are never sent.
+    - Keys written before this class existed are not sent until saved again.
+    - A push has no timeout of its own; it relies on the UGS request timeout.
 */
 namespace ZENN.Systems
 {

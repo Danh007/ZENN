@@ -1,3 +1,10 @@
+/*
+ * SphereBody: the player ball's physics.
+ * - Grounded: input spins the ball, and friction turns the spin into movement.
+ * - Airborne: input pushes the ball directly, and the spin follows the velocity.
+ * - Top speed is rotationSpeed x ball radius.
+ * - Needs a high-friction physics material, and a groundMask that excludes the player's layer.
+ */
 using UnityEngine;
 
 namespace ZENN.Gameplay
@@ -5,23 +12,28 @@ namespace ZENN.Gameplay
     [RequireComponent(typeof(Rigidbody))]
     public class SphereBody : MonoBehaviour
     {
-        [Header("Movement & Speed")]
-        [Tooltip("Base acceleration applied when pushing the ball.")]
+        //=============================================================================================
+        // Class Variables
+        //=============================================================================================
+        //---------------------------Constants-------------------------------
+        // How long full input takes to reach top spin, before friction limits it
+        private const float SpinUpSeconds = 0.2f;
+
+        //---------------------------Public API-------------------------------
+        public bool IsPossessed { get; private set; }
+
+        public bool IsGrounded => Physics.CheckSphere(
+            GetGroundCheckOrigin(), groundCheckRadius, groundMask, QueryTriggerInteraction.Ignore);
+
+        //---------------------------Inspector Configuration------------------------------
+        [Header("Movement")]
+        [Tooltip("Top spin speed on the ground (radians/sec).")]
         [Min(0f)]
-        [SerializeField] private float acceleration = 25f;
-        [SerializeField] private float aiAccelerationMultiplier = 0.25f;
+        [SerializeField] private float rotationSpeed = 28f;
 
-        [Tooltip("Target horizontal top speed (units/sec) where acceleration drops to zero.")]
-        [Min(0.01f)]
-        [SerializeField] private float topSpeed = 14f;
-
-        [Tooltip("X = normalized speed (0 = stopped, 1 = topSpeed). Y = acceleration multiplier (tapers to 0 at 1).")]
-        [SerializeField] private AnimationCurve accelerationBySpeedRatio = new AnimationCurve(
-            new Keyframe(0f, 1f),
-            new Keyframe(0.6f, 0.75f),
-            new Keyframe(0.9f, 0.25f),
-            new Keyframe(1f, 0f)
-        );
+        [Tooltip("Push strength in the air (units/sec²).")]
+        [Min(0f)]
+        [SerializeField] private float airControl = 6f;
 
         [Header("Ground Detection")]
         [SerializeField] private LayerMask groundMask = ~0;
@@ -29,25 +41,51 @@ namespace ZENN.Gameplay
         [SerializeField] private float groundCheckOffset = 0.05f;
         [SerializeField] private bool showGroundGizmo = true;
 
+        //---------------------------Runtime State-------------------------------
         private Rigidbody rb;
         private Vector2 pendingMoveInput;
 
-        public bool IsPossessed { get; private set; }
+        //---------------------------Helpers-------------------------------
+        private float Radius => transform.localScale.y * 0.5f;
 
-        public bool IsGrounded
-        {
-            get
-            {
-                Vector3 checkOrigin = GetGroundCheckOrigin();
-                return Physics.CheckSphere(checkOrigin, groundCheckRadius, groundMask, QueryTriggerInteraction.Ignore);
-            }
-        }
-
+        //=============================================================================================
+        // Unity Lifecycle Methods
+        //=============================================================================================
         private void Awake()
         {
             rb = GetComponent<Rigidbody>();
         }
 
+        private void FixedUpdate()
+        {
+            // Set here so Inspector changes apply during Play
+            rb.maxAngularVelocity = rotationSpeed;
+
+            Vector3 moveDirection = GetCameraRelativeInput();
+
+            if (IsGrounded)
+            {
+                Roll(moveDirection);
+            }
+            else
+            {
+                SteerInAir(moveDirection);
+            }
+        }
+
+        private void OnDrawGizmos()
+        {
+            if (!showGroundGizmo) return;
+
+            Gizmos.color = Application.isPlaying && IsGrounded ? Color.green : Color.yellow;
+            Gizmos.DrawWireSphere(GetGroundCheckOrigin(), groundCheckRadius);
+        }
+
+        //=============================================================================================
+        // Custom Methods
+        //=============================================================================================
+
+        //---------------------------Controller Input-------------------------------
         public void SetPossessed(bool possessed)
         {
             IsPossessed = possessed;
@@ -62,6 +100,41 @@ namespace ZENN.Gameplay
             pendingMoveInput = IsPossessed ? inputDelta : Vector2.zero;
         }
 
+        // Flat world direction; its length (0 to 1) is how hard the player is pushing
+        private Vector3 GetCameraRelativeInput()
+        {
+            Camera mainCam = Camera.main;
+            if (mainCam == null) return Vector3.zero;
+
+            Vector3 forward = Vector3.ProjectOnPlane(mainCam.transform.forward, Vector3.up).normalized;
+            Vector3 right = Vector3.ProjectOnPlane(mainCam.transform.right, Vector3.up).normalized;
+            Vector2 input = Vector2.ClampMagnitude(pendingMoveInput, 1f);
+
+            return right * input.x + forward * input.y;
+        }
+
+        //---------------------------Movement-------------------------------
+        private void Roll(Vector3 moveDirection)
+        {
+            Vector3 spinAxis = Vector3.Cross(Vector3.up, moveDirection);
+            rb.AddTorque(spinAxis * (rotationSpeed / SpinUpSeconds), ForceMode.Acceleration);
+        }
+
+        private void SteerInAir(Vector3 moveDirection)
+        {
+            Vector3 flatVelocity = Vector3.ProjectOnPlane(rb.linearVelocity, Vector3.up);
+
+            // No extra push once already at top speed in that direction
+            if (Vector3.Dot(flatVelocity, moveDirection.normalized) < rotationSpeed * Radius)
+            {
+                rb.AddForce(moveDirection * airControl, ForceMode.Acceleration);
+            }
+
+            // Matches spin to travel so landing doesn't jerk the ball
+            rb.angularVelocity = Vector3.Cross(Vector3.up, flatVelocity) / Radius;
+        }
+
+        //---------------------------Teleporting-------------------------------
         public void TeleportTo(Vector3 worldPosition)
         {
             if (rb == null)
@@ -74,73 +147,10 @@ namespace ZENN.Gameplay
             pendingMoveInput = Vector2.zero;
         }
 
-        private void FixedUpdate()
-        {
-            if (!IsPossessed || pendingMoveInput.sqrMagnitude <= 0.0001f) return;
-
-            Camera mainCam = Camera.main;
-            if (mainCam == null) return;
-
-            Transform camTransform = mainCam.transform;
-            Vector3 camForward = camTransform.forward;
-            Vector3 camRight = camTransform.right;
-
-            camForward.y = 0f;
-            camRight.y = 0f;
-
-            if (camForward.sqrMagnitude <= 0.0001f || camRight.sqrMagnitude <= 0.0001f) return;
-
-            camForward.Normalize();
-            camRight.Normalize();
-
-            Vector2 clampedInput = Vector2.ClampMagnitude(pendingMoveInput, 1f);
-            Vector3 moveDirection = camRight * clampedInput.x + camForward * clampedInput.y;
-
-            if (moveDirection.sqrMagnitude <= 0.0001f) return;
-            moveDirection.Normalize();
-
-            // Measure current speed along the desired movement direction on the horizontal plane
-            Vector3 horizontalVel = new Vector3(rb.linearVelocity.x, 0f, rb.linearVelocity.z);
-            float forwardSpeed = Vector3.Dot(horizontalVel, moveDirection);
-
-            float speedRatio = Mathf.Clamp01(forwardSpeed / Mathf.Max(0.01f, topSpeed));
-            float curveMultiplier = accelerationBySpeedRatio != null
-                ? Mathf.Clamp01(accelerationBySpeedRatio.Evaluate(speedRatio))
-                : 1f;
-
-            // Force zero acceleration once at or above topSpeed along this direction
-            if (forwardSpeed >= topSpeed)
-            {
-                curveMultiplier = 0f;
-            }
-
-            float inputStrength = clampedInput.magnitude;
-            float effectiveAccel = acceleration * curveMultiplier * inputStrength;
-
-            if (effectiveAccel > 0.0001f && IsGrounded)
-            {
-                rb.AddForce(moveDirection * effectiveAccel, ForceMode.Acceleration);
-            }
-            else if (!IsGrounded)
-            {
-                // Apply a small air control force when in the air
-                rb.AddForce(moveDirection * (effectiveAccel * aiAccelerationMultiplier), ForceMode.Acceleration);
-            }
-        }
-
+        //---------------------------Ground Detection-------------------------------
         private Vector3 GetGroundCheckOrigin()
         {
-            float sphereRadius = transform.localScale.y * 0.5f;
-            return transform.position + Vector3.down * (sphereRadius + groundCheckOffset);
-        }
-
-        private void OnDrawGizmos()
-        {
-            if (!showGroundGizmo) return;
-
-            bool grounded = Application.isPlaying && rb != null && IsGrounded;
-            Gizmos.color = grounded ? Color.green : Color.yellow;
-            Gizmos.DrawWireSphere(GetGroundCheckOrigin(), groundCheckRadius);
+            return transform.position + Vector3.down * (Radius + groundCheckOffset);
         }
     }
 }

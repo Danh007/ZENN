@@ -1,5 +1,8 @@
-using UnityEngine;
+/*
+ * CameraFollow: follows the ball, swings behind it at speed, and snaps into place on respawn.
+ */
 
+using UnityEngine;
 namespace ZENN.Gameplay
 {
     public class CameraFollow : MonoBehaviour
@@ -40,6 +43,8 @@ namespace ZENN.Gameplay
 
         private Rigidbody playerRigidbody;
 
+        private LevelStateManager levelState;
+
         private void Start()
         {
             if (playerTransform == null)
@@ -63,6 +68,9 @@ namespace ZENN.Gameplay
                     playerRigidbody = playerTransform.GetComponentInChildren<Rigidbody>();
                 }
             }
+            levelState = LevelStateManager.Current;
+            if (levelState != null)
+                levelState.PlayerRespawned += SnapBehind;
         }
 
         private void FixedUpdate()
@@ -125,6 +133,22 @@ namespace ZENN.Gameplay
                 float rotLerp = 1f - Mathf.Exp(-aimElasticity * dt);
                 transform.rotation = Quaternion.Slerp(transform.rotation, desiredRotation, rotLerp);
             }
+        }
+        private void OnDestroy()
+        {
+            if (levelState != null)
+                levelState.PlayerRespawned -= SnapBehind;
+        }
+
+        private void SnapBehind(Vector3 forward)
+        {
+            if (playerTransform == null) return;
+
+            forward.y = 0f;
+            forward = forward.sqrMagnitude > 0.0001f ? forward.normalized : Vector3.forward;
+
+            transform.position = playerTransform.position - forward * followDistance + Vector3.up * heightOffset;
+            transform.rotation = Quaternion.LookRotation(playerTransform.position - transform.position, Vector3.up);
         }
     }
 }

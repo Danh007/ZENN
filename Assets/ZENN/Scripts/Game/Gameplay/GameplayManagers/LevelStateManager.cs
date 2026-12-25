@@ -1,18 +1,17 @@
 /*
- * LevelStateManager: remembers one level's progress (collected coins, player position), saves it, and reports the level visit to analytics
- * In practice: the player grabs 3 of 10 coins, then leaves the level. On coming back, the 3 coins are still marked collected and the ball starts on the last solid ground it stood on. When the player leaves, analytics gets one level_ended event (how long the visit took) and one coin_collected event (how many coins that visit earned).
- * Notes:
- * - One per level scene, reached through LevelStateManager.Current. Current is null in a scene without one, so callers must check.
- * - Position is sampled into memory every sampleInterval seconds. It only reaches disk on SaveNow(), when the app is paused/backgrounded, when this object is destroyed (scene unload), or just before a cloud push starts (so the cloud copy never misses the latest level changes), and only if something changed (isDirty).
- * - Save key is "level_state_" + level id. The level id defaults to the scene name, so renaming a scene orphans its save unless levelId is set explicitly.
- * - ResetLevelForFreshRun clears the data but does not move the player. Nothing calls it yet; it is groundwork for replaying on a fresh save (planned multiple save slots).
- * - Analytics: level_started is sent in Start. Coins are only counted in memory while playing; level_ended and coin_collected are sent once, when the level unloads. If Android kills the app in the background, OnDestroy never runs, so that visit has a level_started but no level_ended.
- * - Analytics time uses Time.time, so it counts game time and stops while the app is in the background.
+ * LevelStateManager: owns one level's progress and player respawning, and reports the visit to analytics.
+ * - One per level scene. LevelStateManager.Current is null elsewhere.
+ * - Loading a level puts the player on their last grounded position. Falling into a KillZone puts them on the active checkpoint, or the level start if none.
+ * - Saves on a checkpoint change, app pause, scene unload and before a cloud push.
+ * - The save key uses the scene name unless levelId is set, so renaming a scene orphans its save.
+ * - level_ended and coin_collected are sent on unload, so they are lost if the OS kills the app.
  */
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using ZENN.Core;
 using ZENN.Systems;
+using System;
+using System.Collections.Generic;
 
 namespace ZENN.Gameplay
 {
@@ -21,9 +20,6 @@ namespace ZENN.Gameplay
         //=============================================================================================
         // Class Variables
         //=============================================================================================
-        //---------------------------Constants-------------------------------
-        private const string SaveKeyPrefix = "level_state_";
-
         //---------------------------Public API-------------------------------
         public static LevelStateManager Current { get; private set; }
 
@@ -56,8 +52,20 @@ namespace ZENN.Gameplay
         private bool levelStartRecorded;
         private int coinsEarnedThisVisit;
 
+        // Sends the direction the player should face
+        public event Action<Vector3> PlayerRespawned;
+
+        // 0 to 100, based on the furthest checkpoint
+        public float ProgressPercent => highestCheckpoint == 0 || currentData == null
+            ? 0f
+            : Mathf.Clamp01((float)currentData.furthestCheckpoint / highestCheckpoint) * 100f;
+
+        private readonly Dictionary<int, Checkpoint> checkpoints = new Dictionary<int, Checkpoint>();
+        private int highestCheckpoint;
+        private Vector3 startPosition;
+        private Vector3 startForward;
         //---------------------------Helpers-------------------------------
-        private string SaveKey => $"{SaveKeyPrefix}{LevelId}";
+        private string SaveKey => $"{LevelProgressKeys.SaveKeyPrefix}{LevelId}";
 
         private ISaveService Save => Services.Save;
 
@@ -82,12 +90,18 @@ namespace ZENN.Gameplay
             {
                 player = FindAnyObjectByType<SphereBody>();
             }
-
+            FindCheckpoints();
             LoadLevelData();
         }
 
         private void Start()
         {
+            
+            if (player != null)
+            {
+                startPosition = player.transform.position;
+                startForward = player.transform.forward;
+            }
             // Start runs after every Awake, so the player is ready to be moved
             RestorePlayerPositionIfSaved();
             ReportLevelStarted();
@@ -296,6 +310,49 @@ namespace ZENN.Gameplay
             {
                 isDirty = true;
             }
+        }
+
+        //---------------------------Checkpoints-------------------------------
+        private void FindCheckpoints()
+        {
+            foreach (Checkpoint checkpoint in FindObjectsByType<Checkpoint>())
+            {
+                if (!checkpoints.TryAdd(checkpoint.Number, checkpoint))
+                    Debug.LogWarning($"Duplicate checkpoint number {checkpoint.Number}.", checkpoint);
+
+                highestCheckpoint = Mathf.Max(highestCheckpoint, checkpoint.Number);
+            }
+        }
+
+        public void SetCheckpoint(int number)
+        {
+            if (currentData == null || !currentData.SetCheckpoint(number)) return;
+
+            isDirty = true;
+            SaveNow();
+        }
+
+        public void RespawnPlayer()
+        {
+            if (player == null || currentData == null) return;
+
+            Vector3 position = startPosition;
+            Vector3 forward = startForward;
+
+            if (checkpoints.TryGetValue(currentData.activeCheckpoint, out Checkpoint checkpoint))
+            {
+                position = checkpoint.SpawnPoint.position;
+                forward = checkpoint.SpawnPoint.forward;
+            }
+
+            player.TeleportTo(position);
+
+            // Replaces the ledge they fell from as the saved position
+            currentData.RecordPosition(position, true);
+            sampleTimer = 0f;
+            isDirty = true;
+
+            PlayerRespawned?.Invoke(forward);
         }
 
         //---------------------------Debugging-------------------------------
