@@ -13,18 +13,14 @@ namespace ZENN.Gameplay
         [Min(1)]
         [SerializeField] private int number = 1;
         [SerializeField] private Transform spawnPoint;
-
         public int Number => number;
         public Transform SpawnPoint => spawnPoint != null ? spawnPoint : transform;
-
         private void Reset() => GetComponent<Collider>().isTrigger = true;
-
         private void OnTriggerEnter(Collider other)
         {
             if (other.CompareTag("Player"))
                 LevelStateManager.Current?.SetCheckpoint(number);
         }
-
         private void OnDrawGizmos()
         {
             Gizmos.color = Color.cyan;

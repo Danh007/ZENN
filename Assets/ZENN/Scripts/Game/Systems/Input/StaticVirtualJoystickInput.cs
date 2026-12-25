@@ -1,3 +1,6 @@
+/*
+ * StaticVirtualJoystickInput: on-screen joystick. InputVector is the stick position (length 0 to 1).
+ */
 using UnityEngine;
 using UnityEngine.EventSystems;
 using ZENN.Core;

@@ -1,3 +1,6 @@
+/*
+ * MobileCameraInput: camera swipes that start in the top part of the screen.
+ */
 using UnityEngine;
 using ZENN.Core;
 

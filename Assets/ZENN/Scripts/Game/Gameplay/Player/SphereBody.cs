@@ -21,6 +21,7 @@ namespace ZENN.Gameplay
 
         //---------------------------Public API-------------------------------
         public bool IsPossessed { get; private set; }
+        public bool HasMoveInput => pendingMoveInput.sqrMagnitude > 0.0001f;
 
         public bool IsGrounded => Physics.CheckSphere(
             GetGroundCheckOrigin(), groundCheckRadius, groundMask, QueryTriggerInteraction.Ignore);

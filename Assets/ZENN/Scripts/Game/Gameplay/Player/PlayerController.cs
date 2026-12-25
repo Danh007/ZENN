@@ -1,3 +1,6 @@
+/*
+ * PlayerController: passes joystick input to the active ball. Possess() switches balls.
+ */
 using System;
 using UnityEngine;
 using ZENN.Systems;
