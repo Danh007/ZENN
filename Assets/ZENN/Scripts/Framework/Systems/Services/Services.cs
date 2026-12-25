@@ -1,18 +1,9 @@
 using ZENN.Core;
-
 /*
-    Services: the single access point to every game service.
-    Any script can read Services.Wallet or Services.Save without knowing which class sits behind it.
-    Bootstrap fills each slot once at startup.
-
-    Terms
-    - Slot: one static property per service. Every slot is null until Bootstrap has run (PlayFromBootstrap makes
-      every Editor Play start from Bootstrap so this doesn't happen). Not a dependency-injection container:
-      there is exactly one of each service for the life of the app.
-    - Account: available as soon as Bootstrap creates it, but it only reports a player after sign-in finishes.
-      Check IsSignedIn.
-    - Save and Sync: the same object (CloudSaveService) seen through two interfaces. Save is what the game
-      writes to; Sync is the cloud side (pull and push).
+    Services: static access to the game's services. Bootstrap fills each slot.
+    - A slot is null until then. PlayFromBootstrap makes Editor Play start from Bootstrap.
+    - Account can exist before sign-in finishes, so check IsSignedIn.
+    - Save and Sync are the same CloudSaveService.
 */
 namespace ZENN.Systems
 {
@@ -31,6 +22,7 @@ namespace ZENN.Systems
         public static IConfigService Config { get; set; }
         public static ISceneService Scenes { get; set; }
         public static IAnalyticsService Analytics { get; set; }
+        public static IAdsService Ads { get; set; }
 
         //=============================================================================================
         // Custom Methods

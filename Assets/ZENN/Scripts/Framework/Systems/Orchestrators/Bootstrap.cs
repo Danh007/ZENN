@@ -5,22 +5,12 @@ using UnityEngine.UnityConsent;
 using ZENN.Core;
 
 /*
-    Bootstrap: builds the game's services in the right order, then opens the first scene.
-    You press Play (or open the app). Bootstrap signs the player in if there is a network, brings their cloud
-    save down onto the phone, fetches the Remote Config values, builds the settings, wallet, skin and scene
-    services on top of that, and only then loads Home. Every other scene can assume Services is ready.
-    PlayFromBootstrap starts every Editor Play here; in a build it must be the first scene in Build Settings.
-
-    Terms
-    - Startup order: sign in, then pull the cloud save and fetch Remote Config (side by side, so a slow network
-      costs one timeout, not two), then build Settings, Wallet and Skins. Those read the save and the config in
-      Load(), so building them earlier would load stale data, hand out starting coins again on a reinstalled
-      phone, or use the wrong starting coins.
-    - Offline is normal: if sign-in, the pull or the fetch fails or times out, startup continues on the local
-      save and the asset values. Changes are sent to the cloud at later checkpoints.
-    - Services.Save: the CloudSaveService wrapper around PlayerPrefsSaveService, never PlayerPrefs directly.
-      SettingsService.SettingsKey is local-only, so settings stay on the device.
-    - Single instance: only one Bootstrap survives (DontDestroyOnLoad); a duplicate destroys itself first.
+    Bootstrap: builds the services, then opens the first scene. Must be first in Build Settings.
+    - Order: sign in, then pull the cloud save and fetch Remote Config side by side, then build Settings,
+      Wallet and Skins, which read both in Load().
+    - Offline is fine: startup continues on the local save and asset values.
+    - Settings are local-only and never synced.
+    - Only one instance survives scene loads.
 */
 namespace ZENN.Systems
 {
@@ -154,6 +144,7 @@ namespace ZENN.Systems
             }
 
             BuildGameServices();
+            BuildAdsService();
             BuildSceneService();
             StartCloudSyncing();
             AddEditorTools();
@@ -227,6 +218,17 @@ namespace ZENN.Systems
             Services.Skins = RegisterService(new SkinService(Services.Save, Services.Wallet, Services.Config, skinCatalog));
         }
 
+        // Loading runs in the background, so startup doesn't wait for an ad
+        private void BuildAdsService()
+        {
+#if UNITY_ANDROID && !UNITY_EDITOR
+            Services.Ads = gameObject.AddComponent<AdMobAdsService>();
+#else
+            Services.Ads = gameObject.AddComponent<DummyAdsService>();
+#endif
+            Services.Ads.Initialize();
+        }
+
         private void BuildSceneService()
         {
             if (sceneService == null)
@@ -243,7 +245,6 @@ namespace ZENN.Systems
             Services.Scenes = sceneService;
         }
 
-        // Checkpoint pushes, one right after every purchase, and one now for changes left over from an offline session
         private void StartCloudSyncing()
         {
             if (!TryGetComponent(out CloudSyncTrigger syncTrigger))
@@ -251,8 +252,6 @@ namespace ZENN.Systems
                 syncTrigger = gameObject.AddComponent<CloudSyncTrigger>();
             }
 
-            // A purchase is a checkpoint: send it now. Waiting for the app to be paused can be too late,
-            // because the phone may freeze the game before the request finishes.
             Services.Skins.OnOwnedSkinsChanged += syncTrigger.RequestPush;
 
             syncTrigger.RequestPush();

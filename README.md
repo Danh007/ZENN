@@ -18,5 +18,4 @@ A game about balancing a sphere, reaching new checkpoints, solving puzzles and l
 | `DECISIONS.md` | Every real decision the team made, and why |
 | `AGENTS.md` | Context for AI coding tools: architecture, rules, conventions |
 
-![Screenshot](./Capture/EventCapture.png)
-![Screenshot](./Capture/Funnel.png)
+[Watch Ad for +2 coins](https://drive.google.com/file/d/1etI_2IWIyVeuXPgq52L1TZxf5Yh0l49s/view?usp=sharing)

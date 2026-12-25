@@ -65,3 +65,10 @@ Options: Skin prices / coin_value
 Chose: Both aim to test economics but ultimately chose coin_value as it will also help in test the amount of coins you get per collection as I build out more of the game's mechanics.
 Who: Denis Beigel
 ```
+
+## 2026-12-25: Where the rewarded ad sits
+```
+Options: HomeScreen / ShopScreen
+Chosen: The shop is where players will spend most of their coins so if they are short on a few coins they can simply watch an ad to have enough.
+Who: Denis Beigel
+```
