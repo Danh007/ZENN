@@ -72,3 +72,10 @@ Options: HomeScreen / ShopScreen
 Chosen: The shop is where players will spend most of their coins so if they are short on a few coins they can simply watch an ad to have enough.
 Who: Denis Beigel
 ```
+
+## 2026-12-31: Reminder
+```
+Options: Remind how many days it's been since last opening the app/ Remind that you have uncollected coins from a level
+Chosen: Ultimately the game is about exploration and that is the main incentive for players to come back. The remind repeats each day but can be delayed for 3 days when prompted if the player wants to get reminders or not.
+Who: Denis Beigel
+```

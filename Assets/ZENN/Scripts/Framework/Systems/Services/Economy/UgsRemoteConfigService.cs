@@ -29,9 +29,7 @@ namespace ZENN.Systems
 {
     public class UgsRemoteConfigService : IConfigService
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Constants-------------------------------
         private const string StartingCoinsKey = "starting_coins";
         private const string CoinValueKey = "coin_value";

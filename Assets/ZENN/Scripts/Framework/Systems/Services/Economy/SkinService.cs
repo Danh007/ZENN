@@ -22,9 +22,7 @@ namespace ZENN.Systems
 {
     public class SkinService : ISkinService, ILoadable
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Constants-------------------------------
         // Also read by ProgressScore, which counts owned skins between saves
         internal const string StateKey = "skin_service_state_v1";

@@ -13,9 +13,7 @@ namespace ZENN.Systems
 {
     public abstract class BaseTouchInputHandler : MonoBehaviour
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Constants-------------------------------
         private const int NoTouch = 0;
 
@@ -33,9 +31,7 @@ namespace ZENN.Systems
         private int trackedTouchId = NoTouch;
         private Vector2 lastPosition;
 
-        //=============================================================================================
-        // Unity Lifecycle Methods
-        //=============================================================================================
+
         protected virtual void Update()
         {
             InputVector = Vector2.zero;

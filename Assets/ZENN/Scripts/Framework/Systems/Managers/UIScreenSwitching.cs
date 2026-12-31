@@ -53,9 +53,7 @@ namespace ZENN.Systems
         public UIMenuScreenState CurrentScreen => _currentScreen;
         public UIMenuScreenState PreviousScreen => _previousScreen;
 
-        //=============================================================================================
-        // Unity Lifecycle Methods
-        //=============================================================================================
+
         private void Awake()
         {
             Init();

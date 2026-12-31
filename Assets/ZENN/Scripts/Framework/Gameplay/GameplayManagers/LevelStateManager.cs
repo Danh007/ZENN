@@ -2,7 +2,9 @@
  * LevelStateManager: owns one level's progress and player respawning, and reports the visit to analytics.
  * - One per level scene. LevelStateManager.Current is null elsewhere.
  * - Loading a level puts the player on their last grounded position. Falling into a KillZone puts them on the active checkpoint, or the level start if none.
- * - Saves on a checkpoint change, app pause, scene unload and before a cloud push.
+ * - Saves on a checkpoint change, coin pickup, level reset, focus lost, app pause, scene unload and before a cloud push.
+ * - Stores how many coins are left, for the reminder text.
+ * - Raises LevelWon the first time the highest checkpoint is reached.
  * - The save key uses the scene name unless levelId is set, so renaming a scene orphans its save.
  * - level_ended and coin_collected are sent on unload, so they are lost if the OS kills the app.
  */
@@ -17,9 +19,7 @@ namespace ZENN.Gameplay
 {
     public class LevelStateManager : MonoBehaviour
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Public API-------------------------------
         public static LevelStateManager Current { get; private set; }
 
@@ -55,6 +55,9 @@ namespace ZENN.Gameplay
         // Sends the direction the player should face
         public event Action<Vector3> PlayerRespawned;
 
+        // Raised once, on the first time the highest checkpoint is reached
+        public event Action LevelWon;
+
         // 0 to 100, based on the furthest checkpoint
         public float ProgressPercent => highestCheckpoint == 0 || currentData == null
             ? 0f
@@ -62,6 +65,9 @@ namespace ZENN.Gameplay
 
         private readonly Dictionary<int, Checkpoint> checkpoints = new Dictionary<int, Checkpoint>();
         private int highestCheckpoint;
+
+        // Coins placed in this level
+        private int totalCoins;
         private Vector3 startPosition;
         private Vector3 startForward;
         //---------------------------Helpers-------------------------------
@@ -69,9 +75,7 @@ namespace ZENN.Gameplay
 
         private ISaveService Save => Services.Save;
 
-        //=============================================================================================
-        // Unity Lifecycle Methods
-        //=============================================================================================
+
         private void Awake()
         {
             if (Current != null && Current != this)
@@ -92,6 +96,10 @@ namespace ZENN.Gameplay
             }
             FindCheckpoints();
             LoadLevelData();
+
+            // Counted in Awake: collected coins remove themselves in Start
+            totalCoins = FindObjectsByType<CoinPickup>().Length;
+            SaveCoinsLeft();
         }
 
         private void Start()
@@ -124,6 +132,15 @@ namespace ZENN.Gameplay
         {
             // Mobile: the app can be killed while in the background, without OnDestroy running
             if (paused && isDirty)
+            {
+                SaveNow();
+            }
+        }
+
+        private void OnApplicationFocus(bool hasFocus)
+        {
+            // The shade or a dialog takes focus without pausing the app
+            if (!hasFocus && isDirty)
             {
                 SaveNow();
             }
@@ -168,7 +185,9 @@ namespace ZENN.Gameplay
             if (currentData.IsCoinCollected(coinId)) return;
 
             currentData.MarkCoinCollected(coinId);
+            SaveCoinsLeft();
             isDirty = true;
+            SaveNow(); // the wallet has already saved, so keep the level in step
             LogDebugState($"Collected {coinId}");
         }
 
@@ -179,6 +198,13 @@ namespace ZENN.Gameplay
             {
                 coinsEarnedThisVisit += amount;
             }
+        }
+
+        // Read by the win screen and the reminder, which may run outside this level
+        private void SaveCoinsLeft()
+        {
+            int left = Mathf.Max(0, totalCoins - currentData.collectedCoinIds.Count);
+            Save?.SetString(LevelProgressKeys.CoinsLeftKey, left.ToString());
         }
 
         //---------------------------Analytics-------------------------------
@@ -237,6 +263,7 @@ namespace ZENN.Gameplay
                 currentData.ResetForFreshRun();
             }
 
+            SaveCoinsLeft();
             isDirty = true;
 
             if (saveImmediately)
@@ -326,10 +353,17 @@ namespace ZENN.Gameplay
 
         public void SetCheckpoint(int number)
         {
-            if (currentData == null || !currentData.SetCheckpoint(number)) return;
+            if (currentData == null) return;
+
+            // Checked before SetCheckpoint changes the value
+            bool firstWin = number == highestCheckpoint && currentData.furthestCheckpoint < highestCheckpoint;
+            if (!currentData.SetCheckpoint(number)) return;
 
             isDirty = true;
             SaveNow();
+
+            Services.Haptics?.Play(firstWin ? Haptic.Win : Haptic.Collect);
+            if (firstWin) LevelWon?.Invoke();
         }
 
         public void RespawnPlayer()

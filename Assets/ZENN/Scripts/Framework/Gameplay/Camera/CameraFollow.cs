@@ -12,9 +12,7 @@ namespace ZENN.Gameplay
 {
     public class CameraFollow : MonoBehaviour
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Inspector Configuration------------------------------
         [Header("Boom Arm")]
         [Min(0.1f)]
@@ -61,9 +59,7 @@ namespace ZENN.Gameplay
         private float trajectoryInfluence = 1f;
         private bool needsSnap = true;
 
-        //=============================================================================================
-        // Unity Lifecycle Methods
-        //=============================================================================================
+
         private void Start()
         {
             yaw = transform.eulerAngles.y;

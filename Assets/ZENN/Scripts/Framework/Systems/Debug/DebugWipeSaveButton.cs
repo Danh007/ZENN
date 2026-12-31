@@ -21,16 +21,12 @@ namespace ZENN.Systems
     [RequireComponent(typeof(Button))]
     public class DebugWipeSaveButton : MonoBehaviour
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Inspector Configuration------------------------------
         [Tooltip("Hide this button in builds that are not Development Builds.")]
         [SerializeField] private bool hideInReleaseBuilds = true;
 
-        //=============================================================================================
-        // Unity Lifecycle Methods
-        //=============================================================================================
+
         private void Awake()
         {
             if (hideInReleaseBuilds && !Debug.isDebugBuild)

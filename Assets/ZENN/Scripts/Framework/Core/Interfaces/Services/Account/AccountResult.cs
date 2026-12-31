@@ -10,9 +10,7 @@ namespace ZENN.Core
 {
     public readonly struct AccountResult
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Public API-------------------------------
         public readonly bool Ok;
         public readonly string Message;

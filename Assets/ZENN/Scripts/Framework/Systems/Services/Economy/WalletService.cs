@@ -18,9 +18,7 @@ namespace ZENN.Systems
 {
     public class WalletService : IWalletService, ILoadable
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Constants-------------------------------
         // Also read by ProgressScore, which compares coins between saves
         internal const string CoinsKey = "wallet_coins";

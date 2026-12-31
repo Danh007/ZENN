@@ -12,9 +12,7 @@ namespace ZENN.Gameplay
     [RequireComponent(typeof(Rigidbody))]
     public class SphereBody : MonoBehaviour
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Constants-------------------------------
         // How long full input takes to reach top spin, before friction limits it
         private const float SpinUpSeconds = 0.2f;
@@ -49,9 +47,7 @@ namespace ZENN.Gameplay
         //---------------------------Helpers-------------------------------
         private float Radius => transform.localScale.y * 0.5f;
 
-        //=============================================================================================
-        // Unity Lifecycle Methods
-        //=============================================================================================
+
         private void Awake()
         {
             rb = GetComponent<Rigidbody>();

@@ -24,9 +24,7 @@ namespace ZENN.Systems
 {
     public class AccountMenu : MonoBehaviour
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Inspector Configuration------------------------------
         [Header("Form")]
         [Tooltip("Parent of the inputs and buttons. Hidden once the player has an account.")]
@@ -44,9 +42,7 @@ namespace ZENN.Systems
         //---------------------------Runtime State-------------------------------
         private bool _isBusy;
 
-        //=============================================================================================
-        // Unity Lifecycle Methods
-        //=============================================================================================
+
         private void OnEnable()
         {
             if (!HasRequiredReferences())

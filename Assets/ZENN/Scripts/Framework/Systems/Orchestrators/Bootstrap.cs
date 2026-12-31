@@ -8,17 +8,16 @@ using ZENN.Core;
     Bootstrap: builds the services, then opens the first scene. Must be first in Build Settings.
     - Order: sign in, then pull the cloud save and fetch Remote Config side by side, then build Settings,
       Wallet and Skins, which read both in Load().
+    - Then builds notifications (cancelling any pending reminder) and adds AppLifecycle.
     - Offline is fine: startup continues on the local save and asset values.
-    - Settings are local-only and never synced.
+    - Settings and the coins-left count are local-only and never synced.
     - Only one instance survives scene loads.
 */
 namespace ZENN.Systems
 {
     public class Bootstrap : MonoBehaviour
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Constants-------------------------------
         // Must match the environment name in the Unity Dashboard exactly. Switch to "production" before a store release.
         private const string UgsEnvironment = "development";
@@ -32,9 +31,7 @@ namespace ZENN.Systems
         [SerializeField] private int targetFPS = 60;
         [SerializeField] private PersistentSceneService sceneService;
 
-        //=============================================================================================
-        // Unity Lifecycle Methods
-        //=============================================================================================
+
         // async void is required here: Unity calls Awake and ignores a returned Task.
         // The duplicate check runs before the first await, so it still happens at Awake time.
         private async void Awake()
@@ -144,6 +141,12 @@ namespace ZENN.Systems
             }
 
             BuildGameServices();
+            BuildNotificationService();
+            #if UNITY_ANDROID && !UNITY_EDITOR
+            Services.Haptics = new AndroidHaptics();
+            #else
+            Services.Haptics = new LogHaptics();
+            #endif
             BuildAdsService();
             BuildSceneService();
             StartCloudSyncing();
@@ -163,13 +166,13 @@ namespace ZENN.Systems
             return online;
         }
 
-        // The game's save: local first, cloud second. Settings stay on this device.
+        // The game's save: local first, cloud second. Local-only keys stay on this device.
         private static CloudSaveService BuildSaveService(ISaveService localSave)
         {
             var cloudSave = new CloudSaveService(
                 localSave,
                 Services.Account,
-                new[] { SettingsService.SettingsKey });
+                new[] { SettingsService.SettingsKey, LevelProgressKeys.CoinsLeftKey });
 
             Services.Save = cloudSave;
             Services.Sync = cloudSave;
@@ -218,6 +221,20 @@ namespace ZENN.Systems
             Services.Skins = RegisterService(new SkinService(Services.Save, Services.Wallet, Services.Config, skinCatalog));
         }
 
+        //---------------------------Notifications-------------------------------
+        // Needs Settings, which AppLifecycle reads
+        private void BuildNotificationService()
+        {
+#if UNITY_ANDROID && !UNITY_EDITOR
+            Services.Notifications = new AndroidNotificationService();
+#else
+            Services.Notifications = new LogNotificationService();
+#endif
+            Services.Notifications.CancelAll(); // the player is here now
+            gameObject.AddComponent<AppLifecycle>();
+        }
+
+        //---------------------------Other Services-------------------------------
         // Loading runs in the background, so startup doesn't wait for an ad
         private void BuildAdsService()
         {

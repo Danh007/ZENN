@@ -7,14 +7,13 @@
 using System;
 using UnityEngine;
 using ZENN.Systems;
+using ZENN.Core;
 
 namespace ZENN.Gameplay
 {
     public class CoinPickup : MonoBehaviour
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Public API-------------------------------
         public string CoinId => coinId;
 
@@ -31,9 +30,7 @@ namespace ZENN.Gameplay
         private Vector3 startPosition;
         private bool isCollected;
 
-        //=============================================================================================
-        // Unity Lifecycle Methods
-        //=============================================================================================
+
 #if UNITY_EDITOR
         private void OnValidate()
         {
@@ -56,6 +53,7 @@ namespace ZENN.Gameplay
             if (LevelStateManager.Current != null && LevelStateManager.Current.IsCoinCollected(coinId))
             {
                 isCollected = true;
+                Services.Haptics?.Play(Haptic.Collect);
                 gameObject.SetActive(false);
                 Destroy(gameObject);
                 return;
@@ -104,6 +102,7 @@ namespace ZENN.Gameplay
         {
             // Set first so a second trigger this frame can't pay out twice
             isCollected = true;
+            Services.Haptics?.Play(Haptic.Collect);
 
             if (Services.Config != null)
             {

@@ -20,9 +20,7 @@ namespace ZENN.Systems
     // What every cloud call hands back
     public readonly struct CloudResult
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Public API-------------------------------
         public readonly bool Ok;
         public readonly string Error;
@@ -56,9 +54,7 @@ namespace ZENN.Systems
 
     public static class CloudSaveClient
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Constants-------------------------------
         // The one cloud key that holds the whole save
         private const string CloudKey = "progress";

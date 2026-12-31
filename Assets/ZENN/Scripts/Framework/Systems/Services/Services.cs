@@ -4,14 +4,13 @@ using ZENN.Core;
     - A slot is null until then. PlayFromBootstrap makes Editor Play start from Bootstrap.
     - Account can exist before sign-in finishes, so check IsSignedIn.
     - Save and Sync are the same CloudSaveService.
+    - Notifications is the Android service on a phone and a logger elsewhere.
 */
 namespace ZENN.Systems
 {
     public static class Services
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Service Slots-------------------------------
         public static ISaveService Save { get; set; }
         public static ICloudSyncService Sync { get; set; }
@@ -23,6 +22,8 @@ namespace ZENN.Systems
         public static ISceneService Scenes { get; set; }
         public static IAnalyticsService Analytics { get; set; }
         public static IAdsService Ads { get; set; }
+        public static INotificationService Notifications { get; set; }
+        public static IHapticsService Haptics { get; set; }
 
         //=============================================================================================
         // Custom Methods

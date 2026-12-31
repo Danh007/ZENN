@@ -30,9 +30,7 @@ namespace ZENN.Systems
 {
     public class UgsAccountService : IAccountService
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Constants-------------------------------
         private const string NetworkMessage = "Could not reach the server. Check your connection and try again.";
         private const string BusyMessage = "Please wait, another account action is still running.";

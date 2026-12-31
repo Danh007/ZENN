@@ -3,8 +3,8 @@ using UnityEngine;
 using ZENN.Core;
 
 /*
-    SettingsService: holds the player's game settings (for now VSync), applies them to Unity and saves every change.
-    The player turns VSync on in the Settings screen; it takes effect immediately and is still on after a restart.
+    SettingsService: holds the player's settings (VSync and reminder choices), saves every change and applies
+    VSync to Unity. A change takes effect immediately and is still there after a restart.
 
     Terms
     - Local-only: saved as one JSON blob under SettingsKey, which Bootstrap marks local-only. Settings stay on this
@@ -16,9 +16,7 @@ namespace ZENN.Systems
 {
     public class SettingsService : ISettingsService, ILoadable
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+        
         //---------------------------Constants-------------------------------
         public const string SettingsKey = "settings.data";
 

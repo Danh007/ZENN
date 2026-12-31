@@ -19,16 +19,13 @@ namespace ZENN.Systems
 {
     public class SettingsMenu : MonoBehaviour
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Inspector Configuration------------------------------
         [SerializeField] private Toggle vsyncToggle;
         [SerializeField] private TMP_Text playerIdText;
+        [SerializeField] private Toggle vibrationToggle;
 
-        //=============================================================================================
-        // Unity Lifecycle Methods
-        //=============================================================================================
+
         private void OnEnable()
         {
             if (vsyncToggle == null)
@@ -44,6 +41,7 @@ namespace ZENN.Systems
             }
 
             vsyncToggle.onValueChanged.AddListener(OnVSyncChanged);
+            vibrationToggle.onValueChanged.AddListener(OnVibrationChanged);
             ShowCurrentSettings();
         }
 
@@ -53,6 +51,7 @@ namespace ZENN.Systems
             {
                 vsyncToggle.onValueChanged.RemoveListener(OnVSyncChanged);
             }
+            if (vibrationToggle != null) vibrationToggle.onValueChanged.RemoveListener(OnVibrationChanged);
         }
 
         //=============================================================================================
@@ -63,6 +62,7 @@ namespace ZENN.Systems
         private void ShowCurrentSettings()
         {
             vsyncToggle.SetIsOnWithoutNotify(Services.Settings.Current.VSync);
+            vibrationToggle.SetIsOnWithoutNotify(Services.Settings.Current.Vibration);
             ShowPlayerId();
         }
 
@@ -83,6 +83,12 @@ namespace ZENN.Systems
 
             GameSettingsData updated = Services.Settings.Current;
             updated.VSync = isOn;
+            Services.Settings.Apply(updated);
+        }
+        private void OnVibrationChanged(bool isOn)
+        {
+            GameSettingsData updated = Services.Settings.Current;
+            updated.Vibration = isOn;
             Services.Settings.Apply(updated);
         }
     }

@@ -1,5 +1,8 @@
 /*
- * StaticVirtualJoystickInput: on-screen joystick. InputVector is the stick position (length 0 to 1).
+ * StaticVirtualJoystickInput: on-screen joystick that drives the ball.
+ * - InputVector is the stick position (length 0 to 1), after the dead zone and response curve.
+ * - IsDragging is true while a finger holds the stick.
+ * - Resets when disabled, so it can't stay held after a pause.
  */
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -9,6 +12,8 @@ namespace ZENN.Systems
 {
     public class StaticVirtualJoystickInput : MonoBehaviour, IMovementInputProvider, IDragHandler, IPointerDownHandler, IPointerUpHandler
     {
+
+        //---------------------------Inspector Configuration-------------------------------
         [Header("UI References")]
         [Tooltip("The background circle of the joystick.")]
         [SerializeField] private RectTransform background;
@@ -26,9 +31,22 @@ namespace ZENN.Systems
         [Tooltip("Maps raw distance from center (X: 0 to 1) to output strength (Y: 0 to 1).")]
         [SerializeField] private AnimationCurve responseCurve = AnimationCurve.EaseInOut(0f, 0f, 1f, 1f);
 
+        //---------------------------Public API-------------------------------
         public bool IsDragging { get; private set; }
         public Vector2 InputVector { get; private set; }
 
+
+        private void OnDisable()
+        {
+            IsDragging = false;
+            InputVector = Vector2.zero;
+            if (handle != null) handle.anchoredPosition = Vector2.zero;
+        }
+
+        //=============================================================================================
+        // Custom Methods
+        //=============================================================================================
+        //---------------------------Pointer Input-------------------------------
         public void OnPointerDown(PointerEventData eventData)
         {
             IsDragging = true;

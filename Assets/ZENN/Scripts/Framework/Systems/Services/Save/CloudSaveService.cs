@@ -17,9 +17,7 @@ namespace ZENN.Systems
 {
     public class CloudSaveService : ISaveService, ICloudSyncService
     {
-        //=============================================================================================
-        // Class Variables
-        //=============================================================================================
+
         //---------------------------Constants-------------------------------
         // Our own bookkeeping, stored beside the game's keys but never synced
         private const string ReservedPrefix = "cloudsync.";
